@@ -24,6 +24,9 @@ python tools/three_way_merge.py Jp-original.csv Jp-new.csv Jp.csv output/diff.cs
 # 表記揺れの対話的統一（Jp.csv を上書き）
 python tools/unify_translations.py Jp.csv
 
+# 未訳を含む表記揺れだけを対象に、未訳キーへ訳を仮当て（Jp.csv を上書き）
+python tools/unify_translations.py --untranslated-only Jp.csv
+
 # 翻訳進捗率の算出（README の「翻訳進捗」欄の更新に使う）
 python tools/translation_stats.py Jp.csv Jp-original.csv
 
