@@ -1489,7 +1489,7 @@ PartnerPerk_VeryTall_PerkName,Very Tall Stature,かなり高身長
 PartnerPerk_VeryTall_PerkDescription,"Dramatically increases size and combat reach, reduces stealth, and raises caloric needs.",
 PartnerPerk_WeightEmaciated_PerkName,Dangerously Low Weight,痩せ過ぎ
 PartnerPerk_WeightEmaciated_PerkDescription,"Dangerously reduces body weight, compromising immune system, energy levels and insulation.",
-PartnerPerk_WeightFat_PerkName,High Weight,ぽっちゃり
+PartnerPerk_WeightFat_PerkName,High Weight,肥満
 PartnerPerk_WeightFat_PerkDescription,"Increase body weight, slightly boosting fat reserves and insulation while reducing stamina by a small amount.",
 PartnerPerk_WeightOverweight_PerkName,Moderately High Weight,ぽっちゃり
 PartnerPerk_WeightOverweight_PerkDescription,"Increase body weight, slightly boosting fat reserves and insulation while reducing stamina by a small amount.",
@@ -1928,7 +1928,7 @@ Agent_Bear_AgentName,Bear,クマ
 Agent_Bear_AgentDescription,A massive bear moves heavily through the forest.,巨大な熊が森の奥を重々しく進んでいく。
 Agent_Bear_Interactions[0].ButtonName,Approach,近づく
 Agent_Bear_AgentActions[4].ActionLocalizedName,Player Encounter  Interact with the Player_1,
-Agent_Beaver_AgentName,Beaver,
+Agent_Beaver_AgentName,Beaver,ビーバー
 Agent_Beaver_Interactions[0].ButtonName,Approach,近づく
 Agent_Bee1_AgentName,Bee1,
 Agent_Bee2_AgentName,Bee2,
@@ -2052,27 +2052,27 @@ BurrowFox_CardName,Fox Burrow,キツネの巣穴
 BurrowFox2_CardName,Fox Burrow,キツネの巣穴
 BurrowFoxAbandoned_CardName,Abandoned Fox Burrow,捨てられたキツネの巣穴
 BurrowFoxAbandoned2_CardName,Abandoned Fox Burrow,捨てられたキツネの巣穴
-DamBeaverHalfBuilt_CardName,Half Built Beaver Dam,
-DamBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,
+DamBeaverHalfBuilt_CardName,Half Built Beaver Dam,作りかけのビーバーダム
+DamBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,安定性
 DamBeaverHalfBuilt_DismantleActions[0].ActionName,Deconstruct,解体する
-DamBeaverStable_CardName,Beaver Dam,
-DamBeaverStable_SpoilageTime.CardStatName,Stability,
+DamBeaverStable_CardName,Beaver Dam,ビーバーダム
+DamBeaverStable_SpoilageTime.CardStatName,Stability,安定性
 DamBeaverStable_DismantleActions[0].ActionName,Deconstruct,解体する
-DamBeaverUnstable_CardName,Unstable Beaver Dam,
-DamBeaverUnstable_SpoilageTime.CardStatName,Stability,
+DamBeaverUnstable_CardName,Unstable Beaver Dam,ビーバーダム
+DamBeaverUnstable_SpoilageTime.CardStatName,Stability,安定性
 DamBeaverUnstable_DismantleActions[0].ActionName,Deconstruct,解体する
 DefaultTracksCard_CardName,Tracks!,足跡！
 DefaultTracksCard_CardDescription,Something left tracks!,何かの足跡があった！
 DefaultTracksCard_AlternateNames[0].Name,Blood Trail,血痕
 DefaultTracksCard_SpoilageTime.CardStatName,Freshness,鮮度
-LodgeBeaverHalfBuilt_CardName,Half Built Beaver Lodge,
-LodgeBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,
+LodgeBeaverHalfBuilt_CardName,Half Built Beaver Lodge,作りかけのビーバーの巣
+LodgeBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,安定性
 LodgeBeaverHalfBuilt_DismantleActions[0].ActionName,Deconstruct,解体する
-LodgeBeaverStable_CardName,Beaver Lodge,
-LodgeBeaverStable_SpoilageTime.CardStatName,Stability,
+LodgeBeaverStable_CardName,Beaver Lodge,ビーバーの巣
+LodgeBeaverStable_SpoilageTime.CardStatName,Stability,安定性
 LodgeBeaverStable_DismantleActions[0].ActionName,Deconstruct,解体する
-LodgeBeaverUnstable_CardName,Unstable Beaver Lodge,
-LodgeBeaverUnstable_SpoilageTime.CardStatName,Stability,
+LodgeBeaverUnstable_CardName,Unstable Beaver Lodge,不安定なビーバーの巣
+LodgeBeaverUnstable_SpoilageTime.CardStatName,Stability,安定性
 LodgeBeaverUnstable_DismantleActions[0].ActionName,Deconstruct,解体する
 RiverFishermanWest_UsageDurability.CardStatName,Nutrition,栄養
 RiverFishermanWest_FuelCapacity.CardStatName,Hydration,水分
@@ -2399,7 +2399,7 @@ Bp_Basket_BpDutySetup.DutyName,Weave Basket,
 Bp_Basket_BpDutySetup.DutySummary,Weaving a basket.,
 Bp_BearCoatWWW_CardName,Bear Coat,クマのコート
 Bp_BearCoatWWW_UnlockConditionsDesc,More Leatherworking Needed,革加工のスキルが足りない
-Bp_BeeSkep_CardName,Bee Skep,
+Bp_BeeSkep_CardName,Bee Skep,ハチの巣箱
 Bp_BeeSkep_CardDescription,An artificial beehive.,
 Bp_BeeSkep_UnlockConditionsDesc,Empty Skep Needed,
 Bp_BeeSkepEmpty_CardName,Empty Skep,
@@ -2506,7 +2506,7 @@ Bp_ClothMedium_BpDutySetup.DutySummary,Sewing a medium cloth.,
 Bp_ClothMediumTreadle_CardName,Cloth,布
 Bp_ClothMediumTreadle_BpDutySetup.DutyName,Sew Medium Cloth,
 Bp_ClothMediumTreadle_BpDutySetup.DutySummary,Sewing a medium cloth.,
-Bp_ClothSack_CardName,Cloth Sack,
+Bp_ClothSack_CardName,Cloth Sack,布の袋
 Bp_ClothSack_CardDescription,"A cloth sack, good for carrying stuff around.",
 Bp_ClothSack_UnlockConditionsDesc,Large Cloth Needed,
 Bp_ClothSack_BpDutySetup.DutyName,Sew Cloth Sack,
@@ -2516,10 +2516,10 @@ Bp_ShirtCloth_CardDescription,Should protect me a bit from bug bites and the sun
 Bp_ShirtCloth_UnlockConditionsDesc,Cloth Needed,布が足りない
 Bp_ClothShirt_BpDutySetup.DutyName,Sew Cloth Shirt,
 Bp_ClothShirt_BpDutySetup.DutySummary,Sewing a cloth shirt.,
-Bp_ClothSmall_CardName,Small Cloth,小さい布
+Bp_ClothSmall_CardName,Small Cloth,小さな布
 Bp_ClothSmall_BpDutySetup.DutyName,Sew Small Cloth,
 Bp_ClothSmall_BpDutySetup.DutySummary,Sewing a small cloth.,
-Bp_ClothSmallTreadle_CardName,Small Cloth,小さい布
+Bp_ClothSmallTreadle_CardName,Small Cloth,小さな布
 Bp_ClothSmallTreadle_BpDutySetup.DutyName,Sew Small Cloth,
 Bp_ClothSmallTreadle_BpDutySetup.DutySummary,Sewing a small cloth.,
 Bp_ClothTrousersQWE_CardName,Cloth Trousers,布のズボン
@@ -3458,13 +3458,13 @@ Bp_BearSpiritCallingQWR_CardDescription,"Temporarily binds a bear spirit to your
 Bp_BearSummoningQWR_CardName,Summoning Ritual,召喚の儀式
 Bp_BearSummoningQWR_CardDescription,"Temporarily binds a bear spirit to your soul, making you both a bit more like the other.",一時的に熊の精霊を魂に結び付け、少しずつ互いに似た存在となる。
 Bp_BearSummoningQWR_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
-Bp_BeaverEnchantment_CardName,Beaver Enchantment,
-Bp_BeaverEnchantment_CardDescription,"Enchants an object with the blessings of a beaver spirit, making you better at woodworking.",
+Bp_BeaverEnchantment_CardName,Beaver Enchantment,ビーバーの加護
+Bp_BeaverEnchantment_CardDescription,"Enchants an object with the blessings of a beaver spirit, making you better at woodworking.",ビーバーの精霊の加護を対象に付与し、木工スキルを高める。
 Bp_BeaverEnchantment_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
-Bp_BeaverSpiritCalling_CardName,Beaver Spirit Calling,
-Bp_BeaverSpiritCalling_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",
+Bp_BeaverSpiritCalling_CardName,Beaver Spirit Calling,ビーバーの精霊召喚
+Bp_BeaverSpiritCalling_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",一時的にビーバーの精霊を魂に結び付け、少しずつ互いに似た存在となる。
 Bp_BeaverSummoning_CardName,Summoning Ritual,召喚の儀式
-Bp_BeaverSummoning_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",
+Bp_BeaverSummoning_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",一時的にビーバーの精霊を魂に結び付け、少しずつ互いに似た存在となる。
 Bp_BeaverSummoning_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
 Bp_BlessGrove_CardName,Bless Grove,祝福の木立
 Bp_BoarBlessing_CardName,Blessing,祝福
@@ -4360,7 +4360,7 @@ Combat_EncounterBadger_EnemyGettingCloseLog.LogText,The badger charges at you!,�
 Combat_EncounterBadger_EnemyDefeatedEffects.ResultLog.LogText,The badger collapses on the floor.,アナグマが倒れた。
 Combat_EncounterBadger_EnemyEscapedEffects.ResultLog.LogText,The badger runs away.,アナグマが逃げた
 Combat_EncounterBadger_PlayerEscapedEffects.ResultLog.LogText,You disengage and escape from the badger...,アナグマから離れ、逃げることができた・・・
-Combat_EncounterBadger_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the badger...,アナグマのところから逃げた・・・
+Combat_EncounterBadger_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the badger...,アナグマから逃げた・・・
 Combat_EncounterBadger_StartingOptions.EventTitle,You see a Badger!,アナグマがいた！
 Combat_EncounterBadger_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterBear_EncounterTitle,Bear,クマに遭遇
@@ -4456,11 +4456,11 @@ Combat_EncounterBear_PlayerEscapedEffects.ResultLog.LogText,You retreat and esca
 Combat_EncounterBear_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the bear!,クマから逃げた！
 Combat_EncounterBear_StartingOptions.EventTitle,You see a Bear!,クマがいた！
 Combat_EncounterBear_StartingOptions.FightOptionText,Continue,続ける
-Combat_EncounterBeaver_EncounterTitle,Beaver,
-Combat_EncounterBeaver_EnemyName,the beaver,
-Combat_EncounterBeaver_EnemyActions[0].ActionLog.LogText,The beaver hisses at you.,
+Combat_EncounterBeaver_EncounterTitle,Beaver,ビーバーに遭遇
+Combat_EncounterBeaver_EnemyName,the beaver,ビーバー
+Combat_EncounterBeaver_EnemyActions[0].ActionLog.LogText,The beaver hisses at you.,ビーバーが威嚇してきた。
 Combat_EncounterBeaver_EnemyActions[0].SuccessLog.LogText,You are intimidated by the hiss...,威嚇が効いてる・・・
-Combat_EncounterBeaver_EnemyActions[1].ActionLog.LogText,The beaver tries to bite you!,
+Combat_EncounterBeaver_EnemyActions[1].ActionLog.LogText,The beaver tries to bite you!,ビーバーが噛んできた！
 Combat_EncounterBeaver_EnemyActions[1].SuccessLog.LogText,You fail to dodge its bite...,避けられなかった・・・
 Combat_EncounterBeaver_EnemyActions[1].FailureLog.LogText,You successfully dodge the bite...,なんとか避けた・・・
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.UnharmedResults[0].WoundLog.LogText,"Fortunately, the attack wasn't enough to hurt you.",全く痛くなかった。
@@ -4476,7 +4476,7 @@ Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[0].WoundLog.Lo
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[1].WoundLog.LogText,You got a bad bite mark from the attack!,噛まれた跡が残ってる！
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[2].WoundLog.LogText,The bite gave you a small laceration.,噛まれたところが少し切れてる。
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[3].WoundLog.LogText,You got an abrasion from the bite!,噛まれたところに擦り傷ができてる。
-Combat_EncounterBeaver_EnemyActions[2].ActionLog.LogText,The beaver tries to claw you!,
+Combat_EncounterBeaver_EnemyActions[2].ActionLog.LogText,The beaver tries to claw you!,ビーバーが引っ掻いてきた！
 Combat_EncounterBeaver_EnemyActions[2].SuccessLog.LogText,You fail to evade his claws...,避けきれなかった・・・
 Combat_EncounterBeaver_EnemyActions[2].FailureLog.LogText,You successfully dodge the clawing attack...,なんとか引っ掻きの攻撃を避けた・・・
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.UnharmedResults[0].WoundLog.LogText,"Fortunately, the attack wasn't enough to hurt you.",全く痛くなかった。
@@ -4492,14 +4492,14 @@ Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[0].WoundLog.Lo
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[1].WoundLog.LogText,You got some claw marks from the hit.,引っ掻かれた跡が残ってる。
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[2].WoundLog.LogText,You got a small cut from the claws.,爪が当たって少し切れてる。
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[3].WoundLog.LogText,You got a painful abrasion from the fox's claws.,キツネの爪で痛みを伴う擦り傷を負いました。
-Combat_EncounterBeaver_EnemyActions[3].ActionLog.LogText,The beaver tries to escape!,
-Combat_EncounterBeaver_EnemyActions[3].SuccessLog.LogText,The beaver starts running away...,
-Combat_EncounterBeaver_EnemyGettingCloseLog.LogText,The beaver gets in close.,
-Combat_EncounterBeaver_EnemyDefeatedEffects.ResultLog.LogText,The beaver collapses on the floor.,
-Combat_EncounterBeaver_EnemyEscapedEffects.ResultLog.LogText,The beaver disappears into the foliage...,
+Combat_EncounterBeaver_EnemyActions[3].ActionLog.LogText,The beaver tries to escape!,ビーバーは逃げようとしている！
+Combat_EncounterBeaver_EnemyActions[3].SuccessLog.LogText,The beaver starts running away...,ビーバーは逃げ出した・・・
+Combat_EncounterBeaver_EnemyGettingCloseLog.LogText,The beaver gets in close.,ビーバーが近づいてきた。
+Combat_EncounterBeaver_EnemyDefeatedEffects.ResultLog.LogText,The beaver collapses on the floor.,ビーバーが倒れた。
+Combat_EncounterBeaver_EnemyEscapedEffects.ResultLog.LogText,The beaver disappears into the foliage...,ビーバーは草木の中へと消えていった。
 Combat_EncounterBeaver_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
-Combat_EncounterBeaver_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the beaver...,
-Combat_EncounterBeaver_StartingOptions.EventTitle,You see a Beaver!,
+Combat_EncounterBeaver_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the beaver...,ビーバーから逃げた・・・
+Combat_EncounterBeaver_StartingOptions.EventTitle,You see a Beaver!,ビーバーがいた！
 Combat_EncounterBeaver_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterBoar_EncounterTitle,Boar,イノシシに遭遇
 Combat_EncounterBoar_EnemyName,the boar,イノシシ
@@ -4589,7 +4589,7 @@ Combat_EncounterBoar_EnemyGettingCloseLog.LogText,The boar charges at you!,イ�
 Combat_EncounterBoar_EnemyDefeatedEffects.ResultLog.LogText,The boar collapses to the ground.,イノシシが倒れた。
 Combat_EncounterBoar_EnemyEscapedEffects.ResultLog.LogText,The boar disappears into the foliage....,イノシシは草木の中へと消えていった。
 Combat_EncounterBoar_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape from the boar...,なんとかイノシシから逃げきった・・・
-Combat_EncounterBoar_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the boar!,イノシシから逃げた
+Combat_EncounterBoar_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the boar!,イノシシから逃げた！
 Combat_EncounterBoar_StartingOptions.EventTitle,You see a Boar!,イノシシがいた！
 Combat_EncounterBoar_StartingOptions.FightOptionText,Continue,続ける
 Combat_EncounterCraftheart_EncounterTitle,Craft-Heart,
@@ -4615,7 +4615,7 @@ Combat_EncounterDoe_F_EnemyGettingCloseLog.LogText,The doe is getting closer.,�
 Combat_EncounterDoe_F_EnemyDefeatedEffects.ResultLog.LogText,The doe collapses on the floor.,雌鹿が倒れた。
 Combat_EncounterDoe_F_EnemyEscapedEffects.ResultLog.LogText,The doe disappears into the distance...,雌鹿が消えた・・・
 Combat_EncounterDoe_F_PlayerEscapedEffects.ResultLog.LogText,You disengage and retreat.,雌鹿のところから離れた。
-Combat_EncounterDoe_F_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the doe.,雌鹿のところから逃げた。
+Combat_EncounterDoe_F_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the doe.,雌鹿から逃げた。
 Combat_EncounterDoe_StartingOptions.EventTitle,You see a Doe!,雌鹿がいた！
 Combat_EncounterDoe_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterDuckQWE_EncounterTitle,Duck,カモに遭遇
@@ -4808,20 +4808,20 @@ Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[0].WoundLog.LogTe
 Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[1].WoundLog.LogText,You got some claw marks from the hit.,引っ掻かれた跡が残ってる。
 Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[2].WoundLog.LogText,You got a small cut from the claws.,爪が当たって少し切れてる。
 Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[3].WoundLog.LogText,You got a painful abrasion from the fox's claws.,キツネの爪で痛みを伴う擦り傷を負いました。
-Combat_EncounterFox_EnemyActions[3].ActionLog.LogText,The fox tries to escape!,キツネが逃げようとした！
+Combat_EncounterFox_EnemyActions[3].ActionLog.LogText,The fox tries to escape!,キツネは逃げようとしている！
 Combat_EncounterFox_EnemyActions[3].SuccessLog.LogText,The fox starts running away...,キツネが逃げ出した・・・
-Combat_EncounterFox_EnemyGettingCloseLog.LogText,The fox gets in close.,キツネが
+Combat_EncounterFox_EnemyGettingCloseLog.LogText,The fox gets in close.,キツネが近づいてきた。
 Combat_EncounterFox_EnemyDefeatedEffects.ResultLog.LogText,The fox collapses on the floor.,近づいてきた。
 Combat_EncounterFox_EnemyEscapedEffects.ResultLog.LogText,The fox disappears into the foliage...,キツネが草木の中へと消えていった。
 Combat_EncounterFox_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
-Combat_EncounterFox_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the fox...,キツネのところから逃げた・・・
+Combat_EncounterFox_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the fox...,キツネから逃げた・・・
 Combat_EncounterFox_StartingOptions.EventTitle,You see a Fox!,キツネがいた！
 Combat_EncounterFox_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterHare_EncounterTitle,Hare,ノウサギに遭遇
 Combat_EncounterHare_EnemyName,the hare,ノウサギ
 Combat_EncounterHare_EnemyActions[0].ActionLog.LogText,The hare notices you...,ノウサギがあなたに気づく・・・
 Combat_EncounterHare_EnemyActions[0].SuccessLog.LogText,It looks at you cautiously...,警戒するようにあなたを見ている・・・
-Combat_EncounterHare_EnemyActions[1].ActionLog.LogText,The hare tries to escape!,ノウサギが逃げようとしている！
+Combat_EncounterHare_EnemyActions[1].ActionLog.LogText,The hare tries to escape!,ノウサギは逃げようとしている！
 Combat_EncounterHare_EnemyActions[1].SuccessLog.LogText,The hare starts running away...,ノウサギは逃げ出した・・・
 Combat_EncounterHare_EnemyGettingCloseLog.LogText,The hare gets in close.,ノウサギが近づいてきた。
 Combat_EncounterHare_EnemyDefeatedEffects.ResultLog.LogText,The hare collapses on the floor.,ノウサギは地面に倒れ込んだ。
@@ -5163,7 +5163,7 @@ Combat_EncounterStag_EnemyGettingCloseLog.LogText,The stag gets closer.,雄鹿�
 Combat_EncounterStag_EnemyDefeatedEffects.ResultLog.LogText,The stag collapses on the floor.,雄鹿が倒れた。
 Combat_EncounterStag_EnemyEscapedEffects.ResultLog.LogText,The stag disappears into the foliage...,雄鹿が草木の中へと消えていった。
 Combat_EncounterStag_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
-Combat_EncounterStag_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the stag...,雄鹿のところから逃げた・・・
+Combat_EncounterStag_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the stag...,雄鹿から逃げた・・・
 Combat_EncounterStag_StartingOptions.EventTitle,You see a Stag,雄鹿がいた
 Combat_EncounterStag_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterStalker_EncounterTitle,Stalker,忍者
@@ -5972,7 +5972,7 @@ MudHutConstructionDoorExitEast_CardName,Exit (East),出口（東）
 MudHutConstructionDoorExitEast_DismantleActions[0].ActionName,Exit,出る
 MudHutConstructionDoorExitEast_DismantleActions[0].FadeMessage,Exiting the Hut...,小屋の外へ移動中・・・
 MudHutConstructionDoorExitMain_CardName,Exit (Open),出口（開いている）
-MudHutConstructionDoorExitMain_AlternateNames[0].Name,Exit (Closed),
+MudHutConstructionDoorExitMain_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 MudHutConstructionDoorExitMain_DismantleActions[0].ActionName,Exit,出る
 MudHutConstructionDoorExitMain_DismantleActions[0].FadeMessage,Exiting the Hut...,小屋の外へ移動中・・・
 MudHutConstructionDoorExitMain_DismantleActions[1].ActionName,Close,閉じる
@@ -8511,7 +8511,7 @@ River_GrovePine_NorthernLakeBankQWE_OnStatsChangeActions[0].ActionName,Create Sm
 River_GrovePine_NorthernLakeBankQWE_OnStatsChangeActions[1].ActionName,Create Large Tree,大きな木を作る
 River_GrovePine_NorthernLakeBank_OnStatsChangeActions[2].ActionName,Create Birch Tree,シラカバの木を作る
 River_GrovePine_NorthernLakeBankQWE_OnStatsChangeActions[2].ActionName,Create a River if it is missing,川がない場合、新しく作る
-River_GrovePine_NorthernLakeBank_OnStatsChangeActions[4].ActionName*,Create a Wood Sorrel Patch if missing,スイバ群生地がなければ生成する
+River_GrovePine_NorthernLakeBank_OnStatsChangeActions[4].ActionName*,Create a Wood Sorrel Patch if missing,カタバミの群生地がなければ生成する
 River_GrovePine_NorthernLakeBank_OnStatsChangeActions[4].ActionName,Create an Invisible Levee if its missing,不可視の堤防が存在しない場合は生成する
 River_GrovePine_NorthernLakeBankQWE_DismantleActions[0].ActionName,Forage,資源を集める
 River_GrovePine_NorthernLakeBankQWE_DismantleActions[0].ActionDescription,Has a chance to give you food and herbs.,食料とハーブを入手できる。
@@ -8843,7 +8843,7 @@ River_GrovePine_SouthernLakeBankQWE_OnStatsChangeActions[0].ActionName,Create Sm
 River_GrovePine_SouthernLakeBankQWE_OnStatsChangeActions[1].ActionName,Create Pine Tree,松の木を生やす
 River_GrovePine_SouthernLakeBank_OnStatsChangeActions[2].ActionName,Create Birch Tree,シラカバの木を作る
 River_GrovePine_SouthernLakeBankQWE_OnStatsChangeActions[2].ActionName,Create a River if it is missing,川がない場合、新しく作る
-River_GrovePine_SouthernLakeBank_OnStatsChangeActions[4].ActionName,Create a Wood Sorrel Patch if missing,スイバ群生地がなければ生成する
+River_GrovePine_SouthernLakeBank_OnStatsChangeActions[4].ActionName,Create a Wood Sorrel Patch if missing,カタバミの群生地がなければ生成する
 River_GrovePine_SouthernLakeBankQWE_DismantleActions[0].ActionName,Forage,資源を集める
 River_GrovePine_SouthernLakeBankQWE_DismantleActions[0].ActionDescription,Has a chance to give you food and herbs.,食料とハーブを入手できる。
 River_GrovePine_SouthernLakeBankQWE_DismantleActions[0].RequiredReceivingDurabilities.FailMessage,There's nothing else to forage here.,もう採取できる物がない。
@@ -9715,13 +9715,13 @@ Path_DampHollowFromCave_CardName,Narrow Tunnel,狭いトンネル
 Path_DampHollowFromCave_DismantleActions[0].ActionName,Enter,入る
 Path_DampHollowFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_FangvaleFromWolfCave_CardName,Exit (Open),出口（開いている）
-Path_FangvaleFromWolfCave_AlternateNames[0].Name,Exit (Closed),
+Path_FangvaleFromWolfCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_FangvaleFromWolfCave_DismantleActions[0].ActionName,Exit,出口
 Path_FangvaleFromWolfCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_FangvaleFromWolfCave_DismantleActions[1].ActionName,Close,閉じる
 Path_FangvaleFromWolfCave_DismantleActions[2].ActionName,Open,開ける
 Path_GreenfallsFromWaterfallCave_CardName,Exit (Open),出口（開いている）
-Path_GreenfallsFromWaterfallCave_AlternateNames[0].Name,Exit (Closed),
+Path_GreenfallsFromWaterfallCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_GreenfallsFromWaterfallCave_CardInteractions[0].ActionName,Wet,濡らす
 Path_GreenfallsFromWaterfallCave_CardInteractions[1].ActionName,Fill,注ぐ
 Path_GreenfallsFromWaterfallCave_DismantleActions[1].ActionName,Take a Shower,シャワーを浴びる
@@ -9730,37 +9730,37 @@ Path_GreenfallsFromWaterfallCave_DismantleActions[0].FadeMessage,Exiting the Cav
 Path_GreenfallsFromWaterfallCave_DismantleActions[2].ActionName,Close,閉じる
 Path_GreenfallsFromWaterfallCave_DismantleActions[3].ActionName,Open,開ける
 Path_OldHollowFromCave_CardName,Exit (Open),出口（開いている）
-Path_OldHollowFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_OldHollowFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_OldHollowFromCave_DismantleActions[0].ActionName,Exit,出る
 Path_OldHollowFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_OldHollowFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_OldHollowFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_PineSlopesFromCave_CardName,Exit (Open),出口（開いている）
-Path_PineSlopesFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_PineSlopesFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_PineSlopesFromCave_DismantleActions[0].ActionName,Exit,出口
 Path_PineSlopesFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_PineSlopesFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_PineSlopesFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_RiverPassFromCave_CardName,Exit (Open),出口（開いている）
-Path_RiverPassFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_RiverPassFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_RiverPassFromCave_DismantleActions[0].ActionName,Exit,出口
 Path_RiverPassFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_RiverPassFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_RiverPassFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_RockyPinesFromBearCave_CardName,Exit (Open),出口（開いている）
-Path_RockyPinesFromBearCave_AlternateNames[0].Name,Exit (Closed),
+Path_RockyPinesFromBearCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_RockyPinesFromBearCave_DismantleActions[0].ActionName,Exit,出る
 Path_RockyPinesFromBearCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_RockyPinesFromBearCave_DismantleActions[1].ActionName,Close,閉じる
 Path_RockyPinesFromBearCave_DismantleActions[2].ActionName,Open,開ける
 Path_ShadyThicketFromCave_CardName,Exit (Open),出口（開いている）
-Path_ShadyThicketFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_ShadyThicketFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_ShadyThicketFromCave_DismantleActions[0].ActionName,Exit,出る
 Path_ShadyThicketFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_ShadyThicketFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_ShadyThicketFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_StillHollowFromCave_CardName,Exit (Open),出口（開いている）
-Path_StillHollowFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_StillHollowFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_StillHollowFromCave_DismantleActions[0].ActionName,Exit,出る
 Path_StillHollowFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_StillHollowFromCave_DismantleActions[1].ActionName,Close,閉じる
@@ -9972,13 +9972,13 @@ Event_BearSpiritSummoningGranted_DismantleActions[0].ActionName,Continue,続け�
 Event_BearSpiritUsedAllPowerQWR_CardName,Bear Spirit,クマの精霊
 Event_BearSpiritUsedAllPowerQWR_CardDescription,The Spirit used all its power and is now leaving you.,精霊は力を使い切ってしまった。精霊の気配は消えた。
 Event_BearSpiritUsedAllPowerQWR_DismantleActions[0].ActionName,Continue,続ける
-Event_BeaverSpiritAngry_CardName,Beaver Spirit,
+Event_BeaverSpiritAngry_CardName,Beaver Spirit,ビーバーの精霊
 Event_BeaverSpiritAngry_CardDescription,Spirit is not impressed.,精霊が呆れてる。
 Event_BeaverSpiritAngry_DismantleActions[0].ActionName,Continue,続ける
 Event_BeaverSpiritBlessingGranted_CardName,Blessing,祝福
 Event_BeaverSpiritBlessingGranted_DismantleActions[0].ActionName,Continue,続ける
-Event_BeaverSpiritLeft_CardName,Beaver Spirit,
-Event_BeaverSpiritLeft_CardDescription,The Beaver Spirit leaves you for now.,
+Event_BeaverSpiritLeft_CardName,Beaver Spirit,ビーバーの精霊
+Event_BeaverSpiritLeft_CardDescription,The Beaver Spirit leaves you for now.,ビーバーの精霊はどこかに行ってしまった。
 Event_BeaverSpiritLeft_DismantleActions[0].ActionName,Continue,続ける
 Event_BeaverSpiritSummoning_CardName,Summoning Ritual,召喚の儀式
 Event_BeaverSpiritSummoning_CardDescription,Where a spirit is temporarily bound to your soul.,精霊が一時的に魂と結び付くこと
@@ -9987,7 +9987,7 @@ Event_BeaverSpiritSummoning_DismantleActions[1].ActionName,Ignore,無視する
 Event_BeaverSpiritSummoningGranted_CardName,Summoning Ritual,召喚の儀式
 Event_BeaverSpiritSummoningGranted_CardDescription,You sucessfully completed the ritual. The spirit is now temporarily a part of you.,儀式が成功しました。これで精霊が一時的にあなたの一部になりました。
 Event_BeaverSpiritSummoningGranted_DismantleActions[0].ActionName,Continue,続ける
-Event_BeaverSpiritUsedAllPower_CardName,Beaver Spirit,
+Event_BeaverSpiritUsedAllPower_CardName,Beaver Spirit,ビーバーの精霊
 Event_BeaverSpiritUsedAllPower_CardDescription,The Spirit used all its power and is now leaving you.,精霊は力を使い切ってしまった。精霊の気配は消えた。
 Event_BeaverSpiritUsedAllPower_DismantleActions[0].ActionName,Continue,続ける
 Event_BoarSpiritAngry_CardName,Boar Spirit,イノシシの精霊
@@ -11682,7 +11682,7 @@ WolfsbanePlantedMature_CardInteractions[1].ActionName,Harvest,収穫
 WolfsbanePlantedMature_DismantleActions[0].ActionName,Harvest,収穫
 WolfsbanePlantedMature_DismantleActions[1].ActionName,Harvest,収穫
 WolfsbanePlantedMature_DismantleActions[2].ActionName,Destroy,破壊する
-WoodSorrelPatch_CardName,Wood Sorrel Patch,スイバの群生地
+WoodSorrelPatch_CardName,Wood Sorrel Patch,カタバミの群生地
 WoodSorrelPatch_CardDescription,"Found in pine groves adjacent to lakes or rivers and acts as a good source of vitamins. Can be used as bedding material, animal feed or human food.",湖や川に隣接する松林で見つかり、優れたビタミン源となる。寝床材、家畜の飼料、人の食料として利用できる。
 WoodSorrelPatch_AlternateNames[0].Name,Blooming Wood Sorrel Patch,
 WoodSorrelPatch_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
@@ -11697,15 +11697,15 @@ WoodSorrelPatch_CardInteractions[2].RequiredReceivingDurabilities.FailMessage,No
 WoodSorrelPatch_CardInteractions[3].ActionName,Clear,取り除く
 WoodSorrelPatch_DismantleActions[0].ActionName,Harvest,収穫
 WoodSorrelPatch_DismantleActions[0].RequiredReceivingDurabilities.FailMessage,Nothing left to harvest,収穫できるものはない
-WoodSorrelPlantedDormant_CardName,Dormant Wood Sorrel,休眠中のスイバ
+WoodSorrelPlantedDormant_CardName,Dormant Wood Sorrel,休眠中のカタバミ
 WoodSorrelPlantedDormant_CardDescription,"Found in pine groves next to rivers and lakes; needs medium to high acidity, medium to high nutrients and low to medium hydration.\n\nWill grow when conditions are right.",川や湖の近くの松林で見つかる。酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）を必要とする。\n\n条件が整えば成長する。
 WoodSorrelPlantedDormant_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelPlantedDormant_SpecialDurability2.CardStatName,Health,健康度
-WoodSorrelPlantedDormant_SpecialDurability2.OnFull.ActionDescription,Wood Sorrel recovered!,スイバが回復した！
+WoodSorrelPlantedDormant_SpecialDurability2.OnFull.ActionDescription,Wood Sorrel recovered!,カタバミが回復した！
 WoodSorrelPlantedDormant_SpecialDurability3.CardStatName,Mite Infestation,ダニの発生
 WoodSorrelPlantedDormant_SpecialDurability4.CardStatName,Fungal Infection,菌の感染
 WoodSorrelPlantedDormant_DismantleActions[0].ActionName,Destroy,破壊する
-WoodSorrelPlantedGrowing_CardName,Growing Wood Sorrel,成長中のスイバ
+WoodSorrelPlantedGrowing_CardName,Growing Wood Sorrel,成長中のカタバミ
 WoodSorrelPlantedGrowing_CardDescription,"Found in pine groves next to rivers and lakes; needs medium to high acidity, medium to high nutrients and low to medium hydration.",川や湖の近くの松林で見つかる。酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）を必要とする。
 WoodSorrelPlantedGrowing_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelPlantedGrowing_Progress.CardStatName,Growth,成長
@@ -11713,7 +11713,7 @@ WoodSorrelPlantedGrowing_SpecialDurability2.CardStatName,Health,健康度
 WoodSorrelPlantedGrowing_SpecialDurability3.CardStatName,Mite Infestation,ダニの発生
 WoodSorrelPlantedGrowing_SpecialDurability4.CardStatName,Fungal Infection,菌の感染
 WoodSorrelPlantedGrowing_DismantleActions[0].ActionName,Destroy,破壊する
-WoodSorrelPlantedMature_CardName,Wood Sorrel,スイバ
+WoodSorrelPlantedMature_CardName,Wood Sorrel,カタバミ
 WoodSorrelPlantedMature_CardDescription,"Found in pine groves next to rivers and lakes; needs medium to high acidity, medium to high nutrients and low to medium hydration.",川や湖の近くの松林で見つかる。酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）を必要とする。
 WoodSorrelPlantedMature_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelPlantedMature_SpecialDurability2.CardStatName,Health,健康度
@@ -12170,7 +12170,7 @@ CowFreeFemale_CardInteractions[3].RequiredReceivingDurabilities.FailMessage,Not 
 CowFreeFemale_CardInteractions[4].ActionName,Kill,絞める
 CowFreeFemale_DismantleActions[0].ActionName,Care,手入れ
 CowFreeFemale_DismantleActions[1].ActionName,Release to the wild,
-CowFreeMale_CardName,Bull,オス牛
+CowFreeMale_CardName,Bull,牡牛
 CowFreeMale_CardDescription,Could slaughter it for its meat and leather or let it impregnate cows.,肉や革のために屠殺するか、雌牛と繁殖させられる。
 CowFreeMale_SpoilageTime.CardStatName,Satiation,空腹度
 CowFreeMale_SpoilageTime.OnZero.ActionName,Oh no!,うわ！
@@ -12370,7 +12370,7 @@ PartridgeMaleTied_DismantleActions[0].ActionName,Free,逃がす
 PartridgeMaleTied_DismantleActions[1].ActionName,Kill,絞める
 Bees_CardName,Bees,
 Bees_CardDescription,Needed to start new colonies.,
-Bees_SpoilageTime.CardStatName,Torpor,
+Bees_SpoilageTime.CardStatName,Torpor,不活発さ
 Bees_SpoilageTime.OnZero.ActionDescription,The bees escaped!,
 Bees_CardInteractions[0].ActionName,Smoke,煙
 QueenBee_CardName,Queen Bee,
@@ -12867,9 +12867,9 @@ NettleLeavesBlanchedBoiled_SpecialDurability4.CardStatName,Boil,茹でる
 NettleLeavesBlanchedBoiledQWE_CardInteractions[0].ActionName,Grind,磨り潰す
 NettleLeavesBlanchedBoiled_DismantleActions[0].ActionName,Eat,食べる
 TumourBoiled_CardName,Boiled Growth,
-TumourBoiled_CardDescription,A strange and ominous piece of meat.,
+TumourBoiled_CardDescription,A strange and ominous piece of meat.,奇妙で不吉な肉の塊。
 TumourBoiled_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourBoiled_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourBoiled_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourBoiled_FuelCapacity.CardStatName,Temperature,温度
 TumourBoiled_SpecialDurability2.CardStatName,Quality,クオリティ
 TumourBoiled_SpecialDurability4.CardStatName,Boil,茹でる
@@ -12935,7 +12935,7 @@ Carcass_BearCarcassSkinned_CardInteractions[0].ActionName,Disembowel,内臓を�
 Carcass_BearCarcassSkinned_CardInteractions[1].ActionName,Harvest Haunch Meat,腿肉を切り出す
 Carcass_BearCarcassSkinned_CardInteractions[2].ActionName,Harvest Loin Meat,ロース肉を切り出す
 Carcass_BearCarcassSkinned_CardInteractions[3].ActionName,Harvest Shoulder Meat,肩肉を切り出す
-Carcass_BeaverCarcass_CardName,Beaver Carcass,
+Carcass_BeaverCarcass_CardName,Beaver Carcass,ビーバーの死骸
 Carcass_BeaverCarcass_CardDescription,Need a knife to properly process it.,ナイフがないとうまく解体できない。
 Carcass_BeaverCarcass_SpoilageTime.CardStatName,Spoilage,腐敗
 Carcass_BeaverCarcass_SpoilageTime.OnFull.ActionDescription,Badger Spoiled!,アナグマが腐った！
@@ -13629,20 +13629,20 @@ WheatFlourRaw_SpecialDurability3.CardStatName,Mill,製粉
 WheatFlourRaw_SpecialDurability4.CardStatName,Boil,茹でる
 WheatFlourRaw_CardInteractions[0].ActionName,Soak,浸す
 WheatFlourRaw_OnStatsChangeActions[0].ActionName,Add QuernMillingBonus to Quality,石臼ボーナスをクオリティに追加
-WoodSorrelDry_CardName,Dry Wood Sorrel,乾燥したスイバ
+WoodSorrelDry_CardName,Dry Wood Sorrel,乾燥したカタバミ
 WoodSorrelDry_CardDescription,High in vitamins. Can be used as animal feed or human food.,ビタミンを豊富に含む。家畜の餌や人間の食べ物として利用できる。
 WoodSorrelDry_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelDry_SpoilageTime.CardStatName,Spoilage,腐敗
-WoodSorrelDry_SpoilageTime.OnFull.ActionDescription,Wood Sorrel Spoiled!,スイバが腐敗した！
+WoodSorrelDry_SpoilageTime.OnFull.ActionDescription,Wood Sorrel Spoiled!,カタバミが腐敗した！
 WoodSorrelDry_Progress.CardStatName,Nutrition,栄養
 WoodSorrelDry_DismantleActions[0].ActionName,Eat,食べる
-WoodSorrelRaw_CardName,Fresh Wood Sorrel,新鮮なスイバ
+WoodSorrelRaw_CardName,Fresh Wood Sorrel,新鮮なカタバミ
 WoodSorrelRaw_CardDescription,High in vitamins. Can be used as animal feed or human food.,ビタミンを豊富に含む。家畜の餌や人間の食べ物として利用できる。
 WoodSorrelRaw_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelRaw_FuelCapacity.CardStatName,Wetness,水分
 WoodSorrelRaw_FuelCapacity.OnZero.ActionDescription,Wood Sorrel dried!,カタバミが乾燥した！
 WoodSorrelRaw_Progress.CardStatName,Growth,成長
-WoodSorrelRaw_Progress.OnFull.ActionDescription,Wood Sorrel has taken.,スイバが根付いた。
+WoodSorrelRaw_Progress.OnFull.ActionDescription,Wood Sorrel has taken.,カタバミが根付いた。
 WoodSorrelRaw_SpecialDurability2.CardStatName,Quality,クオリティ
 WoodSorrelRaw_SpecialDurability4.CardStatName,Boil,茹でる
 WoodSorrelRaw_DismantleActions[0].ActionName,Eat,食べる
@@ -14550,12 +14550,12 @@ SquirrelRaw_SpecialDurability1.CardStatName*,Cook,料理する
 SquirrelRaw_SpecialDurability2.CardStatName*,Quality,クオリティ
 SquirrelRaw_SpecialDurability4.CardStatName,Boil,茹でる
 SquirrelRaw_DismantleActions[2].ActionName,Eat,食べる
-TumourRaw_CardName,Strange Growth,
-TumourRaw_CardDescription,A strange and ominous piece of meat.\n\nCan be cooked or dried to last longer.,
+TumourRaw_CardName,Strange Growth,奇妙な腫瘍
+TumourRaw_CardDescription,A strange and ominous piece of meat.\n\nCan be cooked or dried to last longer.,奇妙で不吉な肉の塊。\n\n焼いたり乾燥したら長持ちする。
 TumourRaw_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourRaw_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourRaw_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourRaw_UsageDurability.CardStatName,Drying,乾燥中
-TumourRaw_UsageDurability.OnFull.ActionDescription,Tumour dried!,
+TumourRaw_UsageDurability.OnFull.ActionDescription,Tumour dried!,腫瘍が乾燥した！
 TumourRaw_FuelCapacity.CardStatName,Temperature,温度
 TumourRaw_SpecialDurability1.CardStatName,Cook,料理する
 TumourRaw_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -15578,7 +15578,7 @@ PieRaw_CardInteractions[41].ActionName,Add Garlic,ワイルドガーリックを
 PieRaw_CardInteractions[41].RequiredReceivingDurabilities.FailMessage,No more room.,
 PieRaw_CardInteractions[42].ActionName,Add Flour,粉を入れる
 PieRaw_CardInteractions[42].RequiredReceivingDurabilities.FailMessage,No more room.,
-PieRaw_CardInteractions[43].ActionName,Add Wood Sorrel,スイバを加える
+PieRaw_CardInteractions[43].ActionName,Add Wood Sorrel,カタバミを加える
 PieRaw_CardInteractions[43].RequiredReceivingDurabilities.FailMessage,No more room.,
 PineNutsRoasted_CardName,Roasted Pine Nuts,焼いた松の実
 PineNutsRoasted_CardDescription,Can be eaten or used as seasoning.,食べることも、調味料として使うこともできる。
@@ -15775,18 +15775,18 @@ SquirrelCooked_DismantleActions[0].ActionName,Eat,食べる
 TumourCooked_CardName,Cooked Growth,
 TumourCooked_CardDescription,A strange and ominous piece of meat.\n\nCan be dried to last longer.,
 TumourCooked_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourCooked_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourCooked_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourCooked_UsageDurability.CardStatName,Drying,乾燥中
-TumourCooked_UsageDurability.OnFull.ActionDescription,Tumour dried!,
+TumourCooked_UsageDurability.OnFull.ActionDescription,Tumour dried!,腫瘍が乾燥した！
 TumourCooked_FuelCapacity.CardStatName,Temperature,温度
 TumourCooked_SpecialDurability1.CardStatName,Burned,焦げた
 TumourCooked_SpecialDurability2.CardStatName,Quality,クオリティ
 TumourCooked_SpecialDurability4.CardStatName,Boil,茹でる
 TumourCooked_DismantleActions[0].ActionName,Eat,食べる
-TumourDried_CardName,Dried Growth,
-TumourDried_CardDescription,A strange and ominous piece of meat.,
+TumourDried_CardName,Dried Growth,乾燥した腫瘍
+TumourDried_CardDescription,A strange and ominous piece of meat.,奇妙で不吉な肉の塊。
 TumourDried_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourDried_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourDried_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourDried_FuelCapacity.CardStatName,Temperature,温度
 TumourDried_SpecialDurability1.CardStatName,Burned,焦げた
 TumourDried_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -16033,7 +16033,7 @@ ClayStoragePotUnsealed_CardInteractions[0].ActionName,Seal,塞ぐ
 ClayStoragePot_DismantleActions[0].ActionName,Place,置く
 ClayStoragePot_DismantleActions[1].ActionName,Urinate,放尿する
 ClayStoragePot_DismantleActions[2].ActionName,Urinate,放尿する
-ClothSack_CardName,Cloth Sack,
+ClothSack_CardName,Cloth Sack,布の袋
 ClothSack_CardDescription,Increases your carrying capacity.\n\n <b>CAN BE EQUIPPED ON EQUIPMENT SLOTS</b>,持ち物の許容量が増える。\n\n<b>道具スロット</b>で装備できる。
 ClothSack_SpecialDurability3.CardStatName,Blessed,祝福を受けている
 FermentationBin_CardName,Sealed Fermentation Bin,封のされた発酵箱
@@ -19452,16 +19452,16 @@ SkinLeatherVeryLarge_CardInteractions[4].ActionName,Treat,手入れする
 SkinLeatherVeryLarge_CardInteractions[4].ActionDescription,Treat with Fat,脂を擦り込む
 SkinLeatherVeryLarge_CardInteractions[5].ActionName,Wash,洗う
 SkinLeatherVeryLarge_DismantleActions[0].ActionName,Place,置く
-ClothLarge_CardName,Large Cloth,大きい布
+ClothLarge_CardName,Large Cloth,大きな布
 ClothLarge_FuelCapacity.CardStatName,Wetness,濡れ具合
 ClothLarge_SpecialDurability2.CardStatName,Quality,クオリティ
 ClothLarge_DismantleActions[1].ActionName,Rip Cloth,布を破る
-ClothSmall_CardName,Small Cloth,小さい布
+ClothSmall_CardName,Small Cloth,小さな布
 ClothSmall_FuelCapacity.CardStatName,Wetness,濡れ具合
 ClothSmall_Progress.CardStatName,Filth,汚れ
 ClothSmall_SpecialDurability2.CardStatName,Quality,クオリティ
 ClothSmall_CardInteractions[0].ActionName,Wash,洗う
-ClothVeryLarge_CardName,Very Large Cloth,かなり大きい布
+ClothVeryLarge_CardName,Very Large Cloth,かなり大きな布
 ClothVeryLarge_DismantleActions[0].ActionName,Rip Cloth,布を破る
 Cord_CardName,Cord,コード
 Cord_CardDescription,Strong and Reliable.,丈夫で信用できる。
@@ -21660,10 +21660,10 @@ LQ_WolfsbanePowder_SpecialDurability2.CardStatName,Quality,クオリティ
 LQ_WolfsbanePowder_CardInteractions[0].ActionName,Add,入れる
 LQ_WolfsbanePowder_DismantleActions[0].ActionName,Take Out,取り出す
 LQ_WolfsbanePowder_DismantleActions[1].ActionName,Take Out 10,10掴み取り出す
-LQ_WoodSorrelTea_CardName,Wood Sorrel Tea,スイバ茶
+LQ_WoodSorrelTea_CardName,Wood Sorrel Tea,カタバミ茶
 LQ_WoodSorrelTea_CardDescription,High in vitamins. Boosts wellbeing and urination but gives nausea on high doses.,ビタミンが豊富。幸福感と利尿を促進するが、大量摂取で吐き気を催す。
 LQ_WoodSorrelTea_SpoilageTime.CardStatName,Bacteria,細菌
-LQ_WoodSorrelTea_SpoilageTime.OnFull.ActionDescription,Appleweed Tea Spoiled!,スイバ茶が腐った！
+LQ_WoodSorrelTea_SpoilageTime.OnFull.ActionDescription,Appleweed Tea Spoiled!,カタバミ茶が腐った！
 LQ_WoodSorrelTea_FuelCapacity.CardStatName,Liquid Temperature,液体の温度
 LQ_WoodSorrelTea_Progress.CardStatName,Thickness,濃厚さ
 LQ_WoodSorrelTea_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -21872,7 +21872,7 @@ LQ_StewWater_CardInteractions[57].RequiredReceivingDurabilities.SpecificFailMess
 LQ_StewWater_CardInteractions[60].ActionName,Add Flour,粉を入れる
 LQ_StewWater_CardInteractions[60].RequiredReceivingDurabilities.SpecificFailMessages[0].Message,The mixture is too thick...,濃度が高すぎる・・・
 LQ_StewWater_CardInteractions[60].RequiredReceivingDurabilities.SpecificFailMessages[1].Message,Not hot enough...,もっと温めないと・・・
-LQ_StewWater_CardInteractions[63].ActionName,Add Wood Sorrel,スイバを加える
+LQ_StewWater_CardInteractions[63].ActionName,Add Wood Sorrel,カタバミを加える
 LQ_StewWater_DismantleActions[0].ActionName,Drink,飲む
 LQ_StewWater_DismantleActions[1].ActionName,Stir,混ぜる
 LQ_StewWater_CookingRecipes[0].ActionName,Absorb,吸収する
@@ -22726,18 +22726,18 @@ SnareTrapTriggered_SpecialDurability3.CardStatName,Blessed,祝福を受けてい
 ImprovedSnareTrapTriggered_DismantleActions[0].ActionName,Rearm Trap,罠を再装備する
 SnareTrapTriggered_DismantleActions[1].ActionName,Disassemble trap,罠を解体する
 ImprovedSnareTrapTriggered_InventorySlotsText,PLACE BAIT HERE,ここに餌を置く
-Beehive_CardName,Beehive,
-Beehive_CardDescription,Should probably smoke it before attempting anything.,
-Beehive_SpoilageTime.CardStatName,Torpor,
+Beehive_CardName,Beehive,ハチの巣
+Beehive_CardDescription,Should probably smoke it before attempting anything.,手を出す前に、煙で燻したほうがいいだろう。
+Beehive_SpoilageTime.CardStatName,Torpor,不活発さ
 Beehive_CardInteractions[0].ActionName,Smoke,煙
 Beehive_DismantleActions[0].ActionName,Harvest,収穫
-Beehive_DismantleActions[0].ActionDescription,This could be dangerous!,
+Beehive_DismantleActions[0].ActionDescription,This could be dangerous!,危険かもしれない！
 Beehive_DismantleActions[1].ActionName,Harvest,収穫
-Beehive_DismantleActions[1].ActionDescription,It should be safer now.,
-BeeSkep_CardName,Bee Skep,
+Beehive_DismantleActions[1].ActionDescription,It should be safer now.,たぶん今は安全だ。
+BeeSkep_CardName,Bee Skep,ハチの巣箱
 BeeSkep_CardDescription,An artificial beehive. Should make sure it has enough honey or honeywater to help it grow.\n\nWill produce honey during spring and summer provided there are enough flowers in the area.,
 BeeSkep_AlternateNames[0].Name,Swarming Bee Skep,
-BeeSkep_SpoilageTime.CardStatName,Torpor,
+BeeSkep_SpoilageTime.CardStatName,Torpor,不活発さ
 BeeSkep_UsageDurability.CardStatName,Population,
 BeeSkep_UsageDurability.OnZero.ActionName,Skep Died!,
 BeeSkep_UsageDurability.OnFull.ActionDescription,The Skep is swarming!,
@@ -22749,11 +22749,11 @@ BeeSkep_CardInteractions[1].RequiredReceivingDurabilities.FailMessage,Doesn't ne
 BeeSkep_CardInteractions[2].ActionName,Trap Bees,
 BeeSkep_CardInteractions[3].ActionName,Trap Bees,
 BeeSkep_DismantleActions[0].ActionName,Harvest,収穫
-BeeSkep_DismantleActions[0].ActionDescription,This could be dangerous!,
+BeeSkep_DismantleActions[0].ActionDescription,This could be dangerous!,危険かもしれない！
 BeeSkep_DismantleActions[1].ActionName,Harvest,収穫
-BeeSkep_DismantleActions[1].ActionDescription,It should be safer now.,
-BeeSkepEmpty_CardName,Bee Skep,
-BeeSkepEmpty_CardDescription,"An empty artificial beehive.  It needs a queen, some bees and a honeycomb to work.",
+BeeSkep_DismantleActions[1].ActionDescription,It should be safer now.,たぶん今は安全だ。
+BeeSkepEmpty_CardName,Bee Skep,ハチの巣箱
+BeeSkepEmpty_CardDescription,"An empty artificial beehive.  It needs a queen, some bees and a honeycomb to work.",空の人工のハチの巣箱。機能させるには、女王蜂、働き蜂、巣板が必要。
 BogIronPatch_CardName,Bog Iron Patch,
 BogIronPatch_CardDescription,Bog iron can be extracted from here.\n\nReplenishes over time.,
 BogIronPatch_SpoilageTime.CardStatName,Yield,収穫量
@@ -22940,7 +22940,7 @@ Mudling_CardName,Mudling,ドロヌー
 Mudling_CardDescription,Mudling,ドロヌー
 BeeSkepSwarming_CardName,Swarming Bee Skep,
 BeeSkepSwarming_CardDescription,"This hive is swarming, I should use a sack to capture the new queen.",
-BeeSkepSwarming_SpoilageTime.CardStatName,Torpor,
+BeeSkepSwarming_SpoilageTime.CardStatName,Torpor,不活発さ
 BeeSkepSwarming_UsageDurability.CardStatName,Population,
 BeeSkepSwarming_FuelCapacity.CardStatName,Food Reserves,
 BeeSkepSwarming_Progress.CardStatName,Honey,
@@ -22950,9 +22950,9 @@ BeeSkepSwarming_CardInteractions[1].ActionName,Feed,餌をあげる
 BeeSkepSwarming_CardInteractions[1].RequiredReceivingDurabilities.FailMessage,Doesn't need any more food.,
 BeeSkepSwarming_CardInteractions[2].ActionName,Trap Bees,
 BeeSkepSwarming_DismantleActions[0].ActionName,Harvest,収穫
-BeeSkepSwarming_DismantleActions[0].ActionDescription,This could be dangerous!,
+BeeSkepSwarming_DismantleActions[0].ActionDescription,This could be dangerous!,危険かもしれない！
 BeeSkepSwarming_DismantleActions[1].ActionName,Harvest,収穫
-BeeSkepSwarming_DismantleActions[1].ActionDescription,It should be safer now.,
+BeeSkepSwarming_DismantleActions[1].ActionDescription,It should be safer now.,たぶん今は安全だ。
 Brushwood_rename_CardName,BrushWood,細い枝
 Brushwood_rename_DismantleActions[0].ActionName,Harvest,収穫
 Brushwood_rename_DismantleActions[1].ActionName,Harvest,収穫
@@ -23488,7 +23488,7 @@ Pk_5_Overweight_PerkName,Moderately High Weight,ぽっちゃり
 Pk_5_Overweight_PerkDescription,"Increases your body weight, slightly boosting fat reserves and insulation while reducing your stamina by a small amount.",体重が増える。体脂肪が増え、体が温まりやすくなる。その代わりスタミナと素早さが少し落ちる。
 Pk_3_2_SlightlyHighWeight_PerkName,Slightly High Weight,
 Pk_3_2_SlightlyHighWeight_PerkDescription,"Increases your body weight, slightly boosting fat reserves and insulation while reducing your stamina by a small amount.",体重が増える。体脂肪が増え、体が温まりやすくなる。その代わりスタミナと素早さが少し落ちる。
-Pk_5_Underweight_PerkName,Very Low Weight,体重が軽い
+Pk_5_Underweight_PerkName,Very Low Weight,痩せ過ぎ
 Pk_5_Underweight_PerkDescription,"Reduces your body weight, lowering fat reserves and slightly impairing your immune system and thermal insulation.",体重が落ち、体脂肪が減る。免疫力と温度が落ちる。
 Pk_3_2_VeryHighWeight_PerkName,Very High Weight,肥満
 Pk_3_2_VeryHighWeight_PerkDescription,"Greatly increases your body weight, boosting fat reserves and insulation while reducing stamina and mobility.",
@@ -24482,9 +24482,9 @@ LQ_SpiritBearQWR_CardDescription,"A personified manifestation of the essence of 
 LQ_SpiritBearQWR_LiquidSuffixName,(Bear),（クマ）
 LQ_SpiritBearQWR_CardInteractions[0].ActionName,Bestial Resilience,獣的耐久力
 LQ_SpiritBearQWR_DismantleActions[0].ActionName,Blessing,祝福
-LQ_SpiritBeaver_CardName,Beaver Spirit,
+LQ_SpiritBeaver_CardName,Beaver Spirit,ビーバーの精霊
 LQ_SpiritBeaver_CardDescription,A personified manifestation of the essence of beaverkind. \n\nCan help you with woodworking.,
-LQ_SpiritBeaver_LiquidSuffixName,(Beaver),
+LQ_SpiritBeaver_LiquidSuffixName,(Beaver),（ビーバー）
 LQ_SpiritBeaver_CardInteractions[0].ActionName,Bestial Resilience,獣的耐久力
 LQ_SpiritBeaver_DismantleActions[0].ActionName,Blessing,祝福
 LQ_SpiritBoar_CardName,Boar Spirit,イノシシの精霊
@@ -24651,7 +24651,7 @@ Spirit_BearQWR_FuelCapacity.CardStatName,Duration,時間
 Spirit_BearQWR_FuelCapacity.OnZero.ActionName,Death,死
 Spirit_BearQWR_Progress.OnZero.ActionName,Death,死
 Spirit_BearQWR_DismantleActions[0].ActionName,Release,解放する
-Spirit_Beaver_CardName,Beaver Spirit,
+Spirit_Beaver_CardName,Beaver Spirit,ビーバーの精霊
 Spirit_Beaver_CardDescription,A personified manifestation of the essence of beaver kind. \n\nCan help you with woodworking.,
 Spirit_Beaver_SpoilageTime.CardStatName,Attunement,調和
 Spirit_Beaver_SpoilageTime.OnZero.ActionName,Leave,離れる
@@ -25224,7 +25224,7 @@ Pop_Badger_Statuses[3].GameName,Very Large Population,数がすごく多い
 Pop_Badger_NotEnoughText,It's to dark for this action...,暗くてアクションが起こせない・・・
 Pop_Bear_GameName,Population Bear,クマの数
 Pop_Bear_Statuses[0].GameName,Small Population,数が少ない
-Pop_Beaver_GameName,Population Beaver,
+Pop_Beaver_GameName,Population Beaver,ビーバーの数
 Pop_Beaver_Statuses[0].GameName,Small Population,数が少ない
 Pop_Beaver_Statuses[1].GameName,Medium Population,数が普通
 Pop_Beaver_Statuses[2].GameName,Large Population,数が多い
@@ -25453,14 +25453,14 @@ AmbushAid_Statuses[2].GameName,Ambush Aid,待伏せエイド
 AmbushAid_Statuses[3].GameName,Ambush Aid,待伏せエイド
 AmbushAid_Statuses[4].GameName,Ambush Aid,待伏せエイド
 AmbushAid_Statuses[5].GameName,Ambush Aid,待伏せエイド
-BeaverBlessing_GameName,Beaver Blessing,
-BeaverBlessing_Description,A spirit blessing. Makes you better at woodworking.,
-BeaverBlessing_Statuses[0].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[1].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[2].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[3].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[4].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[5].GameName,Beaver Blessing,
+BeaverBlessing_GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Description,A spirit blessing. Makes you better at woodworking.,精霊の祝福。木工のスキルが上がる。
+BeaverBlessing_Statuses[0].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[1].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[2].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[3].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[4].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[5].GameName,Beaver Blessing,ビーバーの祝福
 Refreshment_GameName,Calming Flow,落ち着く波
 Refreshment_Description,"A spirit blessing. Calms you down, slows down your thirst and helps you heal from rashes and damage on the feet and hands.",精霊の祝福。精神を落ち着かせ、喉の渇きを抑え、手足の回復がはやくなる。
 Refreshment_Statuses[0].GameName,Calming Flow,落ち着く波
@@ -25756,11 +25756,11 @@ BeastUrge_GameName,Beast Urge,獣の欲求
 BeastUrge_Statuses[0].GameName,Beast Urge,獣の欲求
 BeastUrge_Statuses[1].GameName,Beast Urge,獣の欲求
 BeastUrge_Statuses[2].GameName,Beast Urge,獣の欲求
-BeaverUrge_GameName,Beaver Urge,
-BeaverUrge_Description,"Raises your stress levels if not satisfied.\nCan be satisfied by harvesting bark, swimming and woodworking.",
-BeaverUrge_Statuses[0].GameName,Beaver Urge,
-BeaverUrge_Statuses[1].GameName,Beaver Urge,
-BeaverUrge_Statuses[2].GameName,Beaver Urge,
+BeaverUrge_GameName,Beaver Urge,ビーバーの欲求
+BeaverUrge_Description,"Raises your stress levels if not satisfied.\nCan be satisfied by harvesting bark, swimming and woodworking.",満たされない場合、ストレス値が上昇する。\n樹皮の採集、水泳、木工を行うことで満たせる。
+BeaverUrge_Statuses[0].GameName,Beaver Urge,ビーバーの欲求
+BeaverUrge_Statuses[1].GameName,Beaver Urge,ビーバーの欲求
+BeaverUrge_Statuses[2].GameName,Beaver Urge,ビーバーの欲求
 BoarUrge_GameName,Boar Urge,イノシシの欲求
 BoarUrge_Description,"Raises your stress levels if not satisfied.\nCan be satisfied by foraging, traveling through muddy areas and eating mushrooms and roots.",欲を満たすまでストレスが溜まる。\n資源集めたり、泥が多い地域に行ったり、キノコとカブを食べれば満たせる。
 BoarUrge_Statuses[0].GameName,Boar Urge,イノシシの欲求
@@ -26472,10 +26472,10 @@ WolfsbaneToxicity_Statuses[1].GameName,Moderate Wolfsbane Poisoning,普通のト
 WolfsbaneToxicity_Statuses[2].GameName,Severe Wolfsbane Poisoning,重度のトリカブトの毒
 WolfsbaneToxicity_Statuses[3].GameName,Terminal Wolfsbane Poisoning,超重度のトリカブトの毒
 WolfsbaneToxicity_Statuses[3].Description,You died of Wolsbane Poisoning.,ウルフズベイン中毒で死亡した。
-WoodSorrelEffect_GameName,Wood Sorrel Effect,スイバ効果
+WoodSorrelEffect_GameName,Wood Sorrel Effect,カタバミの効果
 WoodSorrelEffect_Description,Boosts wellbeing and urination but gives nausea on high doses.,幸福感と利尿を促進するが、大量摂取で吐き気を催す。
-WoodSorrelEffect_Statuses[0].GameName,Weak Wood Sorrel Effect,弱いスイバ効果
-WoodSorrelEffect_Statuses[1].GameName,Strong Wood Sorrel Effect,強いスイバ効果
+WoodSorrelEffect_Statuses[0].GameName,Weak Wood Sorrel Effect,弱いカタバミの効果
+WoodSorrelEffect_Statuses[1].GameName,Strong Wood Sorrel Effect,強いカタバミの効果
 SaturationBird_GameName,Bird Saturation,鳥の飽き
 SaturationBird_Description,Shows how tired you are of eating bird meat. Lowers your wellbeing and gets you nauseous if it gets too high.,鳥にどのくらい飽きたのかを示す。幸福度が落ち、上がりすぎると吐き気がする。
 SaturationBird_Statuses[0].GameName,I'm a bit tired of eating Birds...,鳥以外のものが食べたいなぁ・・・
@@ -27167,7 +27167,7 @@ Internal_TabName,Internal,体内
 Mental_TabName,Mental,精神
 Physical_TabName,Physical,肉体
 Protection_TabName,Protection,保護
-Saturation_TabName,Saturation,栄養飽和度
+Saturation_TabName,Saturation,飽き
 Skills_TabName,Skills,スキル
 Spiritual_TabName,Spiritual,霊的
 Template_TabName,Template,テンプレート
@@ -27460,7 +27460,7 @@ tag_Smokable_InGameName,Smokable,喫える
 tag_Soakable_InGameName,Soakable,浸せる
 tag_WildMeat_InGameName,Wild Meat,野生肉
 tag_Wolfsbane_InGameName,Fairyweed Derivate,妖精草誘導体
-tag_BeaverDam_InGameName,Beaver Dam,
+tag_BeaverDam_InGameName,Beaver Dam,ビーバーダム
 tag_fishBait_InGameName,Fish Bait,魚の餌
 tag_FishBaitArtificial_InGameName,Numerous Fishing Bait,様々な釣りの餌
 tag_FishBaitFish_InGameName,Fishing Bait Fish,魚の餌の魚
@@ -27485,7 +27485,7 @@ tag_Fire_InGameName,Fire,火
 tag_FireSource_InGameName,Fire Source,火元
 tag_Valuable_InGameName,Valuable,貴重
 tag_BadgerHabitat_InGameName,Badger Habitat,アナグマの巣
-tag_BeaverLodge_InGameName,Beaver Lodge,
+tag_BeaverLodge_InGameName,Beaver Lodge,ビーバーの巣
 tag_BoarHabitat_InGameName,Boar Habitat,イノシシの巣
 tag_BoarTerritory_InGameName,Boar Territory,イノシシの縄張り
 tag_Cave_InGameName,Cave,洞窟
