@@ -1489,7 +1489,7 @@ PartnerPerk_VeryTall_PerkName,Very Tall Stature,かなり高身長
 PartnerPerk_VeryTall_PerkDescription,"Dramatically increases size and combat reach, reduces stealth, and raises caloric needs.",
 PartnerPerk_WeightEmaciated_PerkName,Dangerously Low Weight,痩せ過ぎ
 PartnerPerk_WeightEmaciated_PerkDescription,"Dangerously reduces body weight, compromising immune system, energy levels and insulation.",
-PartnerPerk_WeightFat_PerkName,High Weight,ぽっちゃり
+PartnerPerk_WeightFat_PerkName,High Weight,肥満
 PartnerPerk_WeightFat_PerkDescription,"Increase body weight, slightly boosting fat reserves and insulation while reducing stamina by a small amount.",
 PartnerPerk_WeightOverweight_PerkName,Moderately High Weight,ぽっちゃり
 PartnerPerk_WeightOverweight_PerkDescription,"Increase body weight, slightly boosting fat reserves and insulation while reducing stamina by a small amount.",
@@ -1928,7 +1928,7 @@ Agent_Bear_AgentName,Bear,クマ
 Agent_Bear_AgentDescription,A massive bear moves heavily through the forest.,巨大な熊が森の奥を重々しく進んでいく。
 Agent_Bear_Interactions[0].ButtonName,Approach,近づく
 Agent_Bear_AgentActions[4].ActionLocalizedName,Player Encounter  Interact with the Player_1,
-Agent_Beaver_AgentName,Beaver,
+Agent_Beaver_AgentName,Beaver,ビーバー
 Agent_Beaver_Interactions[0].ButtonName,Approach,近づく
 Agent_Bee1_AgentName,Bee1,
 Agent_Bee2_AgentName,Bee2,
@@ -2052,27 +2052,27 @@ BurrowFox_CardName,Fox Burrow,キツネの巣穴
 BurrowFox2_CardName,Fox Burrow,キツネの巣穴
 BurrowFoxAbandoned_CardName,Abandoned Fox Burrow,捨てられたキツネの巣穴
 BurrowFoxAbandoned2_CardName,Abandoned Fox Burrow,捨てられたキツネの巣穴
-DamBeaverHalfBuilt_CardName,Half Built Beaver Dam,
-DamBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,
+DamBeaverHalfBuilt_CardName,Half Built Beaver Dam,作りかけのビーバーダム
+DamBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,安定性
 DamBeaverHalfBuilt_DismantleActions[0].ActionName,Deconstruct,解体する
-DamBeaverStable_CardName,Beaver Dam,
-DamBeaverStable_SpoilageTime.CardStatName,Stability,
+DamBeaverStable_CardName,Beaver Dam,ビーバーダム
+DamBeaverStable_SpoilageTime.CardStatName,Stability,安定性
 DamBeaverStable_DismantleActions[0].ActionName,Deconstruct,解体する
-DamBeaverUnstable_CardName,Unstable Beaver Dam,
-DamBeaverUnstable_SpoilageTime.CardStatName,Stability,
+DamBeaverUnstable_CardName,Unstable Beaver Dam,ビーバーダム
+DamBeaverUnstable_SpoilageTime.CardStatName,Stability,安定性
 DamBeaverUnstable_DismantleActions[0].ActionName,Deconstruct,解体する
 DefaultTracksCard_CardName,Tracks!,足跡！
 DefaultTracksCard_CardDescription,Something left tracks!,何かの足跡があった！
 DefaultTracksCard_AlternateNames[0].Name,Blood Trail,血痕
 DefaultTracksCard_SpoilageTime.CardStatName,Freshness,鮮度
-LodgeBeaverHalfBuilt_CardName,Half Built Beaver Lodge,
-LodgeBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,
+LodgeBeaverHalfBuilt_CardName,Half Built Beaver Lodge,作りかけのビーバーの巣
+LodgeBeaverHalfBuilt_SpoilageTime.CardStatName,Stability,安定性
 LodgeBeaverHalfBuilt_DismantleActions[0].ActionName,Deconstruct,解体する
-LodgeBeaverStable_CardName,Beaver Lodge,
-LodgeBeaverStable_SpoilageTime.CardStatName,Stability,
+LodgeBeaverStable_CardName,Beaver Lodge,ビーバーの巣
+LodgeBeaverStable_SpoilageTime.CardStatName,Stability,安定性
 LodgeBeaverStable_DismantleActions[0].ActionName,Deconstruct,解体する
-LodgeBeaverUnstable_CardName,Unstable Beaver Lodge,
-LodgeBeaverUnstable_SpoilageTime.CardStatName,Stability,
+LodgeBeaverUnstable_CardName,Unstable Beaver Lodge,不安定なビーバーの巣
+LodgeBeaverUnstable_SpoilageTime.CardStatName,Stability,安定性
 LodgeBeaverUnstable_DismantleActions[0].ActionName,Deconstruct,解体する
 RiverFishermanWest_UsageDurability.CardStatName,Nutrition,栄養
 RiverFishermanWest_FuelCapacity.CardStatName,Hydration,水分
@@ -2081,12 +2081,12 @@ Bp_Cabin_UnlockConditionsDesc,Rustic Table Needed,シンプルなテーブルが
 Bp_Cabin_BpDutySetup.DutyName,Build Cabin,
 Bp_Cabin_BpDutySetup.DutySummary,Bulding a cabin.,
 Bp_Cast_BlankArrowBroadheadQQQ_CardName,Cast Broadhead Arrows,鋳造の幅広の矢
-Bp_Cast_BlankArrowBroadheadQQQ_CardDescription,Metal arrow heads.,金属製の矢じり。
+Bp_Cast_BlankArrowBroadheadQQQ_CardDescription,Metal arrow heads.,金属製の鏃。
 Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutyName,Cast Broadhead Arrows,鋳造の幅広の矢
 Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutySummary,Casting broadhead arrows.,
-Bp_Cast_BlankArrowHeadsQWE_CardName,Cast Arrow Heads,鋳造された矢じり
-Bp_Cast_BlankArrowHeadsQWE_CardDescription,Metal arrow heads.,金属製の矢じり。
-Bp_Cast_BlankArrowHeads_BpDutySetup.DutyName,Cast Arrow Heads,鋳造された矢じり
+Bp_Cast_BlankArrowHeadsQWE_CardName,Cast Arrow Heads,鋳造された鏃
+Bp_Cast_BlankArrowHeadsQWE_CardDescription,Metal arrow heads.,金属製の鏃。
+Bp_Cast_BlankArrowHeads_BpDutySetup.DutyName,Cast Arrow Heads,鋳造された鏃
 Bp_Cast_BlankArrowHeads_BpDutySetup.DutySummary,Casting arrow heads.,
 Bp_BlankAxeHeadCastQWE_CardName,Cast Axe Head,鋳造された斧頭
 Bp_BlankAxeHeadCastQWE_CardDescription,A metal axe head.,金属製の斧頭。
@@ -2231,10 +2231,10 @@ Bp_PreparedGhostBronzeCrucibleLargeQWE_CardName,Ghost Bronze,ゴーストブロ�
 Bp_PreparedGhostBronzeCrucibleLargePureQWE_CardName,Ghost Bronze,ゴーストブロンズ
 Bp_PreparedGhostBronzeCrucibleSmallQWE_CardName,Ghost Bronze,ゴーストブロンズ
 Bp_PreparedGhostBronzeCrucibleSmallPureQWE_CardName,Ghost Bronze,ゴーストブロンズ
-Bp_PreparedTinBronzeCrucibleLargeAlloy_CardName,Tin Bronze,錫青銅
-Bp_PreparedTinBronzeCrucibleLargePure_CardName,Tin Bronze,錫青銅
-Bp_PreparedTinBronzeCrucibleSmallAlloy_CardName,Tin Bronze,錫青銅
-Bp_PreparedTinBronzeCrucibleSmallPure_CardName,Tin Bronze,錫青銅
+Bp_PreparedTinBronzeCrucibleLargeAlloy_CardName,Tin Bronze,スズ青銅
+Bp_PreparedTinBronzeCrucibleLargePure_CardName,Tin Bronze,スズ青銅
+Bp_PreparedTinBronzeCrucibleSmallAlloy_CardName,Tin Bronze,スズ青銅
+Bp_PreparedTinBronzeCrucibleSmallPure_CardName,Tin Bronze,スズ青銅
 Bp_PreparedTinCrucibleLarge_CardName,Tin,スズ
 Bp_PreparedTinCrucibleSmall_CardName,Tin,スズ
 Bp_PreparedWhiteBronzeCrucibleLargeAlloy_CardName,White Bronze,ホワイトブロンズ
@@ -2261,11 +2261,11 @@ Bp_SaddleQuern_UnlockConditionsDesc,Millable Item Needed,製粉可能なアイ�
 Bp_SaddleQuern_BpDutySetup.DutyName,Craft Saddle Quern,
 Bp_SaddleQuern_BpDutySetup.DutySummary,Crafting a Saddle Quern.,
 Bp_Smithed_BlankArrowBroadheadQQQ__CardName,Forged Broadhead Arrow,鍛造の幅広の矢
-Bp_Smithed_BlankArrowBroadheadQQQ__CardDescription,A metal arrow head.,金属製の矢じり。
+Bp_Smithed_BlankArrowBroadheadQQQ__CardDescription,A metal arrow head.,金属製の鏃。
 Bp_Smithed_BlankArrowBroadhead_BpDutySetup.DutyName,Smith Broadhead Arrow,
 Bp_Smithed_BlankArrowBroadhead_BpDutySetup.DutySummary,Smithing a broadhead arrow.,
-Bp_CopperArrowHeadQWE__CardName,Forged Arrow Head,鍛造された矢じり
-Bp_CopperArrowHeadQWE__CardDescription,A metal arrow head.,金属製の矢じり。
+Bp_CopperArrowHeadQWE__CardName,Forged Arrow Head,鍛造された鏃
+Bp_CopperArrowHeadQWE__CardDescription,A metal arrow head.,金属製の鏃。
 Bp_Smithed_BlankArrowHead_BpDutySetup.DutyName,Smith Arrow Head,
 Bp_Smithed_BlankArrowHead_BpDutySetup.DutySummary,Smithing an arrow head.,
 Bp_BlankAxeHeadSmithedQWE_CardName,Forged Axe Head,鍛造された斧頭
@@ -2399,7 +2399,7 @@ Bp_Basket_BpDutySetup.DutyName,Weave Basket,
 Bp_Basket_BpDutySetup.DutySummary,Weaving a basket.,
 Bp_BearCoatWWW_CardName,Bear Coat,クマのコート
 Bp_BearCoatWWW_UnlockConditionsDesc,More Leatherworking Needed,革加工のスキルが足りない
-Bp_BeeSkep_CardName,Bee Skep,
+Bp_BeeSkep_CardName,Bee Skep,ハチの巣箱
 Bp_BeeSkep_CardDescription,An artificial beehive.,
 Bp_BeeSkep_UnlockConditionsDesc,Empty Skep Needed,
 Bp_BeeSkepEmpty_CardName,Empty Skep,
@@ -2506,7 +2506,7 @@ Bp_ClothMedium_BpDutySetup.DutySummary,Sewing a medium cloth.,
 Bp_ClothMediumTreadle_CardName,Cloth,布
 Bp_ClothMediumTreadle_BpDutySetup.DutyName,Sew Medium Cloth,
 Bp_ClothMediumTreadle_BpDutySetup.DutySummary,Sewing a medium cloth.,
-Bp_ClothSack_CardName,Cloth Sack,
+Bp_ClothSack_CardName,Cloth Sack,布の袋
 Bp_ClothSack_CardDescription,"A cloth sack, good for carrying stuff around.",
 Bp_ClothSack_UnlockConditionsDesc,Large Cloth Needed,
 Bp_ClothSack_BpDutySetup.DutyName,Sew Cloth Sack,
@@ -2516,10 +2516,10 @@ Bp_ShirtCloth_CardDescription,Should protect me a bit from bug bites and the sun
 Bp_ShirtCloth_UnlockConditionsDesc,Cloth Needed,布が足りない
 Bp_ClothShirt_BpDutySetup.DutyName,Sew Cloth Shirt,
 Bp_ClothShirt_BpDutySetup.DutySummary,Sewing a cloth shirt.,
-Bp_ClothSmall_CardName,Small Cloth,小さい布
+Bp_ClothSmall_CardName,Small Cloth,小さな布
 Bp_ClothSmall_BpDutySetup.DutyName,Sew Small Cloth,
 Bp_ClothSmall_BpDutySetup.DutySummary,Sewing a small cloth.,
-Bp_ClothSmallTreadle_CardName,Small Cloth,小さい布
+Bp_ClothSmallTreadle_CardName,Small Cloth,小さな布
 Bp_ClothSmallTreadle_BpDutySetup.DutyName,Sew Small Cloth,
 Bp_ClothSmallTreadle_BpDutySetup.DutySummary,Sewing a small cloth.,
 Bp_ClothTrousersQWE_CardName,Cloth Trousers,布のズボン
@@ -2626,14 +2626,14 @@ Bp_HandBasket_BpDutySetup.DutySummary,Weaving a hand basket.,
 Bp_RiverPoultice_CardName,Healing Ointment,回復ペースト
 Bp_RiverPoultice_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
 Bp_HealingOintment_UnlockConditionsDesc,Garlic Needed,ニンニクが必要
-Bp_HealingOintment_BpDutySetup.DutyName,Make Healing Ointment,
-Bp_HealingOintment_BpDutySetup.DutySummary,Making some healing ointment.,
-Bp_HealingSalve_CardName,Healing Salve,回復バーム
+Bp_HealingOintment_BpDutySetup.DutyName,Make Healing Ointment,回復ペーストを作る
+Bp_HealingOintment_BpDutySetup.DutySummary,Making some healing ointment.,回復ペーストを作る。
+Bp_HealingSalve_CardName,Healing Salve,回復軟膏
 Bp_HealingSalve_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
-Bp_HealingSalve_UnlockConditionsDesc,Healing Ointment Needed,回復剤が必要
-Bp_HealingSalve_BpDutySetup.DutyName,Make Healing Salve,
-Bp_HealingSalve_BpDutySetup.DutySummary,Making some healing salve.,
-Bp_Honey_CardName,Honey,
+Bp_HealingSalve_UnlockConditionsDesc,Healing Ointment Needed,回復ペーストが必要
+Bp_HealingSalve_BpDutySetup.DutyName,Make Healing Salve,回復軟膏を作る
+Bp_HealingSalve_BpDutySetup.DutySummary,Making some healing salve.,回復軟膏を作る。
+Bp_Honey_CardName,Honey,蜂蜜
 Bp_Honey_CardDescription,Tasty and durable.,
 Bp_Honey_UnlockConditionsDesc,Honeycomb Needed,
 Bp_IceSkates_CardName,Ice Skates,スケート靴
@@ -2740,11 +2740,11 @@ Bp_PatchedLeatherVeryLargeWWW_CardName,Very Large Patched Leather,つぎはぎ�
 Bp_PatchedLeatherVeryLargeWWW_UnlockConditionsDesc,Leather Needed,革が必要
 Bp_PatchedLeatherVeryLarge_BpDutySetup.DutyName,Patch Very Large Leather,
 Bp_PatchedLeatherVeryLarge_BpDutySetup.DutySummary,Patching very large leather.,
-Bp_PineSalve_CardName,Pine Salve,松脂バーム
+Bp_PineSalve_CardName,Pine Salve,松脂軟膏
 Bp_PineSalve_CardDescription,Can be applied to wounds as an antiseptic and pain relief agent.,傷に塗布して消毒や鎮痛に使える。
 Bp_PineSalve_UnlockConditionsDesc,Resin Needed,樹脂が必要
-Bp_PineSalve_BpDutySetup.DutyName,Make Pine Salve,
-Bp_PineSalve_BpDutySetup.DutySummary,Making pine salve.,
+Bp_PineSalve_BpDutySetup.DutyName,Make Pine Salve,松脂軟膏を作る
+Bp_PineSalve_BpDutySetup.DutySummary,Making pine salve.,松脂軟膏を作る。
 Bp_Plaster_CardName,Plaster,石膏
 Bp_Plaster_CardDescription,"Made by combining milk of lime with clay. \n\nQuicklime can be obtained from firing stones in a kiln, while milk of lime can be obtained by saturating water with quicklime.",石灰乳と粘土を混ぜ合わせて作られる。\n\n生石灰は石を窯で焼くことで得られ、石灰乳は生石灰を水に飽和させることで得られる。
 Bp_Plaster_UnlockConditionsDesc,Kiln Needed,窯が必要
@@ -3301,7 +3301,7 @@ Bp_BedRustic_UnlockConditionsDesc,More Crafting Needed,クラフティングの�
 Bp_Smokehouse__CardName,Smokehouse,燻製小屋
 Bp_Smokehouse__UnlockConditionsDesc,Planks Needed,木の板が必要
 Bp_ArrowBone_CardName,Bone Arrows,骨の矢
-Bp_ArrowBone_CardDescription,Well balanced arrows with bone arrowheads.,骨の矢じりが付いたバランスの良い矢。
+Bp_ArrowBone_CardDescription,Well balanced arrows with bone arrowheads.,骨の鏃が付いたバランスの良い矢。
 Bp_ArrowBone_UnlockConditionsDesc,More Archery Needed,弓術のスキルが足りない
 Bp_ArrowBone_BpDutySetup.DutyName,Craft Bone Arrow,
 Bp_ArrowBone_BpDutySetup.DutySummary,Crafting a bone arrow.,
@@ -3458,13 +3458,13 @@ Bp_BearSpiritCallingQWR_CardDescription,"Temporarily binds a bear spirit to your
 Bp_BearSummoningQWR_CardName,Summoning Ritual,召喚の儀式
 Bp_BearSummoningQWR_CardDescription,"Temporarily binds a bear spirit to your soul, making you both a bit more like the other.",一時的に熊の精霊を魂に結び付け、少しずつ互いに似た存在となる。
 Bp_BearSummoningQWR_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
-Bp_BeaverEnchantment_CardName,Beaver Enchantment,
-Bp_BeaverEnchantment_CardDescription,"Enchants an object with the blessings of a beaver spirit, making you better at woodworking.",
+Bp_BeaverEnchantment_CardName,Beaver Enchantment,ビーバーの加護
+Bp_BeaverEnchantment_CardDescription,"Enchants an object with the blessings of a beaver spirit, making you better at woodworking.",ビーバーの精霊の加護を対象に付与し、木工スキルを高める。
 Bp_BeaverEnchantment_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
-Bp_BeaverSpiritCalling_CardName,Beaver Spirit Calling,
-Bp_BeaverSpiritCalling_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",
+Bp_BeaverSpiritCalling_CardName,Beaver Spirit Calling,ビーバーの精霊召喚
+Bp_BeaverSpiritCalling_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",一時的にビーバーの精霊を魂に結び付け、少しずつ互いに似た存在となる。
 Bp_BeaverSummoning_CardName,Summoning Ritual,召喚の儀式
-Bp_BeaverSummoning_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",
+Bp_BeaverSummoning_CardDescription,"Temporarily binds a beaver spirit to your soul, making you both a bit more like the other.",一時的にビーバーの精霊を魂に結び付け、少しずつ互いに似た存在となる。
 Bp_BeaverSummoning_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
 Bp_BlessGrove_CardName,Bless Grove,祝福の木立
 Bp_BoarBlessing_CardName,Blessing,祝福
@@ -4360,7 +4360,7 @@ Combat_EncounterBadger_EnemyGettingCloseLog.LogText,The badger charges at you!,�
 Combat_EncounterBadger_EnemyDefeatedEffects.ResultLog.LogText,The badger collapses on the floor.,アナグマが倒れた。
 Combat_EncounterBadger_EnemyEscapedEffects.ResultLog.LogText,The badger runs away.,アナグマが逃げた
 Combat_EncounterBadger_PlayerEscapedEffects.ResultLog.LogText,You disengage and escape from the badger...,アナグマから離れ、逃げることができた・・・
-Combat_EncounterBadger_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the badger...,アナグマのところから逃げた・・・
+Combat_EncounterBadger_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the badger...,アナグマから逃げた・・・
 Combat_EncounterBadger_StartingOptions.EventTitle,You see a Badger!,アナグマがいた！
 Combat_EncounterBadger_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterBear_EncounterTitle,Bear,クマに遭遇
@@ -4456,11 +4456,11 @@ Combat_EncounterBear_PlayerEscapedEffects.ResultLog.LogText,You retreat and esca
 Combat_EncounterBear_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the bear!,クマから逃げた！
 Combat_EncounterBear_StartingOptions.EventTitle,You see a Bear!,クマがいた！
 Combat_EncounterBear_StartingOptions.FightOptionText,Continue,続ける
-Combat_EncounterBeaver_EncounterTitle,Beaver,
-Combat_EncounterBeaver_EnemyName,the beaver,
-Combat_EncounterBeaver_EnemyActions[0].ActionLog.LogText,The beaver hisses at you.,
+Combat_EncounterBeaver_EncounterTitle,Beaver,ビーバーに遭遇
+Combat_EncounterBeaver_EnemyName,the beaver,ビーバー
+Combat_EncounterBeaver_EnemyActions[0].ActionLog.LogText,The beaver hisses at you.,ビーバーが威嚇してきた。
 Combat_EncounterBeaver_EnemyActions[0].SuccessLog.LogText,You are intimidated by the hiss...,威嚇が効いてる・・・
-Combat_EncounterBeaver_EnemyActions[1].ActionLog.LogText,The beaver tries to bite you!,
+Combat_EncounterBeaver_EnemyActions[1].ActionLog.LogText,The beaver tries to bite you!,ビーバーが噛んできた！
 Combat_EncounterBeaver_EnemyActions[1].SuccessLog.LogText,You fail to dodge its bite...,避けられなかった・・・
 Combat_EncounterBeaver_EnemyActions[1].FailureLog.LogText,You successfully dodge the bite...,なんとか避けた・・・
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.UnharmedResults[0].WoundLog.LogText,"Fortunately, the attack wasn't enough to hurt you.",全く痛くなかった。
@@ -4476,7 +4476,7 @@ Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[0].WoundLog.Lo
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[1].WoundLog.LogText,You got a bad bite mark from the attack!,噛まれた跡が残ってる！
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[2].WoundLog.LogText,The bite gave you a small laceration.,噛まれたところが少し切れてる。
 Combat_EncounterBeaver_EnemyActions[1].PlayerWounds.SeriousWounds[3].WoundLog.LogText,You got an abrasion from the bite!,噛まれたところに擦り傷ができてる。
-Combat_EncounterBeaver_EnemyActions[2].ActionLog.LogText,The beaver tries to claw you!,
+Combat_EncounterBeaver_EnemyActions[2].ActionLog.LogText,The beaver tries to claw you!,ビーバーが引っ掻いてきた！
 Combat_EncounterBeaver_EnemyActions[2].SuccessLog.LogText,You fail to evade his claws...,避けきれなかった・・・
 Combat_EncounterBeaver_EnemyActions[2].FailureLog.LogText,You successfully dodge the clawing attack...,なんとか引っ掻きの攻撃を避けた・・・
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.UnharmedResults[0].WoundLog.LogText,"Fortunately, the attack wasn't enough to hurt you.",全く痛くなかった。
@@ -4492,14 +4492,14 @@ Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[0].WoundLog.Lo
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[1].WoundLog.LogText,You got some claw marks from the hit.,引っ掻かれた跡が残ってる。
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[2].WoundLog.LogText,You got a small cut from the claws.,爪が当たって少し切れてる。
 Combat_EncounterBeaver_EnemyActions[2].PlayerWounds.SeriousWounds[3].WoundLog.LogText,You got a painful abrasion from the fox's claws.,キツネの爪で痛みを伴う擦り傷を負いました。
-Combat_EncounterBeaver_EnemyActions[3].ActionLog.LogText,The beaver tries to escape!,
-Combat_EncounterBeaver_EnemyActions[3].SuccessLog.LogText,The beaver starts running away...,
-Combat_EncounterBeaver_EnemyGettingCloseLog.LogText,The beaver gets in close.,
-Combat_EncounterBeaver_EnemyDefeatedEffects.ResultLog.LogText,The beaver collapses on the floor.,
-Combat_EncounterBeaver_EnemyEscapedEffects.ResultLog.LogText,The beaver disappears into the foliage...,
+Combat_EncounterBeaver_EnemyActions[3].ActionLog.LogText,The beaver tries to escape!,ビーバーは逃げようとしている！
+Combat_EncounterBeaver_EnemyActions[3].SuccessLog.LogText,The beaver starts running away...,ビーバーは逃げ出した・・・
+Combat_EncounterBeaver_EnemyGettingCloseLog.LogText,The beaver gets in close.,ビーバーが近づいてきた。
+Combat_EncounterBeaver_EnemyDefeatedEffects.ResultLog.LogText,The beaver collapses on the floor.,ビーバーが倒れた。
+Combat_EncounterBeaver_EnemyEscapedEffects.ResultLog.LogText,The beaver disappears into the foliage...,ビーバーは草木の中へと消えていった。
 Combat_EncounterBeaver_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
-Combat_EncounterBeaver_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the beaver...,
-Combat_EncounterBeaver_StartingOptions.EventTitle,You see a Beaver!,
+Combat_EncounterBeaver_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the beaver...,ビーバーから逃げた・・・
+Combat_EncounterBeaver_StartingOptions.EventTitle,You see a Beaver!,ビーバーがいた！
 Combat_EncounterBeaver_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterBoar_EncounterTitle,Boar,イノシシに遭遇
 Combat_EncounterBoar_EnemyName,the boar,イノシシ
@@ -4589,7 +4589,7 @@ Combat_EncounterBoar_EnemyGettingCloseLog.LogText,The boar charges at you!,イ�
 Combat_EncounterBoar_EnemyDefeatedEffects.ResultLog.LogText,The boar collapses to the ground.,イノシシが倒れた。
 Combat_EncounterBoar_EnemyEscapedEffects.ResultLog.LogText,The boar disappears into the foliage....,イノシシは草木の中へと消えていった。
 Combat_EncounterBoar_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape from the boar...,なんとかイノシシから逃げきった・・・
-Combat_EncounterBoar_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the boar!,イノシシから逃げた
+Combat_EncounterBoar_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the boar!,イノシシから逃げた！
 Combat_EncounterBoar_StartingOptions.EventTitle,You see a Boar!,イノシシがいた！
 Combat_EncounterBoar_StartingOptions.FightOptionText,Continue,続ける
 Combat_EncounterCraftheart_EncounterTitle,Craft-Heart,
@@ -4615,7 +4615,7 @@ Combat_EncounterDoe_F_EnemyGettingCloseLog.LogText,The doe is getting closer.,�
 Combat_EncounterDoe_F_EnemyDefeatedEffects.ResultLog.LogText,The doe collapses on the floor.,雌鹿が倒れた。
 Combat_EncounterDoe_F_EnemyEscapedEffects.ResultLog.LogText,The doe disappears into the distance...,雌鹿が消えた・・・
 Combat_EncounterDoe_F_PlayerEscapedEffects.ResultLog.LogText,You disengage and retreat.,雌鹿のところから離れた。
-Combat_EncounterDoe_F_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the doe.,雌鹿のところから逃げた。
+Combat_EncounterDoe_F_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the doe.,雌鹿から逃げた。
 Combat_EncounterDoe_StartingOptions.EventTitle,You see a Doe!,雌鹿がいた！
 Combat_EncounterDoe_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterDuckQWE_EncounterTitle,Duck,カモに遭遇
@@ -4808,20 +4808,20 @@ Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[0].WoundLog.LogTe
 Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[1].WoundLog.LogText,You got some claw marks from the hit.,引っ掻かれた跡が残ってる。
 Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[2].WoundLog.LogText,You got a small cut from the claws.,爪が当たって少し切れてる。
 Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[3].WoundLog.LogText,You got a painful abrasion from the fox's claws.,キツネの爪で痛みを伴う擦り傷を負いました。
-Combat_EncounterFox_EnemyActions[3].ActionLog.LogText,The fox tries to escape!,キツネが逃げようとした！
+Combat_EncounterFox_EnemyActions[3].ActionLog.LogText,The fox tries to escape!,キツネは逃げようとしている！
 Combat_EncounterFox_EnemyActions[3].SuccessLog.LogText,The fox starts running away...,キツネが逃げ出した・・・
-Combat_EncounterFox_EnemyGettingCloseLog.LogText,The fox gets in close.,キツネが
+Combat_EncounterFox_EnemyGettingCloseLog.LogText,The fox gets in close.,キツネが近づいてきた。
 Combat_EncounterFox_EnemyDefeatedEffects.ResultLog.LogText,The fox collapses on the floor.,近づいてきた。
 Combat_EncounterFox_EnemyEscapedEffects.ResultLog.LogText,The fox disappears into the foliage...,キツネが草木の中へと消えていった。
 Combat_EncounterFox_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
-Combat_EncounterFox_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the fox...,キツネのところから逃げた・・・
+Combat_EncounterFox_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the fox...,キツネから逃げた・・・
 Combat_EncounterFox_StartingOptions.EventTitle,You see a Fox!,キツネがいた！
 Combat_EncounterFox_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterHare_EncounterTitle,Hare,ノウサギに遭遇
 Combat_EncounterHare_EnemyName,the hare,ノウサギ
 Combat_EncounterHare_EnemyActions[0].ActionLog.LogText,The hare notices you...,ノウサギがあなたに気づく・・・
 Combat_EncounterHare_EnemyActions[0].SuccessLog.LogText,It looks at you cautiously...,警戒するようにあなたを見ている・・・
-Combat_EncounterHare_EnemyActions[1].ActionLog.LogText,The hare tries to escape!,ノウサギが逃げようとしている！
+Combat_EncounterHare_EnemyActions[1].ActionLog.LogText,The hare tries to escape!,ノウサギは逃げようとしている！
 Combat_EncounterHare_EnemyActions[1].SuccessLog.LogText,The hare starts running away...,ノウサギは逃げ出した・・・
 Combat_EncounterHare_EnemyGettingCloseLog.LogText,The hare gets in close.,ノウサギが近づいてきた。
 Combat_EncounterHare_EnemyDefeatedEffects.ResultLog.LogText,The hare collapses on the floor.,ノウサギは地面に倒れ込んだ。
@@ -5163,7 +5163,7 @@ Combat_EncounterStag_EnemyGettingCloseLog.LogText,The stag gets closer.,雄鹿�
 Combat_EncounterStag_EnemyDefeatedEffects.ResultLog.LogText,The stag collapses on the floor.,雄鹿が倒れた。
 Combat_EncounterStag_EnemyEscapedEffects.ResultLog.LogText,The stag disappears into the foliage...,雄鹿が草木の中へと消えていった。
 Combat_EncounterStag_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
-Combat_EncounterStag_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the stag...,雄鹿のところから逃げた・・・
+Combat_EncounterStag_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the stag...,雄鹿から逃げた・・・
 Combat_EncounterStag_StartingOptions.EventTitle,You see a Stag,雄鹿がいた
 Combat_EncounterStag_StartingOptions.EscapeOptionText,Leave it alone,放っておく
 Combat_EncounterStalker_EncounterTitle,Stalker,忍者
@@ -5616,7 +5616,7 @@ TorchOff_Bash_ActionName,Bash,バッシュ
 Torch_Bash_ActionName,Bash,バッシュ
 Torch_Bash_ActionSuccessLog.LogText,{0} cowers at your torch and hesitates.,{0}がたいまつを見て怖がり、動かなくなった。
 Torch_Bash_ActionFailureLog.LogText,{0} cowers at your torch and hesitates.,{0}がたいまつを見て怖がり、動かなくなった。
-Torch_Brandish_ActionName,Brandish,ブランディッシュ
+Torch_Brandish_ActionName,Brandish,振り回す
 Torch_Brandish_ActionSuccessLog.LogText,{0} cowers at your torch and hesitates.,{0}がたいまつを見て怖がり、動かなくなった。
 WindStep_ActionName,Wind Step,ウィンドステップ
 WindStep_ActionSuccessLog.LogText,a,
@@ -5972,7 +5972,7 @@ MudHutConstructionDoorExitEast_CardName,Exit (East),出口（東）
 MudHutConstructionDoorExitEast_DismantleActions[0].ActionName,Exit,出る
 MudHutConstructionDoorExitEast_DismantleActions[0].FadeMessage,Exiting the Hut...,小屋の外へ移動中・・・
 MudHutConstructionDoorExitMain_CardName,Exit (Open),出口（開いている）
-MudHutConstructionDoorExitMain_AlternateNames[0].Name,Exit (Closed),
+MudHutConstructionDoorExitMain_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 MudHutConstructionDoorExitMain_DismantleActions[0].ActionName,Exit,出る
 MudHutConstructionDoorExitMain_DismantleActions[0].FadeMessage,Exiting the Hut...,小屋の外へ移動中・・・
 MudHutConstructionDoorExitMain_DismantleActions[1].ActionName,Close,閉じる
@@ -8511,7 +8511,7 @@ River_GrovePine_NorthernLakeBankQWE_OnStatsChangeActions[0].ActionName,Create Sm
 River_GrovePine_NorthernLakeBankQWE_OnStatsChangeActions[1].ActionName,Create Large Tree,大きな木を作る
 River_GrovePine_NorthernLakeBank_OnStatsChangeActions[2].ActionName,Create Birch Tree,シラカバの木を作る
 River_GrovePine_NorthernLakeBankQWE_OnStatsChangeActions[2].ActionName,Create a River if it is missing,川がない場合、新しく作る
-River_GrovePine_NorthernLakeBank_OnStatsChangeActions[4].ActionName*,Create a Wood Sorrel Patch if missing,スイバ群生地がなければ生成する
+River_GrovePine_NorthernLakeBank_OnStatsChangeActions[4].ActionName*,Create a Wood Sorrel Patch if missing,カタバミの群生地がなければ生成する
 River_GrovePine_NorthernLakeBank_OnStatsChangeActions[4].ActionName,Create an Invisible Levee if its missing,不可視の堤防が存在しない場合は生成する
 River_GrovePine_NorthernLakeBankQWE_DismantleActions[0].ActionName,Forage,資源を集める
 River_GrovePine_NorthernLakeBankQWE_DismantleActions[0].ActionDescription,Has a chance to give you food and herbs.,食料とハーブを入手できる。
@@ -8843,7 +8843,7 @@ River_GrovePine_SouthernLakeBankQWE_OnStatsChangeActions[0].ActionName,Create Sm
 River_GrovePine_SouthernLakeBankQWE_OnStatsChangeActions[1].ActionName,Create Pine Tree,松の木を生やす
 River_GrovePine_SouthernLakeBank_OnStatsChangeActions[2].ActionName,Create Birch Tree,シラカバの木を作る
 River_GrovePine_SouthernLakeBankQWE_OnStatsChangeActions[2].ActionName,Create a River if it is missing,川がない場合、新しく作る
-River_GrovePine_SouthernLakeBank_OnStatsChangeActions[4].ActionName,Create a Wood Sorrel Patch if missing,スイバ群生地がなければ生成する
+River_GrovePine_SouthernLakeBank_OnStatsChangeActions[4].ActionName,Create a Wood Sorrel Patch if missing,カタバミの群生地がなければ生成する
 River_GrovePine_SouthernLakeBankQWE_DismantleActions[0].ActionName,Forage,資源を集める
 River_GrovePine_SouthernLakeBankQWE_DismantleActions[0].ActionDescription,Has a chance to give you food and herbs.,食料とハーブを入手できる。
 River_GrovePine_SouthernLakeBankQWE_DismantleActions[0].RequiredReceivingDurabilities.FailMessage,There's nothing else to forage here.,もう採取できる物がない。
@@ -9715,13 +9715,13 @@ Path_DampHollowFromCave_CardName,Narrow Tunnel,狭いトンネル
 Path_DampHollowFromCave_DismantleActions[0].ActionName,Enter,入る
 Path_DampHollowFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_FangvaleFromWolfCave_CardName,Exit (Open),出口（開いている）
-Path_FangvaleFromWolfCave_AlternateNames[0].Name,Exit (Closed),
+Path_FangvaleFromWolfCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_FangvaleFromWolfCave_DismantleActions[0].ActionName,Exit,出口
 Path_FangvaleFromWolfCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_FangvaleFromWolfCave_DismantleActions[1].ActionName,Close,閉じる
 Path_FangvaleFromWolfCave_DismantleActions[2].ActionName,Open,開ける
 Path_GreenfallsFromWaterfallCave_CardName,Exit (Open),出口（開いている）
-Path_GreenfallsFromWaterfallCave_AlternateNames[0].Name,Exit (Closed),
+Path_GreenfallsFromWaterfallCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_GreenfallsFromWaterfallCave_CardInteractions[0].ActionName,Wet,濡らす
 Path_GreenfallsFromWaterfallCave_CardInteractions[1].ActionName,Fill,注ぐ
 Path_GreenfallsFromWaterfallCave_DismantleActions[1].ActionName,Take a Shower,シャワーを浴びる
@@ -9730,37 +9730,37 @@ Path_GreenfallsFromWaterfallCave_DismantleActions[0].FadeMessage,Exiting the Cav
 Path_GreenfallsFromWaterfallCave_DismantleActions[2].ActionName,Close,閉じる
 Path_GreenfallsFromWaterfallCave_DismantleActions[3].ActionName,Open,開ける
 Path_OldHollowFromCave_CardName,Exit (Open),出口（開いている）
-Path_OldHollowFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_OldHollowFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_OldHollowFromCave_DismantleActions[0].ActionName,Exit,出る
 Path_OldHollowFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_OldHollowFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_OldHollowFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_PineSlopesFromCave_CardName,Exit (Open),出口（開いている）
-Path_PineSlopesFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_PineSlopesFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_PineSlopesFromCave_DismantleActions[0].ActionName,Exit,出口
 Path_PineSlopesFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_PineSlopesFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_PineSlopesFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_RiverPassFromCave_CardName,Exit (Open),出口（開いている）
-Path_RiverPassFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_RiverPassFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_RiverPassFromCave_DismantleActions[0].ActionName,Exit,出口
 Path_RiverPassFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_RiverPassFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_RiverPassFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_RockyPinesFromBearCave_CardName,Exit (Open),出口（開いている）
-Path_RockyPinesFromBearCave_AlternateNames[0].Name,Exit (Closed),
+Path_RockyPinesFromBearCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_RockyPinesFromBearCave_DismantleActions[0].ActionName,Exit,出る
 Path_RockyPinesFromBearCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_RockyPinesFromBearCave_DismantleActions[1].ActionName,Close,閉じる
 Path_RockyPinesFromBearCave_DismantleActions[2].ActionName,Open,開ける
 Path_ShadyThicketFromCave_CardName,Exit (Open),出口（開いている）
-Path_ShadyThicketFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_ShadyThicketFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_ShadyThicketFromCave_DismantleActions[0].ActionName,Exit,出る
 Path_ShadyThicketFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_ShadyThicketFromCave_DismantleActions[1].ActionName,Close,閉じる
 Path_ShadyThicketFromCave_DismantleActions[2].ActionName,Open,開ける
 Path_StillHollowFromCave_CardName,Exit (Open),出口（開いている）
-Path_StillHollowFromCave_AlternateNames[0].Name,Exit (Closed),
+Path_StillHollowFromCave_AlternateNames[0].Name,Exit (Closed),出口（閉まっている）
 Path_StillHollowFromCave_DismantleActions[0].ActionName,Exit,出る
 Path_StillHollowFromCave_DismantleActions[0].FadeMessage,Exiting the Cave...,洞窟を退出中・・・
 Path_StillHollowFromCave_DismantleActions[1].ActionName,Close,閉じる
@@ -9972,13 +9972,13 @@ Event_BearSpiritSummoningGranted_DismantleActions[0].ActionName,Continue,続け�
 Event_BearSpiritUsedAllPowerQWR_CardName,Bear Spirit,クマの精霊
 Event_BearSpiritUsedAllPowerQWR_CardDescription,The Spirit used all its power and is now leaving you.,精霊は力を使い切ってしまった。精霊の気配は消えた。
 Event_BearSpiritUsedAllPowerQWR_DismantleActions[0].ActionName,Continue,続ける
-Event_BeaverSpiritAngry_CardName,Beaver Spirit,
+Event_BeaverSpiritAngry_CardName,Beaver Spirit,ビーバーの精霊
 Event_BeaverSpiritAngry_CardDescription,Spirit is not impressed.,精霊が呆れてる。
 Event_BeaverSpiritAngry_DismantleActions[0].ActionName,Continue,続ける
 Event_BeaverSpiritBlessingGranted_CardName,Blessing,祝福
 Event_BeaverSpiritBlessingGranted_DismantleActions[0].ActionName,Continue,続ける
-Event_BeaverSpiritLeft_CardName,Beaver Spirit,
-Event_BeaverSpiritLeft_CardDescription,The Beaver Spirit leaves you for now.,
+Event_BeaverSpiritLeft_CardName,Beaver Spirit,ビーバーの精霊
+Event_BeaverSpiritLeft_CardDescription,The Beaver Spirit leaves you for now.,ビーバーの精霊はどこかに行ってしまった。
 Event_BeaverSpiritLeft_DismantleActions[0].ActionName,Continue,続ける
 Event_BeaverSpiritSummoning_CardName,Summoning Ritual,召喚の儀式
 Event_BeaverSpiritSummoning_CardDescription,Where a spirit is temporarily bound to your soul.,精霊が一時的に魂と結び付くこと
@@ -9987,7 +9987,7 @@ Event_BeaverSpiritSummoning_DismantleActions[1].ActionName,Ignore,無視する
 Event_BeaverSpiritSummoningGranted_CardName,Summoning Ritual,召喚の儀式
 Event_BeaverSpiritSummoningGranted_CardDescription,You sucessfully completed the ritual. The spirit is now temporarily a part of you.,儀式が成功しました。これで精霊が一時的にあなたの一部になりました。
 Event_BeaverSpiritSummoningGranted_DismantleActions[0].ActionName,Continue,続ける
-Event_BeaverSpiritUsedAllPower_CardName,Beaver Spirit,
+Event_BeaverSpiritUsedAllPower_CardName,Beaver Spirit,ビーバーの精霊
 Event_BeaverSpiritUsedAllPower_CardDescription,The Spirit used all its power and is now leaving you.,精霊は力を使い切ってしまった。精霊の気配は消えた。
 Event_BeaverSpiritUsedAllPower_DismantleActions[0].ActionName,Continue,続ける
 Event_BoarSpiritAngry_CardName,Boar Spirit,イノシシの精霊
@@ -11682,7 +11682,7 @@ WolfsbanePlantedMature_CardInteractions[1].ActionName,Harvest,収穫
 WolfsbanePlantedMature_DismantleActions[0].ActionName,Harvest,収穫
 WolfsbanePlantedMature_DismantleActions[1].ActionName,Harvest,収穫
 WolfsbanePlantedMature_DismantleActions[2].ActionName,Destroy,破壊する
-WoodSorrelPatch_CardName,Wood Sorrel Patch,スイバの群生地
+WoodSorrelPatch_CardName,Wood Sorrel Patch,カタバミの群生地
 WoodSorrelPatch_CardDescription,"Found in pine groves adjacent to lakes or rivers and acts as a good source of vitamins. Can be used as bedding material, animal feed or human food.",湖や川に隣接する松林で見つかり、優れたビタミン源となる。寝床材、家畜の飼料、人の食料として利用できる。
 WoodSorrelPatch_AlternateNames[0].Name,Blooming Wood Sorrel Patch,
 WoodSorrelPatch_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
@@ -11697,15 +11697,15 @@ WoodSorrelPatch_CardInteractions[2].RequiredReceivingDurabilities.FailMessage,No
 WoodSorrelPatch_CardInteractions[3].ActionName,Clear,取り除く
 WoodSorrelPatch_DismantleActions[0].ActionName,Harvest,収穫
 WoodSorrelPatch_DismantleActions[0].RequiredReceivingDurabilities.FailMessage,Nothing left to harvest,収穫できるものはない
-WoodSorrelPlantedDormant_CardName,Dormant Wood Sorrel,休眠中のスイバ
+WoodSorrelPlantedDormant_CardName,Dormant Wood Sorrel,休眠中のカタバミ
 WoodSorrelPlantedDormant_CardDescription,"Found in pine groves next to rivers and lakes; needs medium to high acidity, medium to high nutrients and low to medium hydration.\n\nWill grow when conditions are right.",川や湖の近くの松林で見つかる。酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）を必要とする。\n\n条件が整えば成長する。
 WoodSorrelPlantedDormant_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelPlantedDormant_SpecialDurability2.CardStatName,Health,健康度
-WoodSorrelPlantedDormant_SpecialDurability2.OnFull.ActionDescription,Wood Sorrel recovered!,スイバが回復した！
+WoodSorrelPlantedDormant_SpecialDurability2.OnFull.ActionDescription,Wood Sorrel recovered!,カタバミが回復した！
 WoodSorrelPlantedDormant_SpecialDurability3.CardStatName,Mite Infestation,ダニの発生
 WoodSorrelPlantedDormant_SpecialDurability4.CardStatName,Fungal Infection,菌の感染
 WoodSorrelPlantedDormant_DismantleActions[0].ActionName,Destroy,破壊する
-WoodSorrelPlantedGrowing_CardName,Growing Wood Sorrel,成長中のスイバ
+WoodSorrelPlantedGrowing_CardName,Growing Wood Sorrel,成長中のカタバミ
 WoodSorrelPlantedGrowing_CardDescription,"Found in pine groves next to rivers and lakes; needs medium to high acidity, medium to high nutrients and low to medium hydration.",川や湖の近くの松林で見つかる。酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）を必要とする。
 WoodSorrelPlantedGrowing_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelPlantedGrowing_Progress.CardStatName,Growth,成長
@@ -11713,7 +11713,7 @@ WoodSorrelPlantedGrowing_SpecialDurability2.CardStatName,Health,健康度
 WoodSorrelPlantedGrowing_SpecialDurability3.CardStatName,Mite Infestation,ダニの発生
 WoodSorrelPlantedGrowing_SpecialDurability4.CardStatName,Fungal Infection,菌の感染
 WoodSorrelPlantedGrowing_DismantleActions[0].ActionName,Destroy,破壊する
-WoodSorrelPlantedMature_CardName,Wood Sorrel,スイバ
+WoodSorrelPlantedMature_CardName,Wood Sorrel,カタバミ
 WoodSorrelPlantedMature_CardDescription,"Found in pine groves next to rivers and lakes; needs medium to high acidity, medium to high nutrients and low to medium hydration.",川や湖の近くの松林で見つかる。酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）を必要とする。
 WoodSorrelPlantedMature_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelPlantedMature_SpecialDurability2.CardStatName,Health,健康度
@@ -12170,7 +12170,7 @@ CowFreeFemale_CardInteractions[3].RequiredReceivingDurabilities.FailMessage,Not 
 CowFreeFemale_CardInteractions[4].ActionName,Kill,絞める
 CowFreeFemale_DismantleActions[0].ActionName,Care,手入れ
 CowFreeFemale_DismantleActions[1].ActionName,Release to the wild,
-CowFreeMale_CardName,Bull,オス牛
+CowFreeMale_CardName,Bull,牡牛
 CowFreeMale_CardDescription,Could slaughter it for its meat and leather or let it impregnate cows.,肉や革のために屠殺するか、雌牛と繁殖させられる。
 CowFreeMale_SpoilageTime.CardStatName,Satiation,空腹度
 CowFreeMale_SpoilageTime.OnZero.ActionName,Oh no!,うわ！
@@ -12370,7 +12370,7 @@ PartridgeMaleTied_DismantleActions[0].ActionName,Free,逃がす
 PartridgeMaleTied_DismantleActions[1].ActionName,Kill,絞める
 Bees_CardName,Bees,
 Bees_CardDescription,Needed to start new colonies.,
-Bees_SpoilageTime.CardStatName,Torpor,
+Bees_SpoilageTime.CardStatName,Torpor,不活発さ
 Bees_SpoilageTime.OnZero.ActionDescription,The bees escaped!,
 Bees_CardInteractions[0].ActionName,Smoke,煙
 QueenBee_CardName,Queen Bee,
@@ -12866,10 +12866,10 @@ NettleLeavesBlanchedBoiledQWE_SpecialDurability3.CardStatName,Mill,製粉
 NettleLeavesBlanchedBoiled_SpecialDurability4.CardStatName,Boil,茹でる
 NettleLeavesBlanchedBoiledQWE_CardInteractions[0].ActionName,Grind,磨り潰す
 NettleLeavesBlanchedBoiled_DismantleActions[0].ActionName,Eat,食べる
-TumourBoiled_CardName,Boiled Growth,
-TumourBoiled_CardDescription,A strange and ominous piece of meat.,
+TumourBoiled_CardName,Boiled Growth,茹でた腫瘍
+TumourBoiled_CardDescription,A strange and ominous piece of meat.,奇妙で不吉な肉の塊。
 TumourBoiled_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourBoiled_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourBoiled_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourBoiled_FuelCapacity.CardStatName,Temperature,温度
 TumourBoiled_SpecialDurability2.CardStatName,Quality,クオリティ
 TumourBoiled_SpecialDurability4.CardStatName,Boil,茹でる
@@ -12935,7 +12935,7 @@ Carcass_BearCarcassSkinned_CardInteractions[0].ActionName,Disembowel,内臓を�
 Carcass_BearCarcassSkinned_CardInteractions[1].ActionName,Harvest Haunch Meat,腿肉を切り出す
 Carcass_BearCarcassSkinned_CardInteractions[2].ActionName,Harvest Loin Meat,ロース肉を切り出す
 Carcass_BearCarcassSkinned_CardInteractions[3].ActionName,Harvest Shoulder Meat,肩肉を切り出す
-Carcass_BeaverCarcass_CardName,Beaver Carcass,
+Carcass_BeaverCarcass_CardName,Beaver Carcass,ビーバーの死骸
 Carcass_BeaverCarcass_CardDescription,Need a knife to properly process it.,ナイフがないとうまく解体できない。
 Carcass_BeaverCarcass_SpoilageTime.CardStatName,Spoilage,腐敗
 Carcass_BeaverCarcass_SpoilageTime.OnFull.ActionDescription,Badger Spoiled!,アナグマが腐った！
@@ -13629,20 +13629,20 @@ WheatFlourRaw_SpecialDurability3.CardStatName,Mill,製粉
 WheatFlourRaw_SpecialDurability4.CardStatName,Boil,茹でる
 WheatFlourRaw_CardInteractions[0].ActionName,Soak,浸す
 WheatFlourRaw_OnStatsChangeActions[0].ActionName,Add QuernMillingBonus to Quality,石臼ボーナスをクオリティに追加
-WoodSorrelDry_CardName,Dry Wood Sorrel,乾燥したスイバ
+WoodSorrelDry_CardName,Dry Wood Sorrel,乾燥したカタバミ
 WoodSorrelDry_CardDescription,High in vitamins. Can be used as animal feed or human food.,ビタミンを豊富に含む。家畜の餌や人間の食べ物として利用できる。
 WoodSorrelDry_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelDry_SpoilageTime.CardStatName,Spoilage,腐敗
-WoodSorrelDry_SpoilageTime.OnFull.ActionDescription,Wood Sorrel Spoiled!,スイバが腐敗した！
+WoodSorrelDry_SpoilageTime.OnFull.ActionDescription,Wood Sorrel Spoiled!,カタバミが腐敗した！
 WoodSorrelDry_Progress.CardStatName,Nutrition,栄養
 WoodSorrelDry_DismantleActions[0].ActionName,Eat,食べる
-WoodSorrelRaw_CardName,Fresh Wood Sorrel,新鮮なスイバ
+WoodSorrelRaw_CardName,Fresh Wood Sorrel,新鮮なカタバミ
 WoodSorrelRaw_CardDescription,High in vitamins. Can be used as animal feed or human food.,ビタミンを豊富に含む。家畜の餌や人間の食べ物として利用できる。
 WoodSorrelRaw_CardHelpSection,"<b>Found:</b> Pine Groves next to Rivers and Lakes. \n\n<b>Growth Needs:</b> Mid to High Acidity, Mid to High Hydration and Low to Mid Nutrients. Grows in Spring and Summer. \n\n<b>Benefits:</b> Vitamin Source, Diuretic.",<b>生育地：</b>川や湖の近くにある松林で見つかる。\n\n<b>生育条件：</b>酸度（中〜高）、肥沃度（低〜中）、水分（中〜高）。春から夏にかけて育つ。\n\n<b>効果：</b>ビタミン源、利尿効果。
 WoodSorrelRaw_FuelCapacity.CardStatName,Wetness,水分
 WoodSorrelRaw_FuelCapacity.OnZero.ActionDescription,Wood Sorrel dried!,カタバミが乾燥した！
 WoodSorrelRaw_Progress.CardStatName,Growth,成長
-WoodSorrelRaw_Progress.OnFull.ActionDescription,Wood Sorrel has taken.,スイバが根付いた。
+WoodSorrelRaw_Progress.OnFull.ActionDescription,Wood Sorrel has taken.,カタバミが根付いた。
 WoodSorrelRaw_SpecialDurability2.CardStatName,Quality,クオリティ
 WoodSorrelRaw_SpecialDurability4.CardStatName,Boil,茹でる
 WoodSorrelRaw_DismantleActions[0].ActionName,Eat,食べる
@@ -14550,12 +14550,12 @@ SquirrelRaw_SpecialDurability1.CardStatName*,Cook,料理する
 SquirrelRaw_SpecialDurability2.CardStatName*,Quality,クオリティ
 SquirrelRaw_SpecialDurability4.CardStatName,Boil,茹でる
 SquirrelRaw_DismantleActions[2].ActionName,Eat,食べる
-TumourRaw_CardName,Strange Growth,
-TumourRaw_CardDescription,A strange and ominous piece of meat.\n\nCan be cooked or dried to last longer.,
+TumourRaw_CardName,Strange Growth,奇妙な腫瘍
+TumourRaw_CardDescription,A strange and ominous piece of meat.\n\nCan be cooked or dried to last longer.,奇妙で不吉な肉の塊。\n\n焼いたり乾燥したら長持ちする。
 TumourRaw_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourRaw_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourRaw_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourRaw_UsageDurability.CardStatName,Drying,乾燥中
-TumourRaw_UsageDurability.OnFull.ActionDescription,Tumour dried!,
+TumourRaw_UsageDurability.OnFull.ActionDescription,Tumour dried!,腫瘍が乾燥した！
 TumourRaw_FuelCapacity.CardStatName,Temperature,温度
 TumourRaw_SpecialDurability1.CardStatName,Cook,料理する
 TumourRaw_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -15578,7 +15578,7 @@ PieRaw_CardInteractions[41].ActionName,Add Garlic,ワイルドガーリックを
 PieRaw_CardInteractions[41].RequiredReceivingDurabilities.FailMessage,No more room.,
 PieRaw_CardInteractions[42].ActionName,Add Flour,粉を入れる
 PieRaw_CardInteractions[42].RequiredReceivingDurabilities.FailMessage,No more room.,
-PieRaw_CardInteractions[43].ActionName,Add Wood Sorrel,スイバを加える
+PieRaw_CardInteractions[43].ActionName,Add Wood Sorrel,カタバミを加える
 PieRaw_CardInteractions[43].RequiredReceivingDurabilities.FailMessage,No more room.,
 PineNutsRoasted_CardName,Roasted Pine Nuts,焼いた松の実
 PineNutsRoasted_CardDescription,Can be eaten or used as seasoning.,食べることも、調味料として使うこともできる。
@@ -15772,21 +15772,21 @@ SquirrelCooked_SpecialDurability1.CardStatName,Burned,焦げた
 SquirrelCooked_SpecialDurability2.CardStatName,Quality,クオリティ
 SquirrelCooked_SpecialDurability4.CardStatName,Boil,茹でる
 SquirrelCooked_DismantleActions[0].ActionName,Eat,食べる
-TumourCooked_CardName,Cooked Growth,
-TumourCooked_CardDescription,A strange and ominous piece of meat.\n\nCan be dried to last longer.,
+TumourCooked_CardName,Cooked Growth,調理した腫瘍
+TumourCooked_CardDescription,A strange and ominous piece of meat.\n\nCan be dried to last longer.,奇妙で不吉な肉の塊。\n\n乾燥させたら長持ちする。
 TumourCooked_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourCooked_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourCooked_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourCooked_UsageDurability.CardStatName,Drying,乾燥中
-TumourCooked_UsageDurability.OnFull.ActionDescription,Tumour dried!,
+TumourCooked_UsageDurability.OnFull.ActionDescription,Tumour dried!,腫瘍が乾燥した！
 TumourCooked_FuelCapacity.CardStatName,Temperature,温度
 TumourCooked_SpecialDurability1.CardStatName,Burned,焦げた
 TumourCooked_SpecialDurability2.CardStatName,Quality,クオリティ
 TumourCooked_SpecialDurability4.CardStatName,Boil,茹でる
 TumourCooked_DismantleActions[0].ActionName,Eat,食べる
-TumourDried_CardName,Dried Growth,
-TumourDried_CardDescription,A strange and ominous piece of meat.,
+TumourDried_CardName,Dried Growth,乾燥した腫瘍
+TumourDried_CardDescription,A strange and ominous piece of meat.,奇妙で不吉な肉の塊。
 TumourDried_SpoilageTime.CardStatName,Spoilage,腐敗
-TumourDried_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,
+TumourDried_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourDried_FuelCapacity.CardStatName,Temperature,温度
 TumourDried_SpecialDurability1.CardStatName,Burned,焦げた
 TumourDried_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -16033,7 +16033,7 @@ ClayStoragePotUnsealed_CardInteractions[0].ActionName,Seal,塞ぐ
 ClayStoragePot_DismantleActions[0].ActionName,Place,置く
 ClayStoragePot_DismantleActions[1].ActionName,Urinate,放尿する
 ClayStoragePot_DismantleActions[2].ActionName,Urinate,放尿する
-ClothSack_CardName,Cloth Sack,
+ClothSack_CardName,Cloth Sack,布の袋
 ClothSack_CardDescription,Increases your carrying capacity.\n\n <b>CAN BE EQUIPPED ON EQUIPMENT SLOTS</b>,持ち物の許容量が増える。\n\n<b>道具スロット</b>で装備できる。
 ClothSack_SpecialDurability3.CardStatName,Blessed,祝福を受けている
 FermentationBin_CardName,Sealed Fermentation Bin,封のされた発酵箱
@@ -16119,33 +16119,33 @@ Blank_MetalArrowBroadheadQQQ_AlternateNames[9].Name,White Bronze Broadhead Blank
 Blank_MetalArrowBroadheadQQQ_AlternateNames[11].Name,Iron Broadhead Blank,
 Blank_ArrowBroadheadQQQ_FuelCapacity.CardStatName,Temperature,温度
 Blank_ArrowBroadheadQQQ_Progress.CardStatName,Smelted,精錬済み
-Blank_ArrowBroadheadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Blank_ArrowBroadheadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Blank_ArrowBroadheadQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ArrowBroadheadQQQ_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,矢じりの未成形品が完成した！
+Blank_ArrowBroadheadQQQ_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃の未成形品が完成した！
 Blank_ArrowBroadheadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ArrowBroadheadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ArrowBroadheadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Blank_ArrowBroadheadQQQ_CardInteractions[0].ActionName,Smith,鍛造
 Blank_MetalArrowBroadhead_OnStatsChangeActions[2].ActionName,Set Strikes to +1 if Material is Iron ( metal type 200 ) of 50% quality or higher,
-CopperArrowHeadBlankQWE_CardName,Heated Metal Arrow Head Blank,加熱された金属矢じりの未成形品
+CopperArrowHeadBlankQWE_CardName,Heated Metal Arrow Head Blank,加熱された金属鏃の未成形品
 CopperArrowHeadBlankQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_ArrowHeadQWE_AlternateNames[0].Name,Copper Arrowhead Blank,銅製の矢じり未成形品
+Blank_ArrowHeadQWE_AlternateNames[0].Name,Copper Arrowhead Blank,銅製の鏃未成形品
 Blank_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[2].Name,Tin Arrowhead Blank,スズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未成形品
-Blank_ArrowHeadQWE_AlternateNames[2].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の矢じり未成形品
+Blank_ArrowHeadQWE_AlternateNames[2].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の鏃未成形品
 Blank_ArrowHeadQWE_AlternateNames[3].Name,Iron Arrowhead Blank,
-Blank_ArrowHeadQWE_AlternateNames[1].Name,Copper Arrowhead Blank,銅製の矢じり未成形品
+Blank_ArrowHeadQWE_AlternateNames[1].Name,Copper Arrowhead Blank,銅製の鏃未成形品
 Blank_MetalArrowHead_AlternateNames[6].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[7].Name,Tin Arrowhead Blank,スズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[8].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の矢じり未成形品
+Blank_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の鏃未成形品
 Blank_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead Blank,
 Blank_ArrowHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Blank_ArrowHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Blank_ArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Blank_ArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Blank_ArrowHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ArrowHeadQWE_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,矢じりの未成形品が完成した！
+Blank_ArrowHeadQWE_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃の未成形品が完成した！
 Blank_ArrowHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ArrowHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ArrowHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16780,10 +16780,10 @@ Cast_MetalArrowBroadhead_SpecialDurability2.CardStatName,Metal Quality,金属の
 Cast_MetalArrowBroadhead_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalArrowBroadhead_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalArrowBroadhead_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalArrowHeadQWE_CardName,Metal Arrow Heads Mold,金属製矢じりの鋳型
+Cast_MetalArrowHeadQWE_CardName,Metal Arrow Heads Mold,金属製鏃の鋳型
 Cast_MetalArrowHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalArrowHeadQWE_AlternateNames[0].Name,Copper Arrow Heads Mold,銅製矢じりの鋳型
-Cast_MetalArrowHeadQWE_AlternateNames[1].Name,Ghost Bronze Arrow Heads Mold,ゴーストブロンズ製矢じりの鋳型
+Cast_MetalArrowHeadQWE_AlternateNames[0].Name,Copper Arrow Heads Mold,銅製鏃の鋳型
+Cast_MetalArrowHeadQWE_AlternateNames[1].Name,Ghost Bronze Arrow Heads Mold,ゴーストブロンズ製鏃の鋳型
 Cast_MetalArrowHead_AlternateNames[2].Name,Tin Arrow Heads Mold,スズの鏃型
 Cast_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrow Heads Mold,スズ青銅の鏃型
 Cast_MetalArrowHead_AlternateNames[4].Name,White Bronze Arrow Heads Mold,ホワイトブロンズの鏃型
@@ -17095,7 +17095,7 @@ IronStrikerWithFlint_DismantleActions[0].ActionName,Take out Flint,火打ち石�
 JuniperNeedlesDry_CardName,Dry Juniper Needles,乾燥したジュニパーの針葉
 JuniperNeedlesDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.\n\n\nCan also be burnt on fires for an insect repellent effect.",火起こし道具をドラッグして火口として使えるほか、堆肥や土壌酸性剤としても使用できる。\n\n\n火にくべることで虫除け効果も得られる。
 JuniperNeedlesDry_SpoilageTime.CardStatName,Durability,耐久度
-JuniperNeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+JuniperNeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針葉が乾燥した！
 JuniperNeedlesDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 JuniperNeedlesDry_Progress.CardStatName,Nutrition,栄養
 JuniperNeedlesDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17105,12 +17105,12 @@ JuniperNeedlesDry_CardInteractions[4].ActionName,Burn,焼く
 JuniperNeedlesFresh_CardName,Juniper Needles,ジュニパーの針葉
 JuniperNeedlesFresh_CardDescription,"Useful as bedding material, animal fodder, compost or soil acidifier.\n\n\nCan also be burnt on fires for an insect repellent effect.",寝床材、家畜の飼料、堆肥、土壌酸性剤として役立つ。\n\n\n火にくべることで虫除け効果も得られる。
 JuniperNeedlesFresh_SpoilageTime.CardStatName,Wetness,水分
-JuniperNeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針が乾燥した！
+JuniperNeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針葉が乾燥した！
 JuniperNeedlesFresh_CardInteractions[1].ActionName,Burn,焼く
 LeavesDry_CardName,Dry Leaves,乾燥した葉
 LeavesDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 LeavesDry_SpoilageTime.CardStatName,Durability,耐久度
-LeavesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+LeavesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,葉が乾燥した！
 LeavesDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 LeavesDry_Progress.CardStatName,Nutrition,栄養
 LeavesDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17122,20 +17122,20 @@ LeavesFresh_CardName,Fresh Leaves,新鮮な葉
 LeavesFresh_CardDescription,"Useful as bedding material, animal fodder or compost.",ベッドの素材、動物の餌、堆肥としてる使える。
 LeavesFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
 LeavesFresh_SpoilageTime.OnZero.ActionDescription,Leaves Dried!,葉が乾燥した！
-LumpOfCopperFinishedQWE_CardName,Heated Metal Bar,
-LumpOfCopperFinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,
-LumpOfMetalFinishedQWE_AlternateNames[0].Name,Copper Bar,
-LumpOfMetalFinished_AlternateNames[1].Name,Ghost Bronze Bar,
-LumpOfMetalFinished_AlternateNames[2].Name,Tin Bar,
-LumpOfMetalFinished_AlternateNames[3].Name,Tin Bronze Bar,
-LumpOfMetalFinished_AlternateNames[4].Name,White Bronze Bar,
-LumpOfMetalFinished_AlternateNames[10].Name,Wrought Iron Bar,
-LumpOfMetalFinished_AlternateNames[5].Name,Heated Copper Bar,
-LumpOfMetalFinished_AlternateNames[6].Name,Heated Ghost Bronze Bar,
-LumpOfMetalFinished_AlternateNames[7].Name,Heated Tin Bar,
-LumpOfMetalFinished_AlternateNames[8].Name,Heated Tin Bronze Bar,
-LumpOfMetalFinished_AlternateNames[9].Name,Heated White Bronze Bar,
-LumpOfMetalFinished_AlternateNames[11].Name,Heated Wrought Iron Bar,
+LumpOfCopperFinishedQWE_CardName,Heated Metal Bar,加熱された金属の地金
+LumpOfCopperFinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,金属製の道具を鍛造するために必要。十分高温の火で加熱すること。
+LumpOfMetalFinishedQWE_AlternateNames[0].Name,Copper Bar,銅の地金
+LumpOfMetalFinished_AlternateNames[1].Name,Ghost Bronze Bar,ゴーストブロンズの地金
+LumpOfMetalFinished_AlternateNames[2].Name,Tin Bar,スズの地金
+LumpOfMetalFinished_AlternateNames[3].Name,Tin Bronze Bar,スズ青銅の地金
+LumpOfMetalFinished_AlternateNames[4].Name,White Bronze Bar,ホワイトブロンズの地金
+LumpOfMetalFinished_AlternateNames[10].Name,Wrought Iron Bar,錬鉄の地金
+LumpOfMetalFinished_AlternateNames[5].Name,Heated Copper Bar,加熱された銅の地金
+LumpOfMetalFinished_AlternateNames[6].Name,Heated Ghost Bronze Bar,加熱されたゴーストブロンズの地金
+LumpOfMetalFinished_AlternateNames[7].Name,Heated Tin Bar,加熱されたスズの地金
+LumpOfMetalFinished_AlternateNames[8].Name,Heated Tin Bronze Bar,加熱されたスズ青銅の地金
+LumpOfMetalFinished_AlternateNames[9].Name,Heated White Bronze Bar,加熱されたホワイトブロンズの地金
+LumpOfMetalFinished_AlternateNames[11].Name,Heated Wrought Iron Bar,加熱された錬鉄の地金
 LumpOfCopperFinishedQWE_FuelCapacity.CardStatName,Temperature,温度
 LumpOfMetalFinishedQWE_Progress.CardStatName,Smelted,精錬済み
 LumpOfMetalFinishedQWE_Progress.OnFull.ActionDescription,Lump of Metal smelted!,金属塊の精錬完了！
@@ -17144,20 +17144,20 @@ LumpOfMetalFinishedQWE_SpecialDurability2.CardStatName,Metal Quality,金属の�
 LumpOfMetalFinishedQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 LumpOfMetalFinishedQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 LumpOfCopperFinishedQWE_CardInteractions[0].ActionName,Smith,鍛造
-LumpOfCopperUnfinishedQWE_CardName,Unfinished Metal Bar,
-LumpOfCopperUnfinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,
-LumpOfMetalUnfinished_AlternateNames[0].Name,Unfinished Copper Bar,
-LumpOfMetalUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[2].Name,Unfinished Tin Bar,
-LumpOfMetalUnfinished_AlternateNames[3].Name,Unfinished Tin Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[4].Name,Unfinished White Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[10].Name,Unfinished Wrought Iron Bar,
-LumpOfMetalUnfinished_AlternateNames[5].Name,Unfinished Heated Copper Bar,
-LumpOfMetalUnfinished_AlternateNames[6].Name,Unfinished Heated Ghost Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[7].Name,Unfinished Heated Tin Bar,
-LumpOfMetalUnfinished_AlternateNames[8].Name,Unfinished Heated Tin Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[11].Name,Unfinished Heated Wrought Iron Bar,
+LumpOfCopperUnfinishedQWE_CardName,Unfinished Metal Bar,未完成の金属の地金
+LumpOfCopperUnfinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,金属製の道具を鍛造するために必要。十分高温の火で加熱すること。
+LumpOfMetalUnfinished_AlternateNames[0].Name,Unfinished Copper Bar,未完成の銅の地金
+LumpOfMetalUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Bar,未完成のゴーストブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[2].Name,Unfinished Tin Bar,未完成のスズの地金
+LumpOfMetalUnfinished_AlternateNames[3].Name,Unfinished Tin Bronze Bar,未完成のスズ青銅の地金
+LumpOfMetalUnfinished_AlternateNames[4].Name,Unfinished White Bronze Bar,未完成のホワイトブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[10].Name,Unfinished Wrought Iron Bar,未完成の錬鉄の地金
+LumpOfMetalUnfinished_AlternateNames[5].Name,Unfinished Heated Copper Bar,加熱された未完成の銅の地金
+LumpOfMetalUnfinished_AlternateNames[6].Name,Unfinished Heated Ghost Bronze Bar,加熱された未完成のゴーストブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[7].Name,Unfinished Heated Tin Bar,加熱された未完成のスズの地金
+LumpOfMetalUnfinished_AlternateNames[8].Name,Unfinished Heated Tin Bronze Bar,加熱された未完成のスズ青銅の地金
+LumpOfMetalUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Bar,加熱された未完成のホワイトブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[11].Name,Unfinished Heated Wrought Iron Bar,加熱された未完成の錬鉄の地金
 LumpOfCopperUnfinishedQWE_FuelCapacity.CardStatName,Temperature,温度
 LumpOfMetalUnfinishedQWE_Progress.CardStatName,Smelted,精錬済み
 LumpOfMetalUnfinishedQWE_Progress.OnFull.ActionDescription,Lump of Metal smelted!,金属塊の精錬完了！
@@ -17174,13 +17174,13 @@ MetalNugget_AlternateNames[1].Name,Ghost Bronze Nugget,ゴーストブロンズ�
 MetalNugget_AlternateNames[2].Name,Tin Nugget,スズ塊
 MetalNugget_AlternateNames[3].Name,Tin Bronze Nugget,スズ青銅塊
 MetalNugget_AlternateNames[4].Name,White Bronze Nugget,ホワイトブロンズ塊
-MetalNugget_AlternateNames[10].Name,Iron Nugget,
+MetalNugget_AlternateNames[10].Name,Iron Nugget,鉄塊
 MetalNugget_AlternateNames[5].Name,Heated Copper Nugget,加熱された銅塊
 MetalNugget_AlternateNames[6].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズ塊
-MetalNugget_AlternateNames[7].Name,Heated Tin Nugget,加熱されたスズの金属塊
-MetalNugget_AlternateNames[8].Name,Heated Tin Bronze Nugget,加熱されたスズ青銅の金属塊
-MetalNugget_AlternateNames[9].Name,Heated White Bronze Nugget,加熱されたホワイトブロンズの金属塊
-MetalNugget_AlternateNames[11].Name,Heated Iron Nugget,
+MetalNugget_AlternateNames[7].Name,Heated Tin Nugget,加熱されたスズ塊
+MetalNugget_AlternateNames[8].Name,Heated Tin Bronze Nugget,加熱されたスズ青銅塊
+MetalNugget_AlternateNames[9].Name,Heated White Bronze Nugget,加熱されたホワイトブロンズ塊
+MetalNugget_AlternateNames[11].Name,Heated Iron Nugget,加熱された鉄塊
 CopperNuggetQWE_FuelCapacity.CardStatName,Temperature,温度
 MetalNugget_SpecialDurability1.CardStatName,Strikes,打撃数
 MetalNuggetQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -17194,13 +17194,13 @@ MetalWireFinished_AlternateNames[1].Name,Ghost Bronze Wire,ゴーストブロン
 MetalWireFinished_AlternateNames[2].Name,Tin Wire,スズのワイヤー
 MetalWireFinished_AlternateNames[3].Name,Tin Bronze Wire,スズ青銅のワイヤー
 MetalWireFinished_AlternateNames[4].Name,White Bronze Wire,ホワイトブロンズのワイヤー
-MetalWireFinished_AlternateNames[10].Name,Iron Wire,
+MetalWireFinished_AlternateNames[10].Name,Iron Wire,鉄のワイヤー
 MetalWireFinished_AlternateNames[5].Name,Heated Copper Wire,加熱された銅のワイヤー
 MetalWireFinished_AlternateNames[6].Name,Heated Ghost Bronze Wire,加熱されたゴーストブロンズのワイヤー
 MetalWireFinished_AlternateNames[7].Name,Heated Tin Wire,加熱されたスズのワイヤー
 MetalWireFinished_AlternateNames[8].Name,Heated Tin Bronze Wire,加熱されたスズ青銅のワイヤー
 MetalWireFinished_AlternateNames[9].Name,Heated White Bronze Wire,加熱されたホワイトブロンズのワイヤー
-MetalWireFinished_AlternateNames[11].Name,Heated Iron Wire,
+MetalWireFinished_AlternateNames[11].Name,Heated Iron Wire,加熱された鉄のワイヤー
 MetalWireFinished_FuelCapacity.CardStatName,Temperature,温度
 MetalWireFinished_Progress.CardStatName,Smelted,精錬済み
 MetalWireFinished_Progress.OnFull.ActionDescription,Metal Wirel smelted!,金属のワイヤーが完成した！
@@ -17216,13 +17216,13 @@ MetalWireUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Wire,未完�
 MetalWireUnfinished_AlternateNames[2].Name,Unfinished Tin Wire,未完成のスズのワイヤー
 MetalWireUnfinished_AlternateNames[3].Name,Unfinished Tin Bronze Wire,未完成のスズ青銅のワイヤー
 MetalWireUnfinished_AlternateNames[4].Name,Unfinished White Bronze Wire,未完成のホワイトブロンズのワイヤー
-MetalWireUnfinished_AlternateNames[10].Name,Unfinished Iron Wire,
+MetalWireUnfinished_AlternateNames[10].Name,Unfinished Iron Wire,未完成の鉄のワイヤー
 MetalWireUnfinished_AlternateNames[5].Name,Unfinished Heated Copper Wire,未完成の加熱された銅のワイヤー
 MetalWireUnfinished_AlternateNames[6].Name,Unfinished Heated Ghost Bronze Wire,未完成の加熱されたゴーストブロンズのワイヤー
 MetalWireUnfinished_AlternateNames[7].Name,Unfinished Heated Tin Wire,未完成の加熱されたスズのワイヤー
 MetalWireUnfinished_AlternateNames[8].Name,Unfinished Heated Tin Bronze Wire,未完成の加熱されたスズ青銅のワイヤー
 MetalWireUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Wire,未完成の加熱されたホワイトブロンズのワイヤー
-MetalWireUnfinished_AlternateNames[11].Name,Unfinished Heated Iron Wire,
+MetalWireUnfinished_AlternateNames[11].Name,Unfinished Heated Iron Wire,未完成の加熱された鉄のワイヤー
 MetalWireUnfinished_FuelCapacity.CardStatName,Temperature,温度
 MetalWireUnfinished_Progress.CardStatName,Smelted,精錬済み
 MetalWireUnfinished_Progress.OnFull.ActionDescription,Metal Wire smelted!,金属のワイヤーが完成した！
@@ -17232,10 +17232,10 @@ MetalWireUnfinished_SpecialDurability2.CardStatName,Metal Quality,金属の質
 MetalWireUnfinished_SpecialDurability3.CardStatName,Quality,クオリティ
 MetalWireUnfinished_SpecialDurability4.CardStatName,Metal Type,金属の種類
 MetalWireUnfinished_CardInteractions[0].ActionName,Smith,鍛造
-MossDry_CardName,Dry Moss,
+MossDry_CardName,Dry Moss,乾燥したコケ
 MossDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 MossDry_SpoilageTime.CardStatName,Durability,耐久度
-MossDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+MossDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,コケが乾燥した！
 MossDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 MossDry_Progress.CardStatName,Nutrition,栄養
 MossDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17243,10 +17243,10 @@ MossDry_CardInteractions[1].ActionName,Light with Bow Drill,火おこし棒で�
 MossDry_CardInteractions[2].ActionName,Light Tinder,火口に火をつける
 MossDry_CardInteractions[3].ActionName,Light Tinder,火口に火をつける
 MossDry_DismantleActions[0].ActionName,Light Fire (spirit),火をつける（精霊）
-MossFresh_CardName,Moss,
+MossFresh_CardName,Moss,コケ
 MossFresh_CardDescription,"Useful as bedding material, animal fodder or compost.",ベッドの素材、動物の餌、堆肥としてる使える。
 MossFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
-MossFresh_SpoilageTime.OnZero.ActionDescription,Moss Dried!,
+MossFresh_SpoilageTime.OnZero.ActionDescription,Moss Dried!,コケが乾燥した！
 MudBrick_CardName,Mud Brick,泥レンガ
 MudBrick_CardDescription,Ideal for simple construction.,簡単な建築で使える。
 MudBrick_CardInteractions[0].ActionName,Break,壊す
@@ -17261,7 +17261,7 @@ MudPile_DismantleActions[1].ActionName,Apply to Body,体に塗る
 NeedlesDry_CardName,Dry Needles,乾燥した針葉
 NeedlesDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 NeedlesDry_SpoilageTime.CardStatName,Durability,耐久度
-NeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+NeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針葉が乾燥した！
 NeedlesDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 NeedlesDry_Progress.CardStatName,Nutrition,栄養
 NeedlesDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17272,7 +17272,7 @@ NeedlesDry_DismantleActions[0].ActionName,Light Fire (spirit),火をつける（
 NeedlesFresh_CardName,Pine Needles,松の葉
 NeedlesFresh_CardDescription,"Useful as bedding material, animal fodder, compost or soil acidifier. Can also be used to make vitamin rich tea.",ベッドの素材、動物の餌、堆肥、土壌酸性化剤として使える。ビタミン豊富なお茶の材料にもなる。
 NeedlesFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
-NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針が乾燥した！
+NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針葉が乾燥した！
 OakFireWood_CardName,Oak firewood,オークの薪
 PineFireWood_CardName,Pine firewood,松の薪
 Bark_CardName,Oak Bark,オークの樹皮
@@ -17302,43 +17302,43 @@ Plank_SpecialDurability4.CardStatName,ID,ID
 Plaster_CardName,Plaster,石膏
 Shape_MetalArrowBroadHeadQQQ_CardName,Broadhead,幅広
 Shape_MetalArrowBroadHeadQQQ_CardDescription,Main component of a broadhead arrow.,幅広矢の主要部品。
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[0].Name,Copper Broadhead,銅の幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[2].Name,Tin Broadhead,スズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[3].Name,Tin Bronze Broadhead,スズ青銅の幅広
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[0].Name,Copper Broadhead,銅の幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[2].Name,Tin Broadhead,スズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[3].Name,Tin Bronze Broadhead,スズ青銅の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_AlternateNames[4].Name,White Bronze Broadhead,ホワイトブロンズの幅広鏃
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[10].Name,Iron Broadhead,
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[5].Name,Copper Broadhead,銅の幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[6].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[7].Name,Tin Broadhead,スズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[8].Name,Tin Bronze Broadhead,スズ青銅の幅広
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[10].Name,Iron Broadhead,鉄の幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[5].Name,Copper Broadhead,銅の幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[6].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[7].Name,Tin Broadhead,スズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[8].Name,Tin Bronze Broadhead,スズ青銅の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_AlternateNames[9].Name,White Bronze Broadhead,ホワイトブロンズの幅広鏃
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[11].Name,Iron Broadhead,
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[11].Name,Iron Broadhead,鉄の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalArrowBroadHeadQQQ_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalArrowBroadHeadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Shape_MetalArrowBroadHeadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Shape_MetalArrowBroadHeadQQQ_CardInteractions[0].ActionName,Smith,鍛造
-CopperArrowHeadQWE_CardName,Metal Arrow Head,金属の矢じり
+CopperArrowHeadQWE_CardName,Metal Arrow Head,金属の鏃
 CopperArrowHeadQWE_CardDescription,Can be used to make an arrow.,矢の製作に使用できる。
 Shape_MetalArrowHead_AlternateNames[0].Name,Copper Arrowhead,銅の鏃
 Shape_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead,ゴーストブロンズの鏃
 Shape_MetalArrowHead_AlternateNames[2].Name,Tin Arrowhead,スズの鏃
 Shape_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrowhead,スズ青銅の鏃
 Shape_MetalArrowHead_AlternateNames[4].Name,White Bronze Arrowhead,ホワイトブロンズの鏃
-Shape_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead,
+Shape_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead,鉄の鏃
 Shape_MetalArrowHead_AlternateNames[5].Name,Copper Arrowhead,銅の鏃
 Shape_MetalArrowHead_AlternateNames[6].Name,Ghost Bronze Arrowhead,ゴーストブロンズの鏃
 Shape_MetalArrowHead_AlternateNames[7].Name,Tin Arrowhead,スズの鏃
 Shape_MetalArrowHead_AlternateNames[8].Name,Tin Bronze Arrowhead,スズ青銅の鏃
 Shape_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead,ホワイトブロンズの鏃
-Shape_MetalArrowHead_AlternateNames[11].Name,Iron Arrowhead,
+Shape_MetalArrowHead_AlternateNames[11].Name,Iron Arrowhead,鉄の鏃
 Shape_MetalArrowHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalArrowHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Shape_MetalArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Shape_MetalArrowHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalArrowHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalArrowHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -18052,12 +18052,12 @@ BugRepellentSalve_SpecialDurability2.CardStatName,Quality,クオリティ
 BugRepellentSalve_DismantleActions[0].ActionName,Apply,塗る
 HealingOintment_CardName,Healing Ointment,回復ペースト
 HealingOintment_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
-HealingOintment_SpoilageTime.OnFull.ActionDescription,Healing Ointment Spoiled!,回復剤が腐った！
+HealingOintment_SpoilageTime.OnFull.ActionDescription,Healing Ointment Spoiled!,回復ペーストが腐った！
 HealingOintment_SpecialDurability2.CardStatName,Quality,クオリティ
 HealingOintment_CardInteractions[0].ActionName,Apply to Wound,傷口に塗る
-HealingSalve_CardName,Healing Salve,回復バーム
+HealingSalve_CardName,Healing Salve,回復軟膏
 HealingSalve_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
-HealingSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,回復バームが腐った！
+HealingSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,回復軟膏が腐った！
 HealingSalve_SpecialDurability2.CardStatName,Quality,クオリティ
 HealingSalve_CardInteractions[0].ActionName,Apply to Wound,傷口に塗る
 TranquilizerCoating_CardName,Tranquilizer Coating,鎮静コーティング
@@ -18077,9 +18077,9 @@ OLD_HealersMoss_OldHealingFactors_SpecialDurability3.CardStatName,Analgesic Fact
 OLD_HealersMoss_OldHealingFactors_SpecialDurability4.CardStatName,Coagulant Factor,血液凝固因子
 OLD_HealersMoss_OldHealingFactors_CardInteractions[0].ActionName,Wet,濡らす
 OLD_HealersMoss_OldHealingFactors_DismantleActions[0].ActionName,Eat,食べる
-PineSalve_CardName,Pine Salve,松脂バーム
+PineSalve_CardName,Pine Salve,松脂軟膏
 PineSalve_CardDescription,Can be applied to wounds as an antiseptic and pain relief agent.,傷に塗布して消毒や鎮痛に使える。
-PineSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,回復バームが腐った！
+PineSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,松脂軟膏が腐った！
 PineSalve_SpecialDurability2.CardStatName,Quality,クオリティ
 PineSalve_CardInteractions[0].ActionName,Apply to Wound,傷口に塗る
 RiverPoultice_CardName,River Poultice,湿布
@@ -19452,16 +19452,16 @@ SkinLeatherVeryLarge_CardInteractions[4].ActionName,Treat,手入れする
 SkinLeatherVeryLarge_CardInteractions[4].ActionDescription,Treat with Fat,脂を擦り込む
 SkinLeatherVeryLarge_CardInteractions[5].ActionName,Wash,洗う
 SkinLeatherVeryLarge_DismantleActions[0].ActionName,Place,置く
-ClothLarge_CardName,Large Cloth,大きい布
+ClothLarge_CardName,Large Cloth,大きな布
 ClothLarge_FuelCapacity.CardStatName,Wetness,濡れ具合
 ClothLarge_SpecialDurability2.CardStatName,Quality,クオリティ
 ClothLarge_DismantleActions[1].ActionName,Rip Cloth,布を破る
-ClothSmall_CardName,Small Cloth,小さい布
+ClothSmall_CardName,Small Cloth,小さな布
 ClothSmall_FuelCapacity.CardStatName,Wetness,濡れ具合
 ClothSmall_Progress.CardStatName,Filth,汚れ
 ClothSmall_SpecialDurability2.CardStatName,Quality,クオリティ
 ClothSmall_CardInteractions[0].ActionName,Wash,洗う
-ClothVeryLarge_CardName,Very Large Cloth,かなり大きい布
+ClothVeryLarge_CardName,Very Large Cloth,かなり大きな布
 ClothVeryLarge_DismantleActions[0].ActionName,Rip Cloth,布を破る
 Cord_CardName,Cord,コード
 Cord_CardDescription,Strong and Reliable.,丈夫で信用できる。
@@ -21101,7 +21101,7 @@ LQ_MilkWhey_CookingRecipes[0].ActionName,Absorb,吸収する
 LQ_NeedlesDried_CardName,Dry Needles,乾燥した針葉
 LQ_NeedlesDried_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 LQ_NeedlesDried_SpoilageTime.CardStatName,Durability,耐久度
-LQ_NeedlesDried_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+LQ_NeedlesDried_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針葉が乾燥した！
 LQ_NeedlesDried_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 LQ_NeedlesDried_Progress.CardStatName,Nutrition,栄養
 LQ_NeedlesDried_DismantleActions[0].ActionName,Take Out,取り出す
@@ -21109,7 +21109,7 @@ LQ_NeedlesDried_DismantleActions[1].ActionName,Take Out 10,10掴み取り出す
 LQ_NeedlesFresh_CardName,Pine Needles,松の葉
 LQ_NeedlesFresh_CardDescription,"Useful as bedding material, animal fodder, compost or soil acidifier. Can also be used to make vitamin rich tea.",ベッドの素材、動物の餌、堆肥、土壌酸性化剤として使える。ビタミン豊富なお茶の材料にもなる。
 LQ_NeedlesFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
-LQ_NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針が乾燥した！
+LQ_NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針葉が乾燥した！
 LQ_NeedlesFresh_DismantleActions[0].ActionName,Take Out,取り出す
 LQ_NeedlesFresh_DismantleActions[1].ActionName,Take Out 10,10掴み取り出す
 LQ_NeedleTea_CardName,Needle Tea,松葉茶
@@ -21660,10 +21660,10 @@ LQ_WolfsbanePowder_SpecialDurability2.CardStatName,Quality,クオリティ
 LQ_WolfsbanePowder_CardInteractions[0].ActionName,Add,入れる
 LQ_WolfsbanePowder_DismantleActions[0].ActionName,Take Out,取り出す
 LQ_WolfsbanePowder_DismantleActions[1].ActionName,Take Out 10,10掴み取り出す
-LQ_WoodSorrelTea_CardName,Wood Sorrel Tea,スイバ茶
+LQ_WoodSorrelTea_CardName,Wood Sorrel Tea,カタバミ茶
 LQ_WoodSorrelTea_CardDescription,High in vitamins. Boosts wellbeing and urination but gives nausea on high doses.,ビタミンが豊富。幸福感と利尿を促進するが、大量摂取で吐き気を催す。
 LQ_WoodSorrelTea_SpoilageTime.CardStatName,Bacteria,細菌
-LQ_WoodSorrelTea_SpoilageTime.OnFull.ActionDescription,Appleweed Tea Spoiled!,スイバ茶が腐った！
+LQ_WoodSorrelTea_SpoilageTime.OnFull.ActionDescription,Appleweed Tea Spoiled!,カタバミ茶が腐った！
 LQ_WoodSorrelTea_FuelCapacity.CardStatName,Liquid Temperature,液体の温度
 LQ_WoodSorrelTea_Progress.CardStatName,Thickness,濃厚さ
 LQ_WoodSorrelTea_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -21872,7 +21872,7 @@ LQ_StewWater_CardInteractions[57].RequiredReceivingDurabilities.SpecificFailMess
 LQ_StewWater_CardInteractions[60].ActionName,Add Flour,粉を入れる
 LQ_StewWater_CardInteractions[60].RequiredReceivingDurabilities.SpecificFailMessages[0].Message,The mixture is too thick...,濃度が高すぎる・・・
 LQ_StewWater_CardInteractions[60].RequiredReceivingDurabilities.SpecificFailMessages[1].Message,Not hot enough...,もっと温めないと・・・
-LQ_StewWater_CardInteractions[63].ActionName,Add Wood Sorrel,スイバを加える
+LQ_StewWater_CardInteractions[63].ActionName,Add Wood Sorrel,カタバミを加える
 LQ_StewWater_DismantleActions[0].ActionName,Drink,飲む
 LQ_StewWater_DismantleActions[1].ActionName,Stir,混ぜる
 LQ_StewWater_CookingRecipes[0].ActionName,Absorb,吸収する
@@ -22726,18 +22726,18 @@ SnareTrapTriggered_SpecialDurability3.CardStatName,Blessed,祝福を受けてい
 ImprovedSnareTrapTriggered_DismantleActions[0].ActionName,Rearm Trap,罠を再装備する
 SnareTrapTriggered_DismantleActions[1].ActionName,Disassemble trap,罠を解体する
 ImprovedSnareTrapTriggered_InventorySlotsText,PLACE BAIT HERE,ここに餌を置く
-Beehive_CardName,Beehive,
-Beehive_CardDescription,Should probably smoke it before attempting anything.,
-Beehive_SpoilageTime.CardStatName,Torpor,
+Beehive_CardName,Beehive,ハチの巣
+Beehive_CardDescription,Should probably smoke it before attempting anything.,手を出す前に、煙で燻したほうがいいだろう。
+Beehive_SpoilageTime.CardStatName,Torpor,不活発さ
 Beehive_CardInteractions[0].ActionName,Smoke,煙
 Beehive_DismantleActions[0].ActionName,Harvest,収穫
-Beehive_DismantleActions[0].ActionDescription,This could be dangerous!,
+Beehive_DismantleActions[0].ActionDescription,This could be dangerous!,危険かもしれない！
 Beehive_DismantleActions[1].ActionName,Harvest,収穫
-Beehive_DismantleActions[1].ActionDescription,It should be safer now.,
-BeeSkep_CardName,Bee Skep,
+Beehive_DismantleActions[1].ActionDescription,It should be safer now.,たぶん今は安全だ。
+BeeSkep_CardName,Bee Skep,ハチの巣箱
 BeeSkep_CardDescription,An artificial beehive. Should make sure it has enough honey or honeywater to help it grow.\n\nWill produce honey during spring and summer provided there are enough flowers in the area.,
 BeeSkep_AlternateNames[0].Name,Swarming Bee Skep,
-BeeSkep_SpoilageTime.CardStatName,Torpor,
+BeeSkep_SpoilageTime.CardStatName,Torpor,不活発さ
 BeeSkep_UsageDurability.CardStatName,Population,
 BeeSkep_UsageDurability.OnZero.ActionName,Skep Died!,
 BeeSkep_UsageDurability.OnFull.ActionDescription,The Skep is swarming!,
@@ -22749,11 +22749,11 @@ BeeSkep_CardInteractions[1].RequiredReceivingDurabilities.FailMessage,Doesn't ne
 BeeSkep_CardInteractions[2].ActionName,Trap Bees,
 BeeSkep_CardInteractions[3].ActionName,Trap Bees,
 BeeSkep_DismantleActions[0].ActionName,Harvest,収穫
-BeeSkep_DismantleActions[0].ActionDescription,This could be dangerous!,
+BeeSkep_DismantleActions[0].ActionDescription,This could be dangerous!,危険かもしれない！
 BeeSkep_DismantleActions[1].ActionName,Harvest,収穫
-BeeSkep_DismantleActions[1].ActionDescription,It should be safer now.,
-BeeSkepEmpty_CardName,Bee Skep,
-BeeSkepEmpty_CardDescription,"An empty artificial beehive.  It needs a queen, some bees and a honeycomb to work.",
+BeeSkep_DismantleActions[1].ActionDescription,It should be safer now.,たぶん今は安全だ。
+BeeSkepEmpty_CardName,Bee Skep,ハチの巣箱
+BeeSkepEmpty_CardDescription,"An empty artificial beehive.  It needs a queen, some bees and a honeycomb to work.",空の人工のハチの巣箱。機能させるには、女王蜂、働き蜂、巣板が必要。
 BogIronPatch_CardName,Bog Iron Patch,
 BogIronPatch_CardDescription,Bog iron can be extracted from here.\n\nReplenishes over time.,
 BogIronPatch_SpoilageTime.CardStatName,Yield,収穫量
@@ -22940,7 +22940,7 @@ Mudling_CardName,Mudling,ドロヌー
 Mudling_CardDescription,Mudling,ドロヌー
 BeeSkepSwarming_CardName,Swarming Bee Skep,
 BeeSkepSwarming_CardDescription,"This hive is swarming, I should use a sack to capture the new queen.",
-BeeSkepSwarming_SpoilageTime.CardStatName,Torpor,
+BeeSkepSwarming_SpoilageTime.CardStatName,Torpor,不活発さ
 BeeSkepSwarming_UsageDurability.CardStatName,Population,
 BeeSkepSwarming_FuelCapacity.CardStatName,Food Reserves,
 BeeSkepSwarming_Progress.CardStatName,Honey,
@@ -22950,9 +22950,9 @@ BeeSkepSwarming_CardInteractions[1].ActionName,Feed,餌をあげる
 BeeSkepSwarming_CardInteractions[1].RequiredReceivingDurabilities.FailMessage,Doesn't need any more food.,
 BeeSkepSwarming_CardInteractions[2].ActionName,Trap Bees,
 BeeSkepSwarming_DismantleActions[0].ActionName,Harvest,収穫
-BeeSkepSwarming_DismantleActions[0].ActionDescription,This could be dangerous!,
+BeeSkepSwarming_DismantleActions[0].ActionDescription,This could be dangerous!,危険かもしれない！
 BeeSkepSwarming_DismantleActions[1].ActionName,Harvest,収穫
-BeeSkepSwarming_DismantleActions[1].ActionDescription,It should be safer now.,
+BeeSkepSwarming_DismantleActions[1].ActionDescription,It should be safer now.,たぶん今は安全だ。
 Brushwood_rename_CardName,BrushWood,細い枝
 Brushwood_rename_DismantleActions[0].ActionName,Harvest,収穫
 Brushwood_rename_DismantleActions[1].ActionName,Harvest,収穫
@@ -23488,7 +23488,7 @@ Pk_5_Overweight_PerkName,Moderately High Weight,ぽっちゃり
 Pk_5_Overweight_PerkDescription,"Increases your body weight, slightly boosting fat reserves and insulation while reducing your stamina by a small amount.",体重が増える。体脂肪が増え、体が温まりやすくなる。その代わりスタミナと素早さが少し落ちる。
 Pk_3_2_SlightlyHighWeight_PerkName,Slightly High Weight,
 Pk_3_2_SlightlyHighWeight_PerkDescription,"Increases your body weight, slightly boosting fat reserves and insulation while reducing your stamina by a small amount.",体重が増える。体脂肪が増え、体が温まりやすくなる。その代わりスタミナと素早さが少し落ちる。
-Pk_5_Underweight_PerkName,Very Low Weight,体重が軽い
+Pk_5_Underweight_PerkName,Very Low Weight,痩せ過ぎ
 Pk_5_Underweight_PerkDescription,"Reduces your body weight, lowering fat reserves and slightly impairing your immune system and thermal insulation.",体重が落ち、体脂肪が減る。免疫力と温度が落ちる。
 Pk_3_2_VeryHighWeight_PerkName,Very High Weight,肥満
 Pk_3_2_VeryHighWeight_PerkDescription,"Greatly increases your body weight, boosting fat reserves and insulation while reducing stamina and mobility.",
@@ -23827,12 +23827,12 @@ TreatingWounds_DisplayConditions_ObjectiveDescription,Prepare for Winter,冬の�
 TreatingWounds_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 TreatingWounds_Main_QuestTitle,Treating Wounds,傷の治療
 TreatingWounds_Obj1_WashYourWounds_ObjectiveDescription,Wash your Wounds,傷を洗う
-TreatingWounds_Obj2_EquipBracketFungusOnAWound_ObjectiveDescription,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,ヒーラーズモスを装備するか、新鮮なサルノコシカケの帯を傷に当てる
-TreatingWounds_Obj3_ResearchAndCraftPineSalves_ObjectiveDescription,Research and Craft Pine Salves,松の軟膏を研究して作る
+TreatingWounds_Obj2_EquipBracketFungusOnAWound_ObjectiveDescription,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,回復ゴケを装備するか、新鮮な霊芝の包帯を傷に当てる
+TreatingWounds_Obj3_ResearchAndCraftPineSalves_ObjectiveDescription,Research and Craft Pine Salves,松脂軟膏を研究して作る
 TreatingWounds_Obj4_ApplySalvesOrOintmentsToAWound_ObjectiveDescription,Apply Salves or Ointments to a Wound,傷に軟膏や塗り薬を塗る
 TreatingWounds_Sub1_WashYourWounds_QuestTitle,Wash your Wounds,傷を洗う
-TreatingWounds_Sub2_EquipBracketFungusOnAWound_QuestTitle,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,ヒーラーズモスを装備するか、新鮮なサルノコシカケの帯を傷に当てる
-TreatingWounds_Sub3_ResearchAndCraftPineSalves_QuestTitle,Research and Craft Pine Salves,松の軟膏を研究して作る
+TreatingWounds_Sub2_EquipBracketFungusOnAWound_QuestTitle,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,回復ゴケを装備するか、新鮮な霊芝の包帯を傷に当てる
+TreatingWounds_Sub3_ResearchAndCraftPineSalves_QuestTitle,Research and Craft Pine Salves,松脂軟膏を研究して作る
 TreatingWounds_Sub4_ApplySalvesOrOintmentsToAWound_QuestTitle,Apply Salves or Ointments to a Wound,傷に軟膏や塗り薬を塗る
 Farmer_FarmingTools_Completed_ObjectiveDescription,Farming Tools,農具
 Farmer_FarmingTools_Completed_OnCompleteActions[0].ActionName,Completed,完了
@@ -24482,9 +24482,9 @@ LQ_SpiritBearQWR_CardDescription,"A personified manifestation of the essence of 
 LQ_SpiritBearQWR_LiquidSuffixName,(Bear),（クマ）
 LQ_SpiritBearQWR_CardInteractions[0].ActionName,Bestial Resilience,獣的耐久力
 LQ_SpiritBearQWR_DismantleActions[0].ActionName,Blessing,祝福
-LQ_SpiritBeaver_CardName,Beaver Spirit,
+LQ_SpiritBeaver_CardName,Beaver Spirit,ビーバーの精霊
 LQ_SpiritBeaver_CardDescription,A personified manifestation of the essence of beaverkind. \n\nCan help you with woodworking.,
-LQ_SpiritBeaver_LiquidSuffixName,(Beaver),
+LQ_SpiritBeaver_LiquidSuffixName,(Beaver),（ビーバー）
 LQ_SpiritBeaver_CardInteractions[0].ActionName,Bestial Resilience,獣的耐久力
 LQ_SpiritBeaver_DismantleActions[0].ActionName,Blessing,祝福
 LQ_SpiritBoar_CardName,Boar Spirit,イノシシの精霊
@@ -24651,7 +24651,7 @@ Spirit_BearQWR_FuelCapacity.CardStatName,Duration,時間
 Spirit_BearQWR_FuelCapacity.OnZero.ActionName,Death,死
 Spirit_BearQWR_Progress.OnZero.ActionName,Death,死
 Spirit_BearQWR_DismantleActions[0].ActionName,Release,解放する
-Spirit_Beaver_CardName,Beaver Spirit,
+Spirit_Beaver_CardName,Beaver Spirit,ビーバーの精霊
 Spirit_Beaver_CardDescription,A personified manifestation of the essence of beaver kind. \n\nCan help you with woodworking.,
 Spirit_Beaver_SpoilageTime.CardStatName,Attunement,調和
 Spirit_Beaver_SpoilageTime.OnZero.ActionName,Leave,離れる
@@ -25224,7 +25224,7 @@ Pop_Badger_Statuses[3].GameName,Very Large Population,数がすごく多い
 Pop_Badger_NotEnoughText,It's to dark for this action...,暗くてアクションが起こせない・・・
 Pop_Bear_GameName,Population Bear,クマの数
 Pop_Bear_Statuses[0].GameName,Small Population,数が少ない
-Pop_Beaver_GameName,Population Beaver,
+Pop_Beaver_GameName,Population Beaver,ビーバーの数
 Pop_Beaver_Statuses[0].GameName,Small Population,数が少ない
 Pop_Beaver_Statuses[1].GameName,Medium Population,数が普通
 Pop_Beaver_Statuses[2].GameName,Large Population,数が多い
@@ -25453,14 +25453,14 @@ AmbushAid_Statuses[2].GameName,Ambush Aid,待伏せエイド
 AmbushAid_Statuses[3].GameName,Ambush Aid,待伏せエイド
 AmbushAid_Statuses[4].GameName,Ambush Aid,待伏せエイド
 AmbushAid_Statuses[5].GameName,Ambush Aid,待伏せエイド
-BeaverBlessing_GameName,Beaver Blessing,
-BeaverBlessing_Description,A spirit blessing. Makes you better at woodworking.,
-BeaverBlessing_Statuses[0].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[1].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[2].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[3].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[4].GameName,Beaver Blessing,
-BeaverBlessing_Statuses[5].GameName,Beaver Blessing,
+BeaverBlessing_GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Description,A spirit blessing. Makes you better at woodworking.,精霊の祝福。木工のスキルが上がる。
+BeaverBlessing_Statuses[0].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[1].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[2].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[3].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[4].GameName,Beaver Blessing,ビーバーの祝福
+BeaverBlessing_Statuses[5].GameName,Beaver Blessing,ビーバーの祝福
 Refreshment_GameName,Calming Flow,落ち着く波
 Refreshment_Description,"A spirit blessing. Calms you down, slows down your thirst and helps you heal from rashes and damage on the feet and hands.",精霊の祝福。精神を落ち着かせ、喉の渇きを抑え、手足の回復がはやくなる。
 Refreshment_Statuses[0].GameName,Calming Flow,落ち着く波
@@ -25756,11 +25756,11 @@ BeastUrge_GameName,Beast Urge,獣の欲求
 BeastUrge_Statuses[0].GameName,Beast Urge,獣の欲求
 BeastUrge_Statuses[1].GameName,Beast Urge,獣の欲求
 BeastUrge_Statuses[2].GameName,Beast Urge,獣の欲求
-BeaverUrge_GameName,Beaver Urge,
-BeaverUrge_Description,"Raises your stress levels if not satisfied.\nCan be satisfied by harvesting bark, swimming and woodworking.",
-BeaverUrge_Statuses[0].GameName,Beaver Urge,
-BeaverUrge_Statuses[1].GameName,Beaver Urge,
-BeaverUrge_Statuses[2].GameName,Beaver Urge,
+BeaverUrge_GameName,Beaver Urge,ビーバーの欲求
+BeaverUrge_Description,"Raises your stress levels if not satisfied.\nCan be satisfied by harvesting bark, swimming and woodworking.",満たされない場合、ストレス値が上昇する。\n樹皮の採集、水泳、木工を行うことで満たせる。
+BeaverUrge_Statuses[0].GameName,Beaver Urge,ビーバーの欲求
+BeaverUrge_Statuses[1].GameName,Beaver Urge,ビーバーの欲求
+BeaverUrge_Statuses[2].GameName,Beaver Urge,ビーバーの欲求
 BoarUrge_GameName,Boar Urge,イノシシの欲求
 BoarUrge_Description,"Raises your stress levels if not satisfied.\nCan be satisfied by foraging, traveling through muddy areas and eating mushrooms and roots.",欲を満たすまでストレスが溜まる。\n資源集めたり、泥が多い地域に行ったり、キノコとカブを食べれば満たせる。
 BoarUrge_Statuses[0].GameName,Boar Urge,イノシシの欲求
@@ -26472,10 +26472,10 @@ WolfsbaneToxicity_Statuses[1].GameName,Moderate Wolfsbane Poisoning,普通のト
 WolfsbaneToxicity_Statuses[2].GameName,Severe Wolfsbane Poisoning,重度のトリカブトの毒
 WolfsbaneToxicity_Statuses[3].GameName,Terminal Wolfsbane Poisoning,超重度のトリカブトの毒
 WolfsbaneToxicity_Statuses[3].Description,You died of Wolsbane Poisoning.,ウルフズベイン中毒で死亡した。
-WoodSorrelEffect_GameName,Wood Sorrel Effect,スイバ効果
+WoodSorrelEffect_GameName,Wood Sorrel Effect,カタバミの効果
 WoodSorrelEffect_Description,Boosts wellbeing and urination but gives nausea on high doses.,幸福感と利尿を促進するが、大量摂取で吐き気を催す。
-WoodSorrelEffect_Statuses[0].GameName,Weak Wood Sorrel Effect,弱いスイバ効果
-WoodSorrelEffect_Statuses[1].GameName,Strong Wood Sorrel Effect,強いスイバ効果
+WoodSorrelEffect_Statuses[0].GameName,Weak Wood Sorrel Effect,弱いカタバミの効果
+WoodSorrelEffect_Statuses[1].GameName,Strong Wood Sorrel Effect,強いカタバミの効果
 SaturationBird_GameName,Bird Saturation,鳥の飽き
 SaturationBird_Description,Shows how tired you are of eating bird meat. Lowers your wellbeing and gets you nauseous if it gets too high.,鳥にどのくらい飽きたのかを示す。幸福度が落ち、上がりすぎると吐き気がする。
 SaturationBird_Statuses[0].GameName,I'm a bit tired of eating Birds...,鳥以外のものが食べたいなぁ・・・
@@ -27167,7 +27167,7 @@ Internal_TabName,Internal,体内
 Mental_TabName,Mental,精神
 Physical_TabName,Physical,肉体
 Protection_TabName,Protection,保護
-Saturation_TabName,Saturation,栄養飽和度
+Saturation_TabName,Saturation,飽き
 Skills_TabName,Skills,スキル
 Spiritual_TabName,Spiritual,霊的
 Template_TabName,Template,テンプレート
@@ -27297,7 +27297,7 @@ GpTag_HammeringToolSoft_TabName,Soft Hammering Tool,軟質打撃工具
 GpTag_HareFavorite_TabName,Hare Favorite,ノウサギのお気に入り
 GpTag_Heart_TabName,Heart,心臓
 GpTag_HeatedIronBar_TabName,Heated Iron Bar,
-GpTag_HeatedMetalNuggetQWE_TabName,Heated Metal Nugget,#REF!
+GpTag_HeatedMetalNuggetQWE_TabName,Heated Metal Nugget,加熱された金属塊
 GpTag_HeatherFlowers_TabName,Heather Flowers,ヒースの花
 GpTag_Hoe_TabName,Hoe,クワ
 GpTag_Hook_TabName,Hook,釣り針
@@ -27460,7 +27460,7 @@ tag_Smokable_InGameName,Smokable,喫える
 tag_Soakable_InGameName,Soakable,浸せる
 tag_WildMeat_InGameName,Wild Meat,野生肉
 tag_Wolfsbane_InGameName,Fairyweed Derivate,妖精草誘導体
-tag_BeaverDam_InGameName,Beaver Dam,
+tag_BeaverDam_InGameName,Beaver Dam,ビーバーダム
 tag_fishBait_InGameName,Fish Bait,魚の餌
 tag_FishBaitArtificial_InGameName,Numerous Fishing Bait,様々な釣りの餌
 tag_FishBaitFish_InGameName,Fishing Bait Fish,魚の餌の魚
@@ -27485,7 +27485,7 @@ tag_Fire_InGameName,Fire,火
 tag_FireSource_InGameName,Fire Source,火元
 tag_Valuable_InGameName,Valuable,貴重
 tag_BadgerHabitat_InGameName,Badger Habitat,アナグマの巣
-tag_BeaverLodge_InGameName,Beaver Lodge,
+tag_BeaverLodge_InGameName,Beaver Lodge,ビーバーの巣
 tag_BoarHabitat_InGameName,Boar Habitat,イノシシの巣
 tag_BoarTerritory_InGameName,Boar Territory,イノシシの縄張り
 tag_Cave_InGameName,Cave,洞窟
