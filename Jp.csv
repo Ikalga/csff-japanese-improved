@@ -2081,12 +2081,12 @@ Bp_Cabin_UnlockConditionsDesc,Rustic Table Needed,シンプルなテーブルが
 Bp_Cabin_BpDutySetup.DutyName,Build Cabin,
 Bp_Cabin_BpDutySetup.DutySummary,Bulding a cabin.,
 Bp_Cast_BlankArrowBroadheadQQQ_CardName,Cast Broadhead Arrows,鋳造の幅広の矢
-Bp_Cast_BlankArrowBroadheadQQQ_CardDescription,Metal arrow heads.,金属製の矢じり。
+Bp_Cast_BlankArrowBroadheadQQQ_CardDescription,Metal arrow heads.,金属製の鏃。
 Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutyName,Cast Broadhead Arrows,鋳造の幅広の矢
 Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutySummary,Casting broadhead arrows.,
-Bp_Cast_BlankArrowHeadsQWE_CardName,Cast Arrow Heads,鋳造された矢じり
-Bp_Cast_BlankArrowHeadsQWE_CardDescription,Metal arrow heads.,金属製の矢じり。
-Bp_Cast_BlankArrowHeads_BpDutySetup.DutyName,Cast Arrow Heads,鋳造された矢じり
+Bp_Cast_BlankArrowHeadsQWE_CardName,Cast Arrow Heads,鋳造された鏃
+Bp_Cast_BlankArrowHeadsQWE_CardDescription,Metal arrow heads.,金属製の鏃。
+Bp_Cast_BlankArrowHeads_BpDutySetup.DutyName,Cast Arrow Heads,鋳造された鏃
 Bp_Cast_BlankArrowHeads_BpDutySetup.DutySummary,Casting arrow heads.,
 Bp_BlankAxeHeadCastQWE_CardName,Cast Axe Head,鋳造された斧頭
 Bp_BlankAxeHeadCastQWE_CardDescription,A metal axe head.,金属製の斧頭。
@@ -2231,10 +2231,10 @@ Bp_PreparedGhostBronzeCrucibleLargeQWE_CardName,Ghost Bronze,ゴーストブロ�
 Bp_PreparedGhostBronzeCrucibleLargePureQWE_CardName,Ghost Bronze,ゴーストブロンズ
 Bp_PreparedGhostBronzeCrucibleSmallQWE_CardName,Ghost Bronze,ゴーストブロンズ
 Bp_PreparedGhostBronzeCrucibleSmallPureQWE_CardName,Ghost Bronze,ゴーストブロンズ
-Bp_PreparedTinBronzeCrucibleLargeAlloy_CardName,Tin Bronze,錫青銅
-Bp_PreparedTinBronzeCrucibleLargePure_CardName,Tin Bronze,錫青銅
-Bp_PreparedTinBronzeCrucibleSmallAlloy_CardName,Tin Bronze,錫青銅
-Bp_PreparedTinBronzeCrucibleSmallPure_CardName,Tin Bronze,錫青銅
+Bp_PreparedTinBronzeCrucibleLargeAlloy_CardName,Tin Bronze,スズ青銅
+Bp_PreparedTinBronzeCrucibleLargePure_CardName,Tin Bronze,スズ青銅
+Bp_PreparedTinBronzeCrucibleSmallAlloy_CardName,Tin Bronze,スズ青銅
+Bp_PreparedTinBronzeCrucibleSmallPure_CardName,Tin Bronze,スズ青銅
 Bp_PreparedTinCrucibleLarge_CardName,Tin,スズ
 Bp_PreparedTinCrucibleSmall_CardName,Tin,スズ
 Bp_PreparedWhiteBronzeCrucibleLargeAlloy_CardName,White Bronze,ホワイトブロンズ
@@ -2261,11 +2261,11 @@ Bp_SaddleQuern_UnlockConditionsDesc,Millable Item Needed,製粉可能なアイ�
 Bp_SaddleQuern_BpDutySetup.DutyName,Craft Saddle Quern,
 Bp_SaddleQuern_BpDutySetup.DutySummary,Crafting a Saddle Quern.,
 Bp_Smithed_BlankArrowBroadheadQQQ__CardName,Forged Broadhead Arrow,鍛造の幅広の矢
-Bp_Smithed_BlankArrowBroadheadQQQ__CardDescription,A metal arrow head.,金属製の矢じり。
+Bp_Smithed_BlankArrowBroadheadQQQ__CardDescription,A metal arrow head.,金属製の鏃。
 Bp_Smithed_BlankArrowBroadhead_BpDutySetup.DutyName,Smith Broadhead Arrow,
 Bp_Smithed_BlankArrowBroadhead_BpDutySetup.DutySummary,Smithing a broadhead arrow.,
-Bp_CopperArrowHeadQWE__CardName,Forged Arrow Head,鍛造された矢じり
-Bp_CopperArrowHeadQWE__CardDescription,A metal arrow head.,金属製の矢じり。
+Bp_CopperArrowHeadQWE__CardName,Forged Arrow Head,鍛造された鏃
+Bp_CopperArrowHeadQWE__CardDescription,A metal arrow head.,金属製の鏃。
 Bp_Smithed_BlankArrowHead_BpDutySetup.DutyName,Smith Arrow Head,
 Bp_Smithed_BlankArrowHead_BpDutySetup.DutySummary,Smithing an arrow head.,
 Bp_BlankAxeHeadSmithedQWE_CardName,Forged Axe Head,鍛造された斧頭
@@ -2626,14 +2626,14 @@ Bp_HandBasket_BpDutySetup.DutySummary,Weaving a hand basket.,
 Bp_RiverPoultice_CardName,Healing Ointment,回復ペースト
 Bp_RiverPoultice_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
 Bp_HealingOintment_UnlockConditionsDesc,Garlic Needed,ニンニクが必要
-Bp_HealingOintment_BpDutySetup.DutyName,Make Healing Ointment,
-Bp_HealingOintment_BpDutySetup.DutySummary,Making some healing ointment.,
-Bp_HealingSalve_CardName,Healing Salve,回復バーム
+Bp_HealingOintment_BpDutySetup.DutyName,Make Healing Ointment,回復ペーストを作る
+Bp_HealingOintment_BpDutySetup.DutySummary,Making some healing ointment.,回復ペーストを作る。
+Bp_HealingSalve_CardName,Healing Salve,回復軟膏
 Bp_HealingSalve_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
-Bp_HealingSalve_UnlockConditionsDesc,Healing Ointment Needed,回復剤が必要
-Bp_HealingSalve_BpDutySetup.DutyName,Make Healing Salve,
-Bp_HealingSalve_BpDutySetup.DutySummary,Making some healing salve.,
-Bp_Honey_CardName,Honey,
+Bp_HealingSalve_UnlockConditionsDesc,Healing Ointment Needed,回復ペーストが必要
+Bp_HealingSalve_BpDutySetup.DutyName,Make Healing Salve,回復軟膏を作る
+Bp_HealingSalve_BpDutySetup.DutySummary,Making some healing salve.,回復軟膏を作る。
+Bp_Honey_CardName,Honey,蜂蜜
 Bp_Honey_CardDescription,Tasty and durable.,
 Bp_Honey_UnlockConditionsDesc,Honeycomb Needed,
 Bp_IceSkates_CardName,Ice Skates,スケート靴
@@ -2740,11 +2740,11 @@ Bp_PatchedLeatherVeryLargeWWW_CardName,Very Large Patched Leather,つぎはぎ�
 Bp_PatchedLeatherVeryLargeWWW_UnlockConditionsDesc,Leather Needed,革が必要
 Bp_PatchedLeatherVeryLarge_BpDutySetup.DutyName,Patch Very Large Leather,
 Bp_PatchedLeatherVeryLarge_BpDutySetup.DutySummary,Patching very large leather.,
-Bp_PineSalve_CardName,Pine Salve,松脂バーム
+Bp_PineSalve_CardName,Pine Salve,松脂軟膏
 Bp_PineSalve_CardDescription,Can be applied to wounds as an antiseptic and pain relief agent.,傷に塗布して消毒や鎮痛に使える。
 Bp_PineSalve_UnlockConditionsDesc,Resin Needed,樹脂が必要
-Bp_PineSalve_BpDutySetup.DutyName,Make Pine Salve,
-Bp_PineSalve_BpDutySetup.DutySummary,Making pine salve.,
+Bp_PineSalve_BpDutySetup.DutyName,Make Pine Salve,松脂軟膏を作る
+Bp_PineSalve_BpDutySetup.DutySummary,Making pine salve.,松脂軟膏を作る。
 Bp_Plaster_CardName,Plaster,石膏
 Bp_Plaster_CardDescription,"Made by combining milk of lime with clay. \n\nQuicklime can be obtained from firing stones in a kiln, while milk of lime can be obtained by saturating water with quicklime.",石灰乳と粘土を混ぜ合わせて作られる。\n\n生石灰は石を窯で焼くことで得られ、石灰乳は生石灰を水に飽和させることで得られる。
 Bp_Plaster_UnlockConditionsDesc,Kiln Needed,窯が必要
@@ -3301,7 +3301,7 @@ Bp_BedRustic_UnlockConditionsDesc,More Crafting Needed,クラフティングの�
 Bp_Smokehouse__CardName,Smokehouse,燻製小屋
 Bp_Smokehouse__UnlockConditionsDesc,Planks Needed,木の板が必要
 Bp_ArrowBone_CardName,Bone Arrows,骨の矢
-Bp_ArrowBone_CardDescription,Well balanced arrows with bone arrowheads.,骨の矢じりが付いたバランスの良い矢。
+Bp_ArrowBone_CardDescription,Well balanced arrows with bone arrowheads.,骨の鏃が付いたバランスの良い矢。
 Bp_ArrowBone_UnlockConditionsDesc,More Archery Needed,弓術のスキルが足りない
 Bp_ArrowBone_BpDutySetup.DutyName,Craft Bone Arrow,
 Bp_ArrowBone_BpDutySetup.DutySummary,Crafting a bone arrow.,
@@ -5616,7 +5616,7 @@ TorchOff_Bash_ActionName,Bash,バッシュ
 Torch_Bash_ActionName,Bash,バッシュ
 Torch_Bash_ActionSuccessLog.LogText,{0} cowers at your torch and hesitates.,{0}がたいまつを見て怖がり、動かなくなった。
 Torch_Bash_ActionFailureLog.LogText,{0} cowers at your torch and hesitates.,{0}がたいまつを見て怖がり、動かなくなった。
-Torch_Brandish_ActionName,Brandish,ブランディッシュ
+Torch_Brandish_ActionName,Brandish,振り回す
 Torch_Brandish_ActionSuccessLog.LogText,{0} cowers at your torch and hesitates.,{0}がたいまつを見て怖がり、動かなくなった。
 WindStep_ActionName,Wind Step,ウィンドステップ
 WindStep_ActionSuccessLog.LogText,a,
@@ -12866,7 +12866,7 @@ NettleLeavesBlanchedBoiledQWE_SpecialDurability3.CardStatName,Mill,製粉
 NettleLeavesBlanchedBoiled_SpecialDurability4.CardStatName,Boil,茹でる
 NettleLeavesBlanchedBoiledQWE_CardInteractions[0].ActionName,Grind,磨り潰す
 NettleLeavesBlanchedBoiled_DismantleActions[0].ActionName,Eat,食べる
-TumourBoiled_CardName,Boiled Growth,
+TumourBoiled_CardName,Boiled Growth,茹でた腫瘍
 TumourBoiled_CardDescription,A strange and ominous piece of meat.,奇妙で不吉な肉の塊。
 TumourBoiled_SpoilageTime.CardStatName,Spoilage,腐敗
 TumourBoiled_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
@@ -15772,8 +15772,8 @@ SquirrelCooked_SpecialDurability1.CardStatName,Burned,焦げた
 SquirrelCooked_SpecialDurability2.CardStatName,Quality,クオリティ
 SquirrelCooked_SpecialDurability4.CardStatName,Boil,茹でる
 SquirrelCooked_DismantleActions[0].ActionName,Eat,食べる
-TumourCooked_CardName,Cooked Growth,
-TumourCooked_CardDescription,A strange and ominous piece of meat.\n\nCan be dried to last longer.,
+TumourCooked_CardName,Cooked Growth,調理した腫瘍
+TumourCooked_CardDescription,A strange and ominous piece of meat.\n\nCan be dried to last longer.,奇妙で不吉な肉の塊。\n\n乾燥させたら長持ちする。
 TumourCooked_SpoilageTime.CardStatName,Spoilage,腐敗
 TumourCooked_SpoilageTime.OnFull.ActionDescription,Tumour Spoiled!,腫瘍が腐った！
 TumourCooked_UsageDurability.CardStatName,Drying,乾燥中
@@ -16119,33 +16119,33 @@ Blank_MetalArrowBroadheadQQQ_AlternateNames[9].Name,White Bronze Broadhead Blank
 Blank_MetalArrowBroadheadQQQ_AlternateNames[11].Name,Iron Broadhead Blank,
 Blank_ArrowBroadheadQQQ_FuelCapacity.CardStatName,Temperature,温度
 Blank_ArrowBroadheadQQQ_Progress.CardStatName,Smelted,精錬済み
-Blank_ArrowBroadheadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Blank_ArrowBroadheadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Blank_ArrowBroadheadQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ArrowBroadheadQQQ_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,矢じりの未成形品が完成した！
+Blank_ArrowBroadheadQQQ_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃の未成形品が完成した！
 Blank_ArrowBroadheadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ArrowBroadheadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ArrowBroadheadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Blank_ArrowBroadheadQQQ_CardInteractions[0].ActionName,Smith,鍛造
 Blank_MetalArrowBroadhead_OnStatsChangeActions[2].ActionName,Set Strikes to +1 if Material is Iron ( metal type 200 ) of 50% quality or higher,
-CopperArrowHeadBlankQWE_CardName,Heated Metal Arrow Head Blank,加熱された金属矢じりの未成形品
+CopperArrowHeadBlankQWE_CardName,Heated Metal Arrow Head Blank,加熱された金属鏃の未成形品
 CopperArrowHeadBlankQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_ArrowHeadQWE_AlternateNames[0].Name,Copper Arrowhead Blank,銅製の矢じり未成形品
+Blank_ArrowHeadQWE_AlternateNames[0].Name,Copper Arrowhead Blank,銅製の鏃未成形品
 Blank_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[2].Name,Tin Arrowhead Blank,スズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未成形品
-Blank_ArrowHeadQWE_AlternateNames[2].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の矢じり未成形品
+Blank_ArrowHeadQWE_AlternateNames[2].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の鏃未成形品
 Blank_ArrowHeadQWE_AlternateNames[3].Name,Iron Arrowhead Blank,
-Blank_ArrowHeadQWE_AlternateNames[1].Name,Copper Arrowhead Blank,銅製の矢じり未成形品
+Blank_ArrowHeadQWE_AlternateNames[1].Name,Copper Arrowhead Blank,銅製の鏃未成形品
 Blank_MetalArrowHead_AlternateNames[6].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[7].Name,Tin Arrowhead Blank,スズの鏃：未成形品
 Blank_MetalArrowHead_AlternateNames[8].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の矢じり未成形品
+Blank_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の鏃未成形品
 Blank_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead Blank,
 Blank_ArrowHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Blank_ArrowHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Blank_ArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Blank_ArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Blank_ArrowHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ArrowHeadQWE_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,矢じりの未成形品が完成した！
+Blank_ArrowHeadQWE_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃の未成形品が完成した！
 Blank_ArrowHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ArrowHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ArrowHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16780,10 +16780,10 @@ Cast_MetalArrowBroadhead_SpecialDurability2.CardStatName,Metal Quality,金属の
 Cast_MetalArrowBroadhead_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalArrowBroadhead_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalArrowBroadhead_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalArrowHeadQWE_CardName,Metal Arrow Heads Mold,金属製矢じりの鋳型
+Cast_MetalArrowHeadQWE_CardName,Metal Arrow Heads Mold,金属製鏃の鋳型
 Cast_MetalArrowHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalArrowHeadQWE_AlternateNames[0].Name,Copper Arrow Heads Mold,銅製矢じりの鋳型
-Cast_MetalArrowHeadQWE_AlternateNames[1].Name,Ghost Bronze Arrow Heads Mold,ゴーストブロンズ製矢じりの鋳型
+Cast_MetalArrowHeadQWE_AlternateNames[0].Name,Copper Arrow Heads Mold,銅製鏃の鋳型
+Cast_MetalArrowHeadQWE_AlternateNames[1].Name,Ghost Bronze Arrow Heads Mold,ゴーストブロンズ製鏃の鋳型
 Cast_MetalArrowHead_AlternateNames[2].Name,Tin Arrow Heads Mold,スズの鏃型
 Cast_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrow Heads Mold,スズ青銅の鏃型
 Cast_MetalArrowHead_AlternateNames[4].Name,White Bronze Arrow Heads Mold,ホワイトブロンズの鏃型
@@ -17095,7 +17095,7 @@ IronStrikerWithFlint_DismantleActions[0].ActionName,Take out Flint,火打ち石�
 JuniperNeedlesDry_CardName,Dry Juniper Needles,乾燥したジュニパーの針葉
 JuniperNeedlesDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.\n\n\nCan also be burnt on fires for an insect repellent effect.",火起こし道具をドラッグして火口として使えるほか、堆肥や土壌酸性剤としても使用できる。\n\n\n火にくべることで虫除け効果も得られる。
 JuniperNeedlesDry_SpoilageTime.CardStatName,Durability,耐久度
-JuniperNeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+JuniperNeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針葉が乾燥した！
 JuniperNeedlesDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 JuniperNeedlesDry_Progress.CardStatName,Nutrition,栄養
 JuniperNeedlesDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17105,12 +17105,12 @@ JuniperNeedlesDry_CardInteractions[4].ActionName,Burn,焼く
 JuniperNeedlesFresh_CardName,Juniper Needles,ジュニパーの針葉
 JuniperNeedlesFresh_CardDescription,"Useful as bedding material, animal fodder, compost or soil acidifier.\n\n\nCan also be burnt on fires for an insect repellent effect.",寝床材、家畜の飼料、堆肥、土壌酸性剤として役立つ。\n\n\n火にくべることで虫除け効果も得られる。
 JuniperNeedlesFresh_SpoilageTime.CardStatName,Wetness,水分
-JuniperNeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針が乾燥した！
+JuniperNeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針葉が乾燥した！
 JuniperNeedlesFresh_CardInteractions[1].ActionName,Burn,焼く
 LeavesDry_CardName,Dry Leaves,乾燥した葉
 LeavesDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 LeavesDry_SpoilageTime.CardStatName,Durability,耐久度
-LeavesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+LeavesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,葉が乾燥した！
 LeavesDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 LeavesDry_Progress.CardStatName,Nutrition,栄養
 LeavesDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17122,20 +17122,20 @@ LeavesFresh_CardName,Fresh Leaves,新鮮な葉
 LeavesFresh_CardDescription,"Useful as bedding material, animal fodder or compost.",ベッドの素材、動物の餌、堆肥としてる使える。
 LeavesFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
 LeavesFresh_SpoilageTime.OnZero.ActionDescription,Leaves Dried!,葉が乾燥した！
-LumpOfCopperFinishedQWE_CardName,Heated Metal Bar,
-LumpOfCopperFinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,
-LumpOfMetalFinishedQWE_AlternateNames[0].Name,Copper Bar,
-LumpOfMetalFinished_AlternateNames[1].Name,Ghost Bronze Bar,
-LumpOfMetalFinished_AlternateNames[2].Name,Tin Bar,
-LumpOfMetalFinished_AlternateNames[3].Name,Tin Bronze Bar,
-LumpOfMetalFinished_AlternateNames[4].Name,White Bronze Bar,
-LumpOfMetalFinished_AlternateNames[10].Name,Wrought Iron Bar,
-LumpOfMetalFinished_AlternateNames[5].Name,Heated Copper Bar,
-LumpOfMetalFinished_AlternateNames[6].Name,Heated Ghost Bronze Bar,
-LumpOfMetalFinished_AlternateNames[7].Name,Heated Tin Bar,
-LumpOfMetalFinished_AlternateNames[8].Name,Heated Tin Bronze Bar,
-LumpOfMetalFinished_AlternateNames[9].Name,Heated White Bronze Bar,
-LumpOfMetalFinished_AlternateNames[11].Name,Heated Wrought Iron Bar,
+LumpOfCopperFinishedQWE_CardName,Heated Metal Bar,加熱された金属の地金
+LumpOfCopperFinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,金属製の道具を鍛造するために必要。十分高温の火で加熱すること。
+LumpOfMetalFinishedQWE_AlternateNames[0].Name,Copper Bar,銅の地金
+LumpOfMetalFinished_AlternateNames[1].Name,Ghost Bronze Bar,ゴーストブロンズの地金
+LumpOfMetalFinished_AlternateNames[2].Name,Tin Bar,スズの地金
+LumpOfMetalFinished_AlternateNames[3].Name,Tin Bronze Bar,スズ青銅の地金
+LumpOfMetalFinished_AlternateNames[4].Name,White Bronze Bar,ホワイトブロンズの地金
+LumpOfMetalFinished_AlternateNames[10].Name,Wrought Iron Bar,錬鉄の地金
+LumpOfMetalFinished_AlternateNames[5].Name,Heated Copper Bar,加熱された銅の地金
+LumpOfMetalFinished_AlternateNames[6].Name,Heated Ghost Bronze Bar,加熱されたゴーストブロンズの地金
+LumpOfMetalFinished_AlternateNames[7].Name,Heated Tin Bar,加熱されたスズの地金
+LumpOfMetalFinished_AlternateNames[8].Name,Heated Tin Bronze Bar,加熱されたスズ青銅の地金
+LumpOfMetalFinished_AlternateNames[9].Name,Heated White Bronze Bar,加熱されたホワイトブロンズの地金
+LumpOfMetalFinished_AlternateNames[11].Name,Heated Wrought Iron Bar,加熱された錬鉄の地金
 LumpOfCopperFinishedQWE_FuelCapacity.CardStatName,Temperature,温度
 LumpOfMetalFinishedQWE_Progress.CardStatName,Smelted,精錬済み
 LumpOfMetalFinishedQWE_Progress.OnFull.ActionDescription,Lump of Metal smelted!,金属塊の精錬完了！
@@ -17144,20 +17144,20 @@ LumpOfMetalFinishedQWE_SpecialDurability2.CardStatName,Metal Quality,金属の�
 LumpOfMetalFinishedQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 LumpOfMetalFinishedQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 LumpOfCopperFinishedQWE_CardInteractions[0].ActionName,Smith,鍛造
-LumpOfCopperUnfinishedQWE_CardName,Unfinished Metal Bar,
-LumpOfCopperUnfinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,
-LumpOfMetalUnfinished_AlternateNames[0].Name,Unfinished Copper Bar,
-LumpOfMetalUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[2].Name,Unfinished Tin Bar,
-LumpOfMetalUnfinished_AlternateNames[3].Name,Unfinished Tin Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[4].Name,Unfinished White Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[10].Name,Unfinished Wrought Iron Bar,
-LumpOfMetalUnfinished_AlternateNames[5].Name,Unfinished Heated Copper Bar,
-LumpOfMetalUnfinished_AlternateNames[6].Name,Unfinished Heated Ghost Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[7].Name,Unfinished Heated Tin Bar,
-LumpOfMetalUnfinished_AlternateNames[8].Name,Unfinished Heated Tin Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Bar,
-LumpOfMetalUnfinished_AlternateNames[11].Name,Unfinished Heated Wrought Iron Bar,
+LumpOfCopperUnfinishedQWE_CardName,Unfinished Metal Bar,未完成の金属の地金
+LumpOfCopperUnfinishedQWE_CardDescription,Required for forging metal tools. Should be heated on a hot enough fire.,金属製の道具を鍛造するために必要。十分高温の火で加熱すること。
+LumpOfMetalUnfinished_AlternateNames[0].Name,Unfinished Copper Bar,未完成の銅の地金
+LumpOfMetalUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Bar,未完成のゴーストブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[2].Name,Unfinished Tin Bar,未完成のスズの地金
+LumpOfMetalUnfinished_AlternateNames[3].Name,Unfinished Tin Bronze Bar,未完成のスズ青銅の地金
+LumpOfMetalUnfinished_AlternateNames[4].Name,Unfinished White Bronze Bar,未完成のホワイトブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[10].Name,Unfinished Wrought Iron Bar,未完成の錬鉄の地金
+LumpOfMetalUnfinished_AlternateNames[5].Name,Unfinished Heated Copper Bar,加熱された未完成の銅の地金
+LumpOfMetalUnfinished_AlternateNames[6].Name,Unfinished Heated Ghost Bronze Bar,加熱された未完成のゴーストブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[7].Name,Unfinished Heated Tin Bar,加熱された未完成のスズの地金
+LumpOfMetalUnfinished_AlternateNames[8].Name,Unfinished Heated Tin Bronze Bar,加熱された未完成のスズ青銅の地金
+LumpOfMetalUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Bar,加熱された未完成のホワイトブロンズの地金
+LumpOfMetalUnfinished_AlternateNames[11].Name,Unfinished Heated Wrought Iron Bar,加熱された未完成の錬鉄の地金
 LumpOfCopperUnfinishedQWE_FuelCapacity.CardStatName,Temperature,温度
 LumpOfMetalUnfinishedQWE_Progress.CardStatName,Smelted,精錬済み
 LumpOfMetalUnfinishedQWE_Progress.OnFull.ActionDescription,Lump of Metal smelted!,金属塊の精錬完了！
@@ -17174,13 +17174,13 @@ MetalNugget_AlternateNames[1].Name,Ghost Bronze Nugget,ゴーストブロンズ�
 MetalNugget_AlternateNames[2].Name,Tin Nugget,スズ塊
 MetalNugget_AlternateNames[3].Name,Tin Bronze Nugget,スズ青銅塊
 MetalNugget_AlternateNames[4].Name,White Bronze Nugget,ホワイトブロンズ塊
-MetalNugget_AlternateNames[10].Name,Iron Nugget,
+MetalNugget_AlternateNames[10].Name,Iron Nugget,鉄塊
 MetalNugget_AlternateNames[5].Name,Heated Copper Nugget,加熱された銅塊
 MetalNugget_AlternateNames[6].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズ塊
-MetalNugget_AlternateNames[7].Name,Heated Tin Nugget,加熱されたスズの金属塊
-MetalNugget_AlternateNames[8].Name,Heated Tin Bronze Nugget,加熱されたスズ青銅の金属塊
-MetalNugget_AlternateNames[9].Name,Heated White Bronze Nugget,加熱されたホワイトブロンズの金属塊
-MetalNugget_AlternateNames[11].Name,Heated Iron Nugget,
+MetalNugget_AlternateNames[7].Name,Heated Tin Nugget,加熱されたスズ塊
+MetalNugget_AlternateNames[8].Name,Heated Tin Bronze Nugget,加熱されたスズ青銅塊
+MetalNugget_AlternateNames[9].Name,Heated White Bronze Nugget,加熱されたホワイトブロンズ塊
+MetalNugget_AlternateNames[11].Name,Heated Iron Nugget,加熱された鉄塊
 CopperNuggetQWE_FuelCapacity.CardStatName,Temperature,温度
 MetalNugget_SpecialDurability1.CardStatName,Strikes,打撃数
 MetalNuggetQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -17194,13 +17194,13 @@ MetalWireFinished_AlternateNames[1].Name,Ghost Bronze Wire,ゴーストブロン
 MetalWireFinished_AlternateNames[2].Name,Tin Wire,スズのワイヤー
 MetalWireFinished_AlternateNames[3].Name,Tin Bronze Wire,スズ青銅のワイヤー
 MetalWireFinished_AlternateNames[4].Name,White Bronze Wire,ホワイトブロンズのワイヤー
-MetalWireFinished_AlternateNames[10].Name,Iron Wire,
+MetalWireFinished_AlternateNames[10].Name,Iron Wire,鉄のワイヤー
 MetalWireFinished_AlternateNames[5].Name,Heated Copper Wire,加熱された銅のワイヤー
 MetalWireFinished_AlternateNames[6].Name,Heated Ghost Bronze Wire,加熱されたゴーストブロンズのワイヤー
 MetalWireFinished_AlternateNames[7].Name,Heated Tin Wire,加熱されたスズのワイヤー
 MetalWireFinished_AlternateNames[8].Name,Heated Tin Bronze Wire,加熱されたスズ青銅のワイヤー
 MetalWireFinished_AlternateNames[9].Name,Heated White Bronze Wire,加熱されたホワイトブロンズのワイヤー
-MetalWireFinished_AlternateNames[11].Name,Heated Iron Wire,
+MetalWireFinished_AlternateNames[11].Name,Heated Iron Wire,加熱された鉄のワイヤー
 MetalWireFinished_FuelCapacity.CardStatName,Temperature,温度
 MetalWireFinished_Progress.CardStatName,Smelted,精錬済み
 MetalWireFinished_Progress.OnFull.ActionDescription,Metal Wirel smelted!,金属のワイヤーが完成した！
@@ -17216,13 +17216,13 @@ MetalWireUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Wire,未完�
 MetalWireUnfinished_AlternateNames[2].Name,Unfinished Tin Wire,未完成のスズのワイヤー
 MetalWireUnfinished_AlternateNames[3].Name,Unfinished Tin Bronze Wire,未完成のスズ青銅のワイヤー
 MetalWireUnfinished_AlternateNames[4].Name,Unfinished White Bronze Wire,未完成のホワイトブロンズのワイヤー
-MetalWireUnfinished_AlternateNames[10].Name,Unfinished Iron Wire,
+MetalWireUnfinished_AlternateNames[10].Name,Unfinished Iron Wire,未完成の鉄のワイヤー
 MetalWireUnfinished_AlternateNames[5].Name,Unfinished Heated Copper Wire,未完成の加熱された銅のワイヤー
 MetalWireUnfinished_AlternateNames[6].Name,Unfinished Heated Ghost Bronze Wire,未完成の加熱されたゴーストブロンズのワイヤー
 MetalWireUnfinished_AlternateNames[7].Name,Unfinished Heated Tin Wire,未完成の加熱されたスズのワイヤー
 MetalWireUnfinished_AlternateNames[8].Name,Unfinished Heated Tin Bronze Wire,未完成の加熱されたスズ青銅のワイヤー
 MetalWireUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Wire,未完成の加熱されたホワイトブロンズのワイヤー
-MetalWireUnfinished_AlternateNames[11].Name,Unfinished Heated Iron Wire,
+MetalWireUnfinished_AlternateNames[11].Name,Unfinished Heated Iron Wire,未完成の加熱された鉄のワイヤー
 MetalWireUnfinished_FuelCapacity.CardStatName,Temperature,温度
 MetalWireUnfinished_Progress.CardStatName,Smelted,精錬済み
 MetalWireUnfinished_Progress.OnFull.ActionDescription,Metal Wire smelted!,金属のワイヤーが完成した！
@@ -17232,10 +17232,10 @@ MetalWireUnfinished_SpecialDurability2.CardStatName,Metal Quality,金属の質
 MetalWireUnfinished_SpecialDurability3.CardStatName,Quality,クオリティ
 MetalWireUnfinished_SpecialDurability4.CardStatName,Metal Type,金属の種類
 MetalWireUnfinished_CardInteractions[0].ActionName,Smith,鍛造
-MossDry_CardName,Dry Moss,
+MossDry_CardName,Dry Moss,乾燥したコケ
 MossDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 MossDry_SpoilageTime.CardStatName,Durability,耐久度
-MossDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+MossDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,コケが乾燥した！
 MossDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 MossDry_Progress.CardStatName,Nutrition,栄養
 MossDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17243,10 +17243,10 @@ MossDry_CardInteractions[1].ActionName,Light with Bow Drill,火おこし棒で�
 MossDry_CardInteractions[2].ActionName,Light Tinder,火口に火をつける
 MossDry_CardInteractions[3].ActionName,Light Tinder,火口に火をつける
 MossDry_DismantleActions[0].ActionName,Light Fire (spirit),火をつける（精霊）
-MossFresh_CardName,Moss,
+MossFresh_CardName,Moss,コケ
 MossFresh_CardDescription,"Useful as bedding material, animal fodder or compost.",ベッドの素材、動物の餌、堆肥としてる使える。
 MossFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
-MossFresh_SpoilageTime.OnZero.ActionDescription,Moss Dried!,
+MossFresh_SpoilageTime.OnZero.ActionDescription,Moss Dried!,コケが乾燥した！
 MudBrick_CardName,Mud Brick,泥レンガ
 MudBrick_CardDescription,Ideal for simple construction.,簡単な建築で使える。
 MudBrick_CardInteractions[0].ActionName,Break,壊す
@@ -17261,7 +17261,7 @@ MudPile_DismantleActions[1].ActionName,Apply to Body,体に塗る
 NeedlesDry_CardName,Dry Needles,乾燥した針葉
 NeedlesDry_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 NeedlesDry_SpoilageTime.CardStatName,Durability,耐久度
-NeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+NeedlesDry_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針葉が乾燥した！
 NeedlesDry_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 NeedlesDry_Progress.CardStatName,Nutrition,栄養
 NeedlesDry_CardInteractions[0].ActionName,Light with Hand Drill,火おこし器で火をつける
@@ -17272,7 +17272,7 @@ NeedlesDry_DismantleActions[0].ActionName,Light Fire (spirit),火をつける（
 NeedlesFresh_CardName,Pine Needles,松の葉
 NeedlesFresh_CardDescription,"Useful as bedding material, animal fodder, compost or soil acidifier. Can also be used to make vitamin rich tea.",ベッドの素材、動物の餌、堆肥、土壌酸性化剤として使える。ビタミン豊富なお茶の材料にもなる。
 NeedlesFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
-NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針が乾燥した！
+NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針葉が乾燥した！
 OakFireWood_CardName,Oak firewood,オークの薪
 PineFireWood_CardName,Pine firewood,松の薪
 Bark_CardName,Oak Bark,オークの樹皮
@@ -17302,43 +17302,43 @@ Plank_SpecialDurability4.CardStatName,ID,ID
 Plaster_CardName,Plaster,石膏
 Shape_MetalArrowBroadHeadQQQ_CardName,Broadhead,幅広
 Shape_MetalArrowBroadHeadQQQ_CardDescription,Main component of a broadhead arrow.,幅広矢の主要部品。
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[0].Name,Copper Broadhead,銅の幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[2].Name,Tin Broadhead,スズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[3].Name,Tin Bronze Broadhead,スズ青銅の幅広
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[0].Name,Copper Broadhead,銅の幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[2].Name,Tin Broadhead,スズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[3].Name,Tin Bronze Broadhead,スズ青銅の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_AlternateNames[4].Name,White Bronze Broadhead,ホワイトブロンズの幅広鏃
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[10].Name,Iron Broadhead,
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[5].Name,Copper Broadhead,銅の幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[6].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[7].Name,Tin Broadhead,スズの幅広
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[8].Name,Tin Bronze Broadhead,スズ青銅の幅広
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[10].Name,Iron Broadhead,鉄の幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[5].Name,Copper Broadhead,銅の幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[6].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[7].Name,Tin Broadhead,スズの幅広鏃
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[8].Name,Tin Bronze Broadhead,スズ青銅の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_AlternateNames[9].Name,White Bronze Broadhead,ホワイトブロンズの幅広鏃
-Shape_MetalArrowBroadHeadQQQ_AlternateNames[11].Name,Iron Broadhead,
+Shape_MetalArrowBroadHeadQQQ_AlternateNames[11].Name,Iron Broadhead,鉄の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalArrowBroadHeadQQQ_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalArrowBroadHeadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Shape_MetalArrowBroadHeadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Shape_MetalArrowBroadHeadQQQ_CardInteractions[0].ActionName,Smith,鍛造
-CopperArrowHeadQWE_CardName,Metal Arrow Head,金属の矢じり
+CopperArrowHeadQWE_CardName,Metal Arrow Head,金属の鏃
 CopperArrowHeadQWE_CardDescription,Can be used to make an arrow.,矢の製作に使用できる。
 Shape_MetalArrowHead_AlternateNames[0].Name,Copper Arrowhead,銅の鏃
 Shape_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead,ゴーストブロンズの鏃
 Shape_MetalArrowHead_AlternateNames[2].Name,Tin Arrowhead,スズの鏃
 Shape_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrowhead,スズ青銅の鏃
 Shape_MetalArrowHead_AlternateNames[4].Name,White Bronze Arrowhead,ホワイトブロンズの鏃
-Shape_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead,
+Shape_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead,鉄の鏃
 Shape_MetalArrowHead_AlternateNames[5].Name,Copper Arrowhead,銅の鏃
 Shape_MetalArrowHead_AlternateNames[6].Name,Ghost Bronze Arrowhead,ゴーストブロンズの鏃
 Shape_MetalArrowHead_AlternateNames[7].Name,Tin Arrowhead,スズの鏃
 Shape_MetalArrowHead_AlternateNames[8].Name,Tin Bronze Arrowhead,スズ青銅の鏃
 Shape_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead,ホワイトブロンズの鏃
-Shape_MetalArrowHead_AlternateNames[11].Name,Iron Arrowhead,
+Shape_MetalArrowHead_AlternateNames[11].Name,Iron Arrowhead,鉄の鏃
 Shape_MetalArrowHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalArrowHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,矢じりの精錬完了！
+Shape_MetalArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Shape_MetalArrowHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalArrowHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalArrowHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -18052,12 +18052,12 @@ BugRepellentSalve_SpecialDurability2.CardStatName,Quality,クオリティ
 BugRepellentSalve_DismantleActions[0].ActionName,Apply,塗る
 HealingOintment_CardName,Healing Ointment,回復ペースト
 HealingOintment_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
-HealingOintment_SpoilageTime.OnFull.ActionDescription,Healing Ointment Spoiled!,回復剤が腐った！
+HealingOintment_SpoilageTime.OnFull.ActionDescription,Healing Ointment Spoiled!,回復ペーストが腐った！
 HealingOintment_SpecialDurability2.CardStatName,Quality,クオリティ
 HealingOintment_CardInteractions[0].ActionName,Apply to Wound,傷口に塗る
-HealingSalve_CardName,Healing Salve,回復バーム
+HealingSalve_CardName,Healing Salve,回復軟膏
 HealingSalve_CardDescription,Can be applied to wounds to increase their healing properties.,傷口に塗って回復を早めることができる。
-HealingSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,回復バームが腐った！
+HealingSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,回復軟膏が腐った！
 HealingSalve_SpecialDurability2.CardStatName,Quality,クオリティ
 HealingSalve_CardInteractions[0].ActionName,Apply to Wound,傷口に塗る
 TranquilizerCoating_CardName,Tranquilizer Coating,鎮静コーティング
@@ -18077,9 +18077,9 @@ OLD_HealersMoss_OldHealingFactors_SpecialDurability3.CardStatName,Analgesic Fact
 OLD_HealersMoss_OldHealingFactors_SpecialDurability4.CardStatName,Coagulant Factor,血液凝固因子
 OLD_HealersMoss_OldHealingFactors_CardInteractions[0].ActionName,Wet,濡らす
 OLD_HealersMoss_OldHealingFactors_DismantleActions[0].ActionName,Eat,食べる
-PineSalve_CardName,Pine Salve,松脂バーム
+PineSalve_CardName,Pine Salve,松脂軟膏
 PineSalve_CardDescription,Can be applied to wounds as an antiseptic and pain relief agent.,傷に塗布して消毒や鎮痛に使える。
-PineSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,回復バームが腐った！
+PineSalve_SpoilageTime.OnFull.ActionDescription,Healing Salve Spoiled!,松脂軟膏が腐った！
 PineSalve_SpecialDurability2.CardStatName,Quality,クオリティ
 PineSalve_CardInteractions[0].ActionName,Apply to Wound,傷口に塗る
 RiverPoultice_CardName,River Poultice,湿布
@@ -21101,7 +21101,7 @@ LQ_MilkWhey_CookingRecipes[0].ActionName,Absorb,吸収する
 LQ_NeedlesDried_CardName,Dry Needles,乾燥した針葉
 LQ_NeedlesDried_CardDescription,"Can be used as tinder by dragging a fire starter to it, or used as compost or soil acidifier.",火口、堆肥の中身や酸性土壌剤として使える。
 LQ_NeedlesDried_SpoilageTime.CardStatName,Durability,耐久度
-LQ_NeedlesDried_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針が乾燥した！
+LQ_NeedlesDried_SpoilageTime.OnZero.ActionDescription,Needles Expired!,針葉が乾燥した！
 LQ_NeedlesDried_FuelCapacity.OnFull.ActionDescription,Tinder Lit!,火口に火がついた！
 LQ_NeedlesDried_Progress.CardStatName,Nutrition,栄養
 LQ_NeedlesDried_DismantleActions[0].ActionName,Take Out,取り出す
@@ -21109,7 +21109,7 @@ LQ_NeedlesDried_DismantleActions[1].ActionName,Take Out 10,10掴み取り出す
 LQ_NeedlesFresh_CardName,Pine Needles,松の葉
 LQ_NeedlesFresh_CardDescription,"Useful as bedding material, animal fodder, compost or soil acidifier. Can also be used to make vitamin rich tea.",ベッドの素材、動物の餌、堆肥、土壌酸性化剤として使える。ビタミン豊富なお茶の材料にもなる。
 LQ_NeedlesFresh_SpoilageTime.CardStatName,Wetness,濡れ具合
-LQ_NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針が乾燥した！
+LQ_NeedlesFresh_SpoilageTime.OnZero.ActionDescription,Needles Dried!,針葉が乾燥した！
 LQ_NeedlesFresh_DismantleActions[0].ActionName,Take Out,取り出す
 LQ_NeedlesFresh_DismantleActions[1].ActionName,Take Out 10,10掴み取り出す
 LQ_NeedleTea_CardName,Needle Tea,松葉茶
@@ -23827,12 +23827,12 @@ TreatingWounds_DisplayConditions_ObjectiveDescription,Prepare for Winter,冬の�
 TreatingWounds_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 TreatingWounds_Main_QuestTitle,Treating Wounds,傷の治療
 TreatingWounds_Obj1_WashYourWounds_ObjectiveDescription,Wash your Wounds,傷を洗う
-TreatingWounds_Obj2_EquipBracketFungusOnAWound_ObjectiveDescription,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,ヒーラーズモスを装備するか、新鮮なサルノコシカケの帯を傷に当てる
-TreatingWounds_Obj3_ResearchAndCraftPineSalves_ObjectiveDescription,Research and Craft Pine Salves,松の軟膏を研究して作る
+TreatingWounds_Obj2_EquipBracketFungusOnAWound_ObjectiveDescription,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,回復ゴケを装備するか、新鮮な霊芝の包帯を傷に当てる
+TreatingWounds_Obj3_ResearchAndCraftPineSalves_ObjectiveDescription,Research and Craft Pine Salves,松脂軟膏を研究して作る
 TreatingWounds_Obj4_ApplySalvesOrOintmentsToAWound_ObjectiveDescription,Apply Salves or Ointments to a Wound,傷に軟膏や塗り薬を塗る
 TreatingWounds_Sub1_WashYourWounds_QuestTitle,Wash your Wounds,傷を洗う
-TreatingWounds_Sub2_EquipBracketFungusOnAWound_QuestTitle,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,ヒーラーズモスを装備するか、新鮮なサルノコシカケの帯を傷に当てる
-TreatingWounds_Sub3_ResearchAndCraftPineSalves_QuestTitle,Research and Craft Pine Salves,松の軟膏を研究して作る
+TreatingWounds_Sub2_EquipBracketFungusOnAWound_QuestTitle,Equip Healers Moss or cut Fresh Bracket Fungus Strips on a Wound,回復ゴケを装備するか、新鮮な霊芝の包帯を傷に当てる
+TreatingWounds_Sub3_ResearchAndCraftPineSalves_QuestTitle,Research and Craft Pine Salves,松脂軟膏を研究して作る
 TreatingWounds_Sub4_ApplySalvesOrOintmentsToAWound_QuestTitle,Apply Salves or Ointments to a Wound,傷に軟膏や塗り薬を塗る
 Farmer_FarmingTools_Completed_ObjectiveDescription,Farming Tools,農具
 Farmer_FarmingTools_Completed_OnCompleteActions[0].ActionName,Completed,完了
@@ -27297,7 +27297,7 @@ GpTag_HammeringToolSoft_TabName,Soft Hammering Tool,軟質打撃工具
 GpTag_HareFavorite_TabName,Hare Favorite,ノウサギのお気に入り
 GpTag_Heart_TabName,Heart,心臓
 GpTag_HeatedIronBar_TabName,Heated Iron Bar,
-GpTag_HeatedMetalNuggetQWE_TabName,Heated Metal Nugget,#REF!
+GpTag_HeatedMetalNuggetQWE_TabName,Heated Metal Nugget,加熱された金属塊
 GpTag_HeatherFlowers_TabName,Heather Flowers,ヒースの花
 GpTag_Hoe_TabName,Hoe,クワ
 GpTag_Hook_TabName,Hook,釣り針
