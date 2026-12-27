@@ -1997,7 +1997,7 @@ Agent_Squirrel2_Interactions[0].ButtonName,Approach,近づく
 Agent_Stag_AgentName,Stag,雄鹿
 Agent_Stag_AgentDescription,"A great stag stands tall, antlers rising above the brush.",巨大な牡鹿が堂々と立ち、その角は低木の上まで伸びている。
 Agent_Stag_Interactions[0].ButtonName,Approach,近づく
-Agent_Stalker_AgentName,Stalker,忍者
+Agent_Stalker_AgentName,Stalker,ストーカー
 Agent_Stalker_Interactions[0].ButtonName,Approach,近づく
 Agent_TraderAnimal_AgentName,Animal Trader,家畜商
 Agent_TraderAnimal_AgentDescription,"A quiet man camps here, surrounded by his animals.",動物たちに囲まれた物静かな男がここで野営している。
@@ -5166,8 +5166,8 @@ Combat_EncounterStag_PlayerEscapedEffects.ResultLog.LogText,You retreat and esca
 Combat_EncounterStag_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the stag...,雄鹿から逃げた・・・
 Combat_EncounterStag_StartingOptions.EventTitle,You see a Stag,雄鹿がいた
 Combat_EncounterStag_StartingOptions.EscapeOptionText,Leave it alone,放っておく
-Combat_EncounterStalker_EncounterTitle,Stalker,忍者
-Combat_EncounterStalker_EnemyName,Stalker,忍者
+Combat_EncounterStalker_EncounterTitle,Stalker,ストーカーに遭遇
+Combat_EncounterStalker_EnemyName,Stalker,ストーカー
 Combat_EncounterStalker_EnemyActions[0].ActionLog.LogText,The stalker stares at you.,
 Combat_EncounterStalker_EnemyActions[0].SuccessLog.LogText,The stalker intimidates you.,
 Combat_EncounterStalker_EnemyActions[1].ActionLog.LogText,The stalker tries to bite you!,
@@ -10440,7 +10440,7 @@ Floral_FlavourName,Floral,フローラル
 Fruity_FlavourName,Fruity,フルーティ
 Grassy_FlavourName,Grassy,草っぽい
 Herbal_FlavourName,Herbal,ハーブ風
-Hollowness_FlavourName,Hollow,
+Hollowness_FlavourName,Hollow,虚無感
 Metallic_FlavourName,Metallic,金臭い
 Nutty_FlavourName,Nutty,ナッツ風
 Pungent_FlavourName,Pungent,刺激的
@@ -23911,8 +23911,8 @@ Farmer_TheEnd_Completed_Event_DismantleActions[0].ActionName,Continue,続ける
 Farmer_TheEnd_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 Farmer_TheEnd_Main_QuestTitle,WAY MASTERED,マスター済み
 Farmer_TheEnd_Main_OnCompleteVictory.VictoryMessage,This way has been mastered.,この技能はマスターされている。
-Farmer_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
-Farmer_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
+Farmer_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
+Farmer_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
 Huntsman2_BasicSurvival_Completed_ObjectiveDescription,Basic Survival,サバイバル（基礎）
 Huntsman2_BasicSurvival_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Huntsman2_BasicSurvival_Completed_Event_CardName,Basic Survival,サバイバル（基礎）
@@ -24087,8 +24087,8 @@ Huntsman2_TheEnd_Completed_Event_DismantleActions[0].ActionName,Continue,続け�
 Huntsman2_TheEnd_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 Huntsman2_TheEnd_Main_QuestTitle,Fate Sealed,定められし運命
 Huntsman2_TheEnd_Main_OnCompleteVictory.VictoryMessage,This fate has been fulfilled.,この定めは成就した。
-Huntsman2_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
-Huntsman2_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
+Huntsman2_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
+Huntsman2_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
 Huntsman2_TheHuntBegins_Completed_ObjectiveDescription,The Hunt Begins,狩りの始まり
 Huntsman2_TheHuntBegins_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Huntsman2_TheHuntBegins_Completed_Event_CardName,The Hunt Begins,狩りの始まり
@@ -24288,8 +24288,8 @@ SpiritSpeaker_TheEnd_Completed_Event_DismantleActions[0].ActionName,Continue,続
 SpiritSpeaker_TheEnd_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 SpiritSpeaker_TheEnd_Main_QuestTitle,WAY MASTERED,マスター済み
 SpiritSpeaker_TheEnd_Main_OnCompleteVictory.VictoryMessage,This way has been mastered.,この技能はマスターされている。
-SpiritSpeaker_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
-SpiritSpeaker_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
+SpiritSpeaker_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
+SpiritSpeaker_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
 Trapper_BigGameTraps_Completed_ObjectiveDescription,Big Game Traps,大型獣用罠
 Trapper_BigGameTraps_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Trapper_BigGameTraps_Completed_Event_CardName,Big Game Traps,大型獣用罠
@@ -24353,8 +24353,8 @@ Trapper_TheEnd_Completed_Event_DismantleActions[0].ActionName,Continue,続ける
 Trapper_TheEnd_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 Trapper_TheEnd_Main_QuestTitle,WAY MASTERED,マスター済み
 Trapper_TheEnd_Main_OnCompleteVictory.VictoryMessage,This way has been mastered.,この技能はマスターされている。
-Trapper_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
-Trapper_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
+Trapper_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
+Trapper_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
 Wildman_BigGameHunting_Completed_ObjectiveDescription,Big Game Hunting,大物狩り
 Wildman_BigGameHunting_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Wildman_BigGameHunting_Completed_Event_CardName,Big Game Hunting,大物狩り
@@ -24394,8 +24394,8 @@ Wildman_TheEnd_Completed_Event_DismantleActions[0].ActionName,Continue,続ける
 Wildman_TheEnd_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 Wildman_TheEnd_Main_QuestTitle,WAY MASTERED,マスター済み
 Wildman_TheEnd_Main_OnCompleteVictory.VictoryMessage,This way has been mastered.,この技能はマスターされている。
-Wildman_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
-Wildman_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストリーをクリア（終わりになります）
+Wildman_TheEnd_Obj1_CompleteStoryWillEndTheGame_ObjectiveDescription,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
+Wildman_TheEnd_Sub1_CompleteStoryWillEndTheGame_QuestTitle,Complete Story (Will End the Game),ストーリーをクリア（ゲームを終わります）
 Wildman_ToolsOfTheHunt_Completed_ObjectiveDescription,Tools of the Hunt,狩りの道具
 Wildman_ToolsOfTheHunt_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Wildman_ToolsOfTheHunt_Completed_Event_CardName,Tools of the Hunt,狩りの道具
@@ -24600,9 +24600,9 @@ LQ_SpiritPrimevalWolf_DismantleActions[0].ActionName,Blessing,祝福
 LQ_SpiritSquirrelQWR_CardName,Squirrel Spirit,リスの精霊
 LQ_SpiritSquirrelQWR_CardDescription,A personified manifestation of the essence of squirrelkind. \n\nCan help you with acorn foraging and climbing.,リスの本質が人格化した存在。\n\nドングリ採集や木登りを助ける。
 LQ_SpiritSquirrelQWR_LiquidSuffixName,(Squirrel),（リス）
-LQ_SpiritStalker_CardName,Stalker Spirit,
+LQ_SpiritStalker_CardName,Stalker Spirit,ストーカーの精霊
 LQ_SpiritStalker_CardDescription,"A personified manifestation of the essence of stalker. \n\nCan help you with allertness, tracking and chasing prey but also increases paranoia.",
-LQ_SpiritStalker_LiquidSuffixName,(Stalker),
+LQ_SpiritStalker_LiquidSuffixName,(Stalker),（ストーカー）
 LQ_SpiritStalker_DismantleActions[0].ActionName,Blessing,祝福
 LQ_SpiritSturgeonQWR_CardName,Sturgeon Spirit,チョウザメの精霊
 LQ_SpiritSturgeonQWR_CardDescription,A personified manifestation of the essence of sturgeonkind. \n\nCan help you clean.,チョウザメの本質が人格化した存在。\n\n清掃を助ける。
@@ -24841,7 +24841,7 @@ Spirit_SquirrelQWT_FuelCapacity.CardStatName,Duration,時間
 Spirit_SquirrelQWT_FuelCapacity.OnZero.ActionName,Death,死
 Spirit_SquirrelQWT_Progress.OnZero.ActionName,Death,死
 Spirit_SquirrelQWT_DismantleActions[0].ActionName,Release,解放する
-Spirit_Stalker_CardName,Stalker Spirit,
+Spirit_Stalker_CardName,Stalker Spirit,ストーカーの精霊
 Spirit_Stalker_CardDescription,"A personified manifestation of the essence of stalker. \n\nCan help you with allertness, tracking and chasing prey but also increases paranoia.",
 Spirit_Stalker_SpoilageTime.CardStatName,Attunement,調和
 Spirit_Stalker_SpoilageTime.OnZero.ActionName,Leave,離れる
@@ -25893,15 +25893,15 @@ FrostAffinity_Description,How much in common you have with the spirit of Frost.,
 FrostAffinity_NotEnoughText,Not enough affinity.,親和性が足りない。
 Structure_GameName,Mental Structure,精神構造
 Structure_Description,How predictable and stable your worldview feels. Stresses you and alters your mind state when it gets too low.,世界観の予測可能性と安定性。低すぎるとストレスが溜まり、精神状態が変化する。
-Structure_Statuses[0].GameName,No Mental Structure,精神構造がない
-Structure_Statuses[1].GameName,High Structure,高い土壌構造
+Structure_Statuses[0].GameName,No Mental Structure,精神構造が不足
+Structure_Statuses[1].GameName,High Structure,高い精神構造
 MoonAffinity_GameName,Moon Affinity,月への親和性
 MoonAffinity_Description,How much in common you have with the spirit of the Moon.\n\nSpend time outdoors under the moon to increase it.,月の精霊との共鳴の深さ。\n\n月の下で屋外に過ごすことで高まる。
 MoonAffinity_NotEnoughText,Not enough affinity.,親和性が足りない。
-Paranoia_GameName,Paranoia,
-Paranoia_Statuses[0].GameName,Mild Paranoia,
-Paranoia_Statuses[1].GameName,HIgh Paranoia,
-Paranoia_Statuses[2].GameName,Severe Paranoia,
+Paranoia_GameName,Paranoia,パラノイア
+Paranoia_Statuses[0].GameName,Mild Paranoia,中程度のパラノイア
+Paranoia_Statuses[1].GameName,HIgh Paranoia,重度のパラノイア
+Paranoia_Statuses[2].GameName,Severe Paranoia,深刻なパラノイア
 SoulQuest_GameName,Soul Quest,魂のクエスト
 SoulQuest_NotEnoughText,Not enough affinity.,親和性が足りない。
 SoulType_GameName,Soul Type,魂の型
@@ -27676,12 +27676,12 @@ BaseTemperature_TooMuchText,Not Cold Enough,火が弱い・・・
 Clouds_GameName,Clouds,雲
 Event_WinterStormWind_CardName,The wind is too strong!,風が強い！
 Event_WinterStormWind_DismantleActions[0].ActionName,Brace yourself!,覚悟！
-HollownessLevel_GameName,Hollowness,
-HollownessLevel_Description,Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic.,
-HollownessLevel_Statuses[0].GameName,Hollowness,
-HollownessLevel_Statuses[1].GameName,Overwhelming Hollowness,
-HollownessStatus_GameName,Hollowness Status,
-HollownessStatus_Statuses[0].GameName,Intermediate,
+HollownessLevel_GameName,Hollowness,虚無
+HollownessLevel_Description,Increases when killing animals and not paying your respects by releasing their spirits.\n\nIncreases nightmares and void affinity but reduces most other affinities considerably making it a lot harder to do magic.,動物を狩った際、その精霊を解放して弔うことを怠ると上昇する。\n\n悪夢が増え、虚無の親和性が上昇するが、他のほとんどの親和性は大幅に低下し、魔法の行使が非常に困難になる。
+HollownessLevel_Statuses[0].GameName,Hollowness,虚無
+HollownessLevel_Statuses[1].GameName,Overwhelming Hollowness,圧倒的な虚無
+HollownessStatus_GameName,Hollowness Status,ステータス
+HollownessStatus_Statuses[0].GameName,Intermediate,中
 HollownessStatus_Statuses[1].GameName,High,高
 Humidity_GameName,Humidity,湿度
 Humidity_Statuses[0].GameName,Dry,乾燥
@@ -28309,8 +28309,8 @@ W_RibFracture_SpecialDurability3.CardStatName,Analgesic Factor,鎮痛因子
 W_RibFracture_InventorySlotsText,PLACE SPLINT HERE,副木をここに置く
 W_RibFracture_CookingRecipes[0].ActionName,Splint,副木
 W_RibFracture_CookingRecipes[0].CustomCookingText,Constraining Movement,動きを制限する
-W_StalkerBite_CardName,Stalker Bite,
-W_StalkerBite_CardDescription,Causes pain and paranoia. \n\nKeep it clean and dress it to avoid infection.,
+W_StalkerBite_CardName,Stalker Bite,ストーカーの噛み傷
+W_StalkerBite_CardDescription,Causes pain and paranoia. \n\nKeep it clean and dress it to avoid infection.,痛みとパラノイアを引き起こす。\n\n感染しないように、綺麗に洗って包帯を巻こう。
 W_StalkerBite_SpoilageTime.CardStatName,Recovery,回復
 W_StalkerBite_SpoilageTime.OnFull.ActionName,Bite Wound,噛まれた跡
 W_StalkerBite_SpoilageTime.OnFull.ActionDescription,Wound healed!,傷が治った！
