@@ -549,7 +549,7 @@ Dialogue_AgentBadger1_Badger1Intro_Line,You approach the Badger,アナグマに�
 Dialogue_AgentBadger2_SceneTitle,Badger,アナグマ
 Dialogue_AgentBadger2_Badger2Intro_Line,You approach the Badger,アナグマに近づく
 Dialogue_AgentBear_SceneTitle,Bear,クマ
-Dialogue_AgentBear_BearIntro_Line,You approach the Bear,アナグマに近づく・・・
+Dialogue_AgentBear_BearIntro_Line,You approach the Bear,クマに近づく・・・
 Dialogue_AgentBoar_SceneTitle,Boar,イノシシ
 Dialogue_AgentBoar_BoarIntro_Line,You approach the Boar,イノシシに近づく・・・
 Dialogue_AgentCraftHeartAproach_CraftheartHunt_Line,You approach the Craft-Heart.,
@@ -926,7 +926,7 @@ TraderTalk_Bring Forge Hammer_Line,He says he will try to find a good forge hamm
 TraderTalk_Bring Knife_Line,He says he will try to find a good knife and bring it on his next visit.,彼は次の訪問で良いナイフを探し出して持ってくるつもりだと言っている。
 TraderTalk_Bring Mortar_Line,He says he will try to find a good mortar and pestle and bring it on his next visit.,次回の訪問で乳鉢と乳棒を持ってくるつもりだと言っている。
 TraderTalk_Bring Salt_Line,He says he will try to bring more salt on his next visit.,次回の訪問でより多くの塩を持ってくるつもりだと言っている。
-TraderTalk_Bring Tin_Line,He says he will try to bring more tin on his next visit.,次に来る時は、もっと錫を持って来るよう努めると言った。
+TraderTalk_Bring Tin_Line,He says he will try to bring more tin on his next visit.,次に来る時は、もっとスズを持って来るよう努めると言った。
 TraderTalk_Happy to Trade_Line,He seems happy to trade.,商人は喜んで取引に応じた。
 TraderTalk_Questions Hub_Line,The trader listens attentively.,商人は注意深く聞いている。
 TraderTalk_Questions Hub_PossibleAnswers[0].Answer,Ask about him,商人自身について聞く
@@ -938,12 +938,12 @@ TraderTalk_Request Hub_PossibleAnswers[0].Answer,Change the subject,話題を変
 TraderTalk_Request Hub_PossibleAnswers[8].Answer,Request a Partner,
 TraderTalk_Request Hub_PossibleAnswers[1].Answer,Request Food,食料を要求する
 TraderTalk_Request Hub_PossibleAnswers[3].Answer,Request a Metal Knife,金属ナイフを要求する
-TraderTalk_Request Hub_PossibleAnswers[4].Answer,Request a Fire Striker,火打ち具を要求する
+TraderTalk_Request Hub_PossibleAnswers[4].Answer,Request a Fire Striker,火打ち金を要求する
 TraderTalk_Request Hub_PossibleAnswers[5].Answer,Request a Mortar and Pestle,乳鉢と乳棒を要求する
 TraderTalk_Request Hub_PossibleAnswers[6].Answer,Request Tin,スズを要求する
 TraderTalk_Request Hub_PossibleAnswers[7].Answer,Request a Forge Hammer,鍛冶のハンマーを要求する
 TraderTalk_Trader from the West_Line,He says he's a trader from a town far to the west. He crosses through the forest every year during spring and autumn.,男性は、自分は遠い西の町から来た商人だと名乗った。毎年春と秋に、この森を通り抜けているとのことだ。
-TraderTalk_Bring Fire Striker_Line,He says he will try to find a good fire striker and bring it on his next visit.,次回の訪問で良い火打ち具を持ってくるつもりだと言っている。
+TraderTalk_Bring Fire Striker_Line,He says he will try to find a good fire striker and bring it on his next visit.,次回の訪問で良い火打ち金を持ってくるつもりだと言っている。
 TraderTalk_Trading Interests_Line,"He's interested in leather, pelts and fairyweed.\nUsually brings rye, vegetables, salt and some meat.",商人は革や毛皮、妖精草について興味があるらしい。\n通常はライ麦と野菜、塩、多少の肉を売っているようだ。
 TraderTalkGeneral_he knows of a couple_Line,He says he knows of a couple that could be interested and could tell them about you once he gets to know you better.,あなたに興味を持ちそうな二人組を知っていて、あなたのことをもっとよく知ったら、その二人にあなたのことを伝えよう、と商人は言っている。
 TraderTalkGeneral_commisions intro_Line,He knows of two that could be interested. He says he has a couple commissions from them and they'd be happy to come provided you are able to complete them.,商人は興味を持ちそうな人物を二人知っている。商人は彼らからいくつか依頼を受けており、あなたがそれをこなしてくれるなら喜んで来てくれるだろう、とのことだ。
@@ -964,8 +964,8 @@ TraderTalkMetal_Request Hub_Line,He waits for your request.,彼は要求を待�
 TraderTalkMetal_Request Hub_PossibleAnswers[0].Answer,Change the subject,話題を変える
 TraderTalkMetal_Request Hub_PossibleAnswers[1].Answer,Request Tin,スズを要求する
 TraderTalkMetal_Trader from the West_Line,He says he's a trader specialized on metals and their products. He's happy to discuss metal quality and tool craftsmanship.,彼は金属とその加工品を専門に扱う商人だと言う。金属の品質や道具の出来栄えについて語るのが好きらしい。
-TraderTalkMetal_Bring Tin_Line,He says he will try to bring more tin on his next visit.,次に来る時は、もっと錫を持って来るよう努めると言った。
-TraderTalkMetal_Trading Interests_Line,"He's interested in metal, ore, charcoal, flint and tools. \nValues metal and ore above all. \nUsually brings copper, tin and metal tools.",彼は金属、鉱石、木炭、火打石、道具に興味を持っている。\n何よりも金属と鉱石を重んじている。\n普段は銅、錫、金属製の道具を持ってくる。
+TraderTalkMetal_Bring Tin_Line,He says he will try to bring more tin on his next visit.,次に来る時は、もっとスズを持って来るよう努めると言った。
+TraderTalkMetal_Trading Interests_Line,"He's interested in metal, ore, charcoal, flint and tools. \nValues metal and ore above all. \nUsually brings copper, tin and metal tools.",彼は金属、鉱石、木炭、火打石、道具に興味を持っている。\n何よりも金属と鉱石を重んじている。\n普段は銅、スズ、金属製の道具を持ってくる。
 VoidEscape_SceneTitle,Wish it away!,消えてしまえと願う！
 VoidEscape_wish it away_Line,"You wish it away... but it doesn't go...\nIt's getting closer and closer, it's everywhere now!",消えろと願う・・・だが、消えない・・・\nどんどん近づいてくる・・・もう至る所にいる！
 VoidEscape_wish it away_PossibleAnswers[0].Answer,Run for your life!,命懸けで逃げろ！
@@ -2167,7 +2167,7 @@ Bp_FlintMine_UnlockConditionsDesc,More Knapping Needed,より高い石器加工�
 Bp_FlintMine_BpDutySetup.DutyName,Build Flint Mine,
 Bp_FlintMine_BpDutySetup.DutySummary,Building a flint mine.,
 Bp_GreenStone_CardName,Greenstone,グリーンストーン
-Bp_GreenStone_CardDescription,Can be smelted in a Furnace to obtain Copper Nuggets and Greenstone Slag. \n\nIt can also be crushed first to improve its quality.,炉で精錬すると銅粒とグリーンストーンスラグを得られる。\n\n先に粉砕することで品質を向上できる。
+Bp_GreenStone_CardDescription,Can be smelted in a Furnace to obtain Copper Nuggets and Greenstone Slag. \n\nIt can also be crushed first to improve its quality.,炉で精錬すると銅の粒とグリーンストーンスラグを得られる。\n\n先に粉砕することで品質を向上できる。
 Bp_GreenStone_BpDutySetup.DutyName,Mine Greenstone,
 Bp_GreenStone_BpDutySetup.DutySummary,Mining greenstone.,
 Bp_HandStone_CardName,Hand Stone,手石
@@ -2177,7 +2177,7 @@ Bp_HandStone_BpDutySetup.DutyName,Craft Hand Stone,
 Bp_HandStone_BpDutySetup.DutySummary,Crafting a hand stone.,
 Bp_Smithed_Hook_Metal_CardName,Metal Hooks,金属製の釣り針
 Bp_Smithed_Hook_Metal_CardDescription,An essential component for a fishing rod.,釣り竿に欠かせないパーツ。
-Bp_Smithed_Hook_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属粒が必要
+Bp_Smithed_Hook_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_Hook_Metal_BpDutySetup.DutyName,Craft Metal Hook,
 Bp_Hook_Metal_BpDutySetup.DutySummary,Crafting a metal hook.,
 Bp_IceBlock_CardName,Ice Block,氷塊
@@ -2202,7 +2202,7 @@ Bp_LogTrap_BpDutySetup.DutyName,Construct Log Trap,
 Bp_LogTrap_BpDutySetup.DutySummary,Constructing a log trap.,
 Bp_LumpOfCopperQWE_CardName,Metal Bar,金属の地金
 Bp_LumpOfCopperQWE_CardDescription,Required for forging metal tools.,金属工具の鍛造に必要
-Bp_LumpOfCopperQWE_UnlockConditionsDesc,Metal Nuggets Needed,金属粒が必要
+Bp_LumpOfCopperQWE_UnlockConditionsDesc,Metal Nuggets Needed,金属の粒が必要
 Bp_MetalBar_BpDutySetup.DutyName,Smith Metal Bar,
 Bp_MetalBar_BpDutySetup.DutySummary,Smithing a metal bar.,
 Bp_MudHut_CardName,Mud Hut,泥小屋
@@ -2211,7 +2211,7 @@ Bp_MudHut_BpDutySetup.DutyName,Build Mud Hut,
 Bp_MudHut_BpDutySetup.DutySummary,Building a mud hut.,
 Bp_Smithed_Needle_Metal_CardName,Metal Needles,金属製の針
 Bp_Smithed_Needle_Metal_CardDescription,Needed to craft cloth and leather items.,布と革のアイテムを作るために必要。
-Bp_Smithed_Needle_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属粒が必要
+Bp_Smithed_Needle_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_Needle_Metal_BpDutySetup.DutyName,Craft Metal Needles,
 Bp_Needle_Metal_BpDutySetup.DutySummary,Crafting metal needles.,
 Bp_TrappingPit_CardName,Pit Trap,落とし穴
@@ -2362,12 +2362,12 @@ Bp_TilledField_BpDutySetup.DutyName,Till Field,
 Bp_TilledField_BpDutySetup.DutySummary,Tilling a field.,
 Bp_Smithed_Torc_Metal_CardName,Metal Torc,金属製トルク
 Bp_Smithed_Torc_Metal_CardDescription,A neck ornament.\n\n\nIncreases wellbeing.,首飾り。\n\n\n幸福度を上昇させる。
-Bp_Smithed_Torc_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属粒が必要
+Bp_Smithed_Torc_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_Torc_Metal_BpDutySetup.DutyName,Smith Torc,
 Bp_Torc_Metal_BpDutySetup.DutySummary,Smithing a torc.,
 Bp_Smithed_TwistedRing_Metal_CardName,Metal Twisted Ring,金属製のねじり指輪
 Bp_Smithed_TwistedRing_Metal_CardDescription,A finger ornament.\n\n\nIncreases wellbeing.,指飾り。\n\n\n幸福度を上昇させる。
-Bp_Smithed_TwistedRing_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属粒が必要
+Bp_Smithed_TwistedRing_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_TwistedRing_Metal_BpDutySetup.DutyName,Smith Metal Twisted Ring,
 Bp_TwistedRing_Metal_BpDutySetup.DutySummary,Smithing a metal twisted ring.,
 Bp_Whetstone_CardName,Whetstone,砥石
@@ -2376,7 +2376,7 @@ Bp_Whetstone_BpDutySetup.DutyName,Craft Whetstone,
 Bp_Whetstone_BpDutySetup.DutySummary,Crafting a whetstone.,
 Bp_Smithed_Wire_Metal_CardName,Metal Wire,金属のワイヤー
 Bp_Smithed_Wire_Metal_CardDescription,A stretched strip of metal.\n\n\nCan be used for jewelry and multiple crafts.,引き延ばされた金属片。\n\n\n装飾品や様々な製作に使える。
-Bp_Smithed_Wire_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属粒が必要
+Bp_Smithed_Wire_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_Wire_Metal_BpDutySetup.DutyName,Smith Metal Wire,
 Bp_Wire_Metal_BpDutySetup.DutySummary,Smithing a metal wire.,
 Bp_WitchStoneMine_CardName,Witchstone Mine,ウィッチストーン鉱山
@@ -3164,7 +3164,7 @@ Bp_ToolOrWeapon_ArrowBroadhead_Metal_BpDutySetup.DutyName,Craft Broadhead Arrow,
 Bp_ToolOrWeapon_ArrowBroadhead_Metal_BpDutySetup.DutySummary,Crafting a broadhead arrow.,
 Bp_Arrow_CopperQWE_CardName,Metal Arrow,金属の矢
 Bp_Arrow_CopperQWE_CardDescription,Sharp enough to pierce through the hides of larger animal.,大型動物の皮膚を貫通できる鋭さを持つ。
-Bp_Arrow_CopperQWE_UnlockConditionsDesc,Metal Nugget Needed\n,金属粒が必要
+Bp_Arrow_CopperQWE_UnlockConditionsDesc,Metal Nugget Needed\n,金属の粒が必要
 Bp_ToolOrWeapon_Arrow_Metal_BpDutySetup.DutyName,Craft Metal Arrow,
 Bp_ToolOrWeapon_Arrow_Metal_BpDutySetup.DutySummary,Crafting a metal arrow.,
 Bp_CopperAxe_CardName,Metal Axe,金属の斧
@@ -3199,7 +3199,7 @@ Bp_ToolOrWeapon_Handsaw_Metal_BpDutySetup.DutyName,Craft Metal Handsaw,
 Bp_ToolOrWeapon_Handsaw_Metal_BpDutySetup.DutySummary,Crafting a metal handsaw.,
 Bp_ToolOrWeapon_Hoe_Metal_CardName,Metal Hoe,金属製のクワ
 Bp_ToolOrWeapon_Hoe_Metal_CardDescription,A farming tool for tilling fields and improving soil structure.,畑を耕し、土壌構造を改善するための農具。
-Bp_ToolOrWeapon_Hoe_Metal_UnlockConditionsDesc,Flint Hoe and Metal Nugget Needed,火打石のクワと金属粒が必要
+Bp_ToolOrWeapon_Hoe_Metal_UnlockConditionsDesc,Flint Hoe and Metal Nugget Needed,火打石のクワと金属の粒が必要
 Bp_ToolOrWeapon_Hoe_Metal_BpDutySetup.DutyName,Craft Metal Hoe,
 Bp_ToolOrWeapon_Hoe_Metal_BpDutySetup.DutySummary,Crafting a metal hoe.,
 Bp_Knife_CopperQWE_CardName,Metal Knife,金属ナイフ
@@ -3564,10 +3564,10 @@ Bp_MoonEnchantment_BuildingContainerDurabilitiesConditions.FailMessage,Carcass h
 Bp_MoonMaidenEnchantment_CardName,Moon Maiden Enchantment,月の乙女のエンチャント
 Bp_MoonMaidenEnchantment_CardDescription,"Enchants an object with the blessings of the moon maiden spirit's, boosting your stealth and night vision, protecting you from wolves and boosting your courage while increasing your grief.",月の乙女の精霊の祝福を品に宿す。\n隠密性と夜目を高め、オオカミから身を守り、勇気を授ける。\nその代わりに胸の悲嘆はより深く積もっていく。
 Bp_MoonMaidenEnchantment_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
-Bp_MoonMaidenSpiritCalling_CardName,Moon Maiden Spirit Calling,月に触れた者の精霊呼び
-Bp_MoonMaidenSpiritCalling_CardDescription,"Temporarily binds the moon maiden's spirit to your soul, making you both a bit more like the other.",月に触れた者の精霊を一時的に魂へ結び付ける。\n\n互いが少しずつ、相手に似たものへ変わっていく。
+Bp_MoonMaidenSpiritCalling_CardName,Moon Maiden Spirit Calling,月の乙女の精霊呼び
+Bp_MoonMaidenSpiritCalling_CardDescription,"Temporarily binds the moon maiden's spirit to your soul, making you both a bit more like the other.",月の乙女の精霊を一時的に魂へ結び付ける。\n\n互いが少しずつ、相手に似たものへ変わっていく。
 Bp_MoonMaidenSummoning_CardName,Moon Maiden Summoning,月の乙女の召喚
-Bp_MoonMaidenSummoning_CardDescription,"Temporarily binds the moon maiden's spirit to your soul, making you both a bit more like the other.",月に触れた者の精霊を一時的に魂へ結び付ける。\n\n互いが少しずつ、相手に似たものへ変わっていく。
+Bp_MoonMaidenSummoning_CardDescription,"Temporarily binds the moon maiden's spirit to your soul, making you both a bit more like the other.",月の乙女の精霊を一時的に魂へ結び付ける。\n\n互いが少しずつ、相手に似たものへ変わっていく。
 Bp_MoonMaidenSummoning_CardHelpSection,"Summer flowers, blood of pine, and a carving shaped by loss.\nBurn beneath the fullest moon, and call my love to me.",夏の花々、松の血、そして喪失を刻んだ彫り物。\n満ちきった月の下でそれを燃やし、我が愛をこの身へ呼び寄せよ。
 Bp_MoonSpiritCalling_CardName,Moon Spirit Calling,月の精霊召喚
 Bp_MoonSpiritCalling_CardDescription,"Temporarily binds a moon spirit to your soul, making you both a bit more like the other.",一時的に月の精霊をあなたの魂に結びつけ、互いを少しずつ似た存在にする。
@@ -3594,9 +3594,9 @@ Bp_PikeEnchantmentQWR_CardName,Pike Enchantment,パイクのエンチャント
 Bp_PikeEnchantmentQWR_CardDescription,"Enchants an object with the blessings of a pike spirit, making you better at fishing.",パイクの精霊の加護を対象に付与し、釣りが上達する。
 Bp_PikeEnchantmentQWR_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
 Bp_PikeSpiritCalling_CardName,Pike Spirit Calling,パイクの精霊召喚
-Bp_PikeSpiritCalling_CardDescription,"Temporarily binds a pike spirit to your soul, making you both a bit more like the other.",一時的に月の精霊をあなたの魂に結びつけ、互いを少しずつ似た存在にする。
+Bp_PikeSpiritCalling_CardDescription,"Temporarily binds a pike spirit to your soul, making you both a bit more like the other.",一時的にパイクの精霊をあなたの魂に結びつけ、互いを少しずつ似た存在にする。
 Bp_PikeSummoning_CardName,Summoning Ritual,召喚の儀式
-Bp_PikeSummoning_CardDescription,"Temporarily binds a pike spirit to your soul, making you both a bit more like the other.",一時的に月の精霊をあなたの魂に結びつけ、互いを少しずつ似た存在にする。
+Bp_PikeSummoning_CardDescription,"Temporarily binds a pike spirit to your soul, making you both a bit more like the other.",一時的にパイクの精霊をあなたの魂に結びつけ、互いを少しずつ似た存在にする。
 Bp_PikeSummoning_BuildingContainerDurabilitiesConditions.FailMessage,Carcass has no spirit.,死骸から精霊の気配を感じない。
 Bp_PrimevalWolfEnchantment_CardName,Primeval Wolf Enchantment,太古のオオカミのエンチャント
 Bp_PrimevalWolfEnchantment_CardDescription,"Enchants an object with the blessings of a primeval wolf spirit, making you better at tracking and chasing prey.",太古のオオカミの精霊の加護を物に付与し、獲物の追跡や狩りを得意にする。
@@ -4811,7 +4811,7 @@ Combat_EncounterFox_EnemyActions[2].PlayerWounds.SeriousWounds[3].WoundLog.LogTe
 Combat_EncounterFox_EnemyActions[3].ActionLog.LogText,The fox tries to escape!,キツネは逃げようとしている！
 Combat_EncounterFox_EnemyActions[3].SuccessLog.LogText,The fox starts running away...,キツネが逃げ出した・・・
 Combat_EncounterFox_EnemyGettingCloseLog.LogText,The fox gets in close.,キツネが近づいてきた。
-Combat_EncounterFox_EnemyDefeatedEffects.ResultLog.LogText,The fox collapses on the floor.,近づいてきた。
+Combat_EncounterFox_EnemyDefeatedEffects.ResultLog.LogText,The fox collapses on the floor.,キツネが倒れた。
 Combat_EncounterFox_EnemyEscapedEffects.ResultLog.LogText,The fox disappears into the foliage...,キツネが草木の中へと消えていった。
 Combat_EncounterFox_PlayerEscapedEffects.ResultLog.LogText,You retreat and escape...,離れて逃げた・・・
 Combat_EncounterFox_PlayerDemoralizedEffects.ResultLog.LogText,You run away from the fox...,キツネから逃げた・・・
@@ -10313,7 +10313,7 @@ Event_PrimevalWolfSpiritUsedAllPower_DismantleActions[0].ActionName,Continue,続
 Event_SquirrelSpiritBlessingGrantedQWR_CardName,Blessing,祝福
 Event_SquirrelSpiritBlessingGrantedQWR_DismantleActions[0].ActionName,Continue,続ける
 Event_SquirrelSpiritLeftQWT_CardName,Squirrel Spirit,リスの精霊
-Event_SquirrelSpiritLeftQWT_CardDescription,The Squirrel Spirit leaves you for now.,パイクの精霊はどこかに行ってしまった。
+Event_SquirrelSpiritLeftQWT_CardDescription,The Squirrel Spirit leaves you for now.,リスの精霊はどこかに行ってしまった。
 Event_SquirrelSpiritLeftQWT_DismantleActions[0].ActionName,Continue,続ける
 Event_SquirrelSpiritUsedAllPowerQWT_CardName,Squirrel Spirit,リスの精霊
 Event_SquirrelSpiritUsedAllPowerQWT_CardDescription,The Spirit used all its power and is now leaving you.,精霊は力を使い切ってしまった。精霊の気配は消えた。
@@ -12474,9 +12474,9 @@ MoltenCrucibleLargeQWE_CardName,Large Molten Crucible,大型の溶融るつぼ
 MoltenCrucibleLargeQWE_CardDescription,A clay container for alloying and casting metals.\n\nReady to be cast into a mold.,金属の合金化や鋳造に使用する粘土製の容器。\n\n鋳型へ流し込める状態。
 MoltenCrucibleLargeQWE_AlternateNames[0].Name,Molten Copper,溶融した銅
 MoltenCrucibleLargeQWE_AlternateNames[1].Name,Molten Ghost Bronze,溶融したゴーストブロンズ
-MoltenCrucibleLargeQWE_AlternateNames[2].Name,Molten Tin,溶けたスズ
-MoltenCrucibleLargeQWE_AlternateNames[3].Name,Molten Tin Bronze,溶けたスズ青銅
-MoltenCrucibleLargeQWE_AlternateNames[4].Name,Molten White Bronze,溶けたホワイトブロンズ
+MoltenCrucibleLargeQWE_AlternateNames[2].Name,Molten Tin,溶融したスズ
+MoltenCrucibleLargeQWE_AlternateNames[3].Name,Molten Tin Bronze,溶融したスズ青銅
+MoltenCrucibleLargeQWE_AlternateNames[4].Name,Molten White Bronze,溶融したホワイトブロンズ
 MoltenCrucibleLargeQWE_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 MoltenCrucibleLargeQWE_Progress.CardStatName,Smelted,精錬済み
 MoltenCrucibleLargeQWE_Progress.OnZero.ActionDescription,Crucible solidified!,るつぼが凝固した！
@@ -12488,9 +12488,9 @@ MoltenCrucibleSmallQWE_CardName,Small Molten Crucible,小型の溶融るつぼ
 MoltenCrucibleSmallQWE_CardDescription,A clay container for alloying and casting metals.\n\nReady to be cast into a mold.,金属の合金化や鋳造に使用する粘土製の容器。\n\n鋳型へ流し込める状態。
 MoltenCrucibleSmallQWE_AlternateNames[0].Name,Molten Copper,溶融した銅
 MoltenCrucibleSmallQWE_AlternateNames[1].Name,Molten Ghost Bronze,溶融したゴーストブロンズ
-MoltenCrucibleSmallQWE_AlternateNames[2].Name,Molten Tin,溶けたスズ
-MoltenCrucibleSmallQWE_AlternateNames[3].Name,Molten Tin Bronze,溶けたスズ青銅
-MoltenCrucibleSmallQWE_AlternateNames[4].Name,Molten White Bronze,溶けたホワイトブロンズ
+MoltenCrucibleSmallQWE_AlternateNames[2].Name,Molten Tin,溶融したスズ
+MoltenCrucibleSmallQWE_AlternateNames[3].Name,Molten Tin Bronze,溶融したスズ青銅
+MoltenCrucibleSmallQWE_AlternateNames[4].Name,Molten White Bronze,溶融したホワイトブロンズ
 MoltenCrucibleSmallQWE_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 MoltenCrucibleSmallQWE_Progress.CardStatName,Smelted,精錬済み
 MoltenCrucibleSmallQWE_Progress.OnZero.ActionDescription,Crucible solidified!,るつぼが凝固した！
@@ -12498,7 +12498,7 @@ MoltenCrucibleSmallQWE_SpecialDurability2.CardStatName,Metal Quality,金属の�
 MoltenCrucibleSmallQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 MoltenCrucibleSmallQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 MoltenCrucibleSmallQWE_DismantleActions[0].ActionName,Empty,空っぽ
-MoltenMetalCrucibleSmallRefinedCopper_CardName,Molten Refined Copper,溶けた精製銅
+MoltenMetalCrucibleSmallRefinedCopper_CardName,Molten Refined Copper,溶融した精製銅
 MoltenMetalCrucibleSmallRefinedCopper_CardDescription,A clay container for alloying and casting metals.\n\nReady to emptied.,金属の合金化や鋳造に使用する粘土製の容器。\n\n中身を取り出す準備ができている。
 MoltenMetalCrucibleSmallRefinedCopper_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 MoltenMetalCrucibleSmallRefinedCopper_Progress.CardStatName,Smelted,精錬済み
@@ -12511,9 +12511,9 @@ PreparedCrucibleLargeQWE_CardName,Large Prepared Crucible,大型の準備済み�
 PreparedCrucibleLargeQWE_CardDescription,A clay container for alloying and casting metals.\n\nReady to be placed in a furnace.,金属の合金化や鋳造に使用する粘土製の容器。\n\n炉に設置できる状態。
 PreparedCrucibleLargeQWE_AlternateNames[0].Name,Prepared Copper,鋳造準備済みの銅
 PreparedCrucibleLargeQWE_AlternateNames[1].Name,Prepared Ghost Bronze,鋳造準備済みのゴーストブロンズ
-PreparedCrucibleLargeQWE_AlternateNames[2].Name,Prepared Tin,加工済みスズ
-PreparedCrucibleLargeQWE_AlternateNames[3].Name,Prepared Tin Bronze,加工済みスズ青銅
-PreparedCrucibleLargeQWE_AlternateNames[4].Name,Prepared White Bronze,加工済みホワイトブロンズ
+PreparedCrucibleLargeQWE_AlternateNames[2].Name,Prepared Tin,鋳造準備済みのスズ
+PreparedCrucibleLargeQWE_AlternateNames[3].Name,Prepared Tin Bronze,鋳造準備済みのスズ青銅
+PreparedCrucibleLargeQWE_AlternateNames[4].Name,Prepared White Bronze,鋳造準備済みのホワイトブロンズ
 PreparedCrucibleLargeQWE_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 PreparedCrucibleLargeQWE_Progress.CardStatName,Smelted,精錬済み
 PreparedCrucibleLargeQWE_Progress.OnFull.ActionDescription,Crucible smelted!,るつぼの精錬完了！
@@ -12525,9 +12525,9 @@ PreparedCrucibleSmallQWE_CardName,Small Prepared Crucible,小型の準備済み�
 PreparedCrucibleSmallQWE_CardDescription,A clay container for alloying and casting metals.\n\nReady to be placed in a furnace.,金属の合金化や鋳造に使用する粘土製の容器。\n\n炉に設置できる状態。
 PreparedCrucibleSmallQWE_AlternateNames[0].Name,Prepared Copper,鋳造準備済みの銅
 PreparedCrucibleSmallQWE_AlternateNames[1].Name,Prepared Ghost Bronze,鋳造準備済みのゴーストブロンズ
-PreparedCrucibleSmallQWE_AlternateNames[2].Name,Prepared Tin,加工済みスズ
-PreparedCrucibleSmallQWE_AlternateNames[3].Name,Prepared Tin Bronze,加工済みスズ青銅
-PreparedCrucibleSmallQWE_AlternateNames[4].Name,Prepared White Bronze,加工済みホワイトブロンズ
+PreparedCrucibleSmallQWE_AlternateNames[2].Name,Prepared Tin,鋳造準備済みのスズ
+PreparedCrucibleSmallQWE_AlternateNames[3].Name,Prepared Tin Bronze,鋳造準備済みのスズ青銅
+PreparedCrucibleSmallQWE_AlternateNames[4].Name,Prepared White Bronze,鋳造準備済みのホワイトブロンズ
 PreparedCrucibleSmallQWE_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 PreparedCrucibleSmallQWE_Progress.CardStatName,Smelted,精錬済み
 PreparedCrucibleSmallQWE_Progress.OnFull.ActionDescription,Crucible smelted!,るつぼの精錬完了！
@@ -12564,9 +12564,9 @@ SolidifiedCrucibleLargeQWE_CardName,Large Solidified Crucible,大型の凝固る
 SolidifiedCrucibleLargeQWE_CardDescription,A clay container for alloying and casting metals.\n\nNeeds to be smelted again.,金属の合金化や鋳造に使用する粘土製の容器。\n\n再度精錬する必要がある。
 SolidifiedCrucibleLargeQWE_AlternateNames[0].Name,Solidified Copper,凝固した銅
 SolidifiedCrucibleLargeQWE_AlternateNames[1].Name,Solidified Ghost Bronze,凝固したゴーストブロンズ
-SolidifiedCrucibleLargeQWE_AlternateNames[2].Name,Solidified Tin,固まったスズ
-SolidifiedCrucibleLargeQWE_AlternateNames[3].Name,Solidified Tin Bronze,固まったスズ青銅
-SolidifiedCrucibleLargeQWE_AlternateNames[4].Name,Solidified White Bronze,固まったホワイトブロンズ
+SolidifiedCrucibleLargeQWE_AlternateNames[2].Name,Solidified Tin,凝固したスズ
+SolidifiedCrucibleLargeQWE_AlternateNames[3].Name,Solidified Tin Bronze,凝固したスズ青銅
+SolidifiedCrucibleLargeQWE_AlternateNames[4].Name,Solidified White Bronze,凝固したホワイトブロンズ
 SolidifiedCrucibleLargeQWE_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 SolidifiedCrucibleLargeQWE_Progress.CardStatName,Smelted,精錬済み
 SolidifiedCrucibleLargeQWE_Progress.OnFull.ActionDescription,Crucible smelted!,るつぼの精錬完了！
@@ -12577,16 +12577,16 @@ SolidifiedCrucibleSmallQWE_CardName,Small Solidified Crucible,小型の凝固る
 SolidifiedCrucibleSmallQWE_CardDescription,A clay container for alloying and casting metals.\n\nNeeds to be smelted again.,金属の合金化や鋳造に使用する粘土製の容器。\n\n再度精錬する必要がある。
 SolidifiedCrucibleSmallQWE_AlternateNames[0].Name,Solidified Copper,凝固した銅
 SolidifiedCrucibleSmallQWE_AlternateNames[1].Name,Solidified Ghost Bronze,凝固したゴーストブロンズ
-SolidifiedCrucibleSmallQWE_AlternateNames[2].Name,Solidified Tin,固まったスズ
-SolidifiedCrucibleSmallQWE_AlternateNames[3].Name,Solidified Tin Bronze,固まったスズ青銅
-SolidifiedCrucibleSmallQWE_AlternateNames[4].Name,Solidified White Bronze,固まったホワイトブロンズ
+SolidifiedCrucibleSmallQWE_AlternateNames[2].Name,Solidified Tin,凝固したスズ
+SolidifiedCrucibleSmallQWE_AlternateNames[3].Name,Solidified Tin Bronze,凝固したスズ青銅
+SolidifiedCrucibleSmallQWE_AlternateNames[4].Name,Solidified White Bronze,凝固したホワイトブロンズ
 SolidifiedCrucibleSmallQWE_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 SolidifiedCrucibleSmallQWE_Progress.CardStatName,Smelted,精錬済み
 SolidifiedCrucibleSmallQWE_Progress.OnFull.ActionDescription,Crucible smelted!,るつぼの精錬完了！
 SolidifiedCrucibleSmallQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 SolidifiedCrucibleSmallQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 SolidifiedCrucibleSmallQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
-SolidifiedMetalCrucibleSmallRefinedCopper_CardName,Solidified Refined Copper,固まった精製銅
+SolidifiedMetalCrucibleSmallRefinedCopper_CardName,Solidified Refined Copper,凝固した精製銅
 SolidifiedMetalCrucibleSmallRefinedCopper_CardDescription,A clay container for alloying and casting metals.\n\nNeeds to be smelted again.,金属の合金化や鋳造に使用する粘土製の容器。\n\n再度精錬する必要がある。
 SolidifiedMetalCrucibleSmallRefinedCopper_UsageDurability.OnZero.ActionDescription,Crucible broke!,るつぼが壊れた！
 SolidifiedMetalCrucibleSmallRefinedCopper_Progress.CardStatName,Smelted,精錬済み
@@ -15544,7 +15544,7 @@ PieRaw_CardInteractions[24].ActionName,Add Frostleaf,フロストリーフを入
 PieRaw_CardInteractions[24].RequiredReceivingDurabilities.FailMessage,No more room.,
 PieRaw_CardInteractions[25].ActionName,Add Frostleaf,フロストリーフを入れる
 PieRaw_CardInteractions[25].RequiredReceivingDurabilities.FailMessage,No more room.,
-PieRaw_CardInteractions[26].ActionName,Add Juniper Berries,焼いたファイヤールートを入れる
+PieRaw_CardInteractions[26].ActionName,Add Juniper Berries,ジュニパーベリーを入れる
 PieRaw_CardInteractions[26].RequiredReceivingDurabilities.FailMessage,No more room.,
 PieRaw_CardInteractions[27].ActionName,Add Tiny Mammal,
 PieRaw_CardInteractions[27].RequiredReceivingDurabilities.FailMessage,No more room.,
@@ -17031,7 +17031,7 @@ Flint_CardDescription,A hard form of quartz ideal for creating sharp tools and g
 Flint_SpecialDurability2.CardStatName,Quality,クオリティ
 Flint_CardInteractions[0].ActionName,Combine,組み合わせる
 GreenstoneQWE_CardName,Greenstone,グリーンストーン
-GreenstoneQWE_CardDescription,Can be smelted in a Furnace to obtain Copper Nuggets and Greenstone Slag. \n\nIt can also be crushed first to improve its quality.,炉で精錬すると銅粒とグリーンストーンスラグを得られる。\n\n先に粉砕することで品質を向上できる。
+GreenstoneQWE_CardDescription,Can be smelted in a Furnace to obtain Copper Nuggets and Greenstone Slag. \n\nIt can also be crushed first to improve its quality.,炉で精錬すると銅の粒とグリーンストーンスラグを得られる。\n\n先に粉砕することで品質を向上できる。
 Greenstone_Progress.CardStatName,Smelted,精錬済み
 Greenstone_Progress.OnFull.ActionDescription,Greenstone smelted!,グリーンストーンの精錬完了！
 GreenstoneQWE_SpecialDurability2.CardStatName,Quality,クオリティ
@@ -17039,18 +17039,18 @@ GreenstoneQWE_SpecialDurability3.CardStatName,Mill,製粉
 GreenstoneQWE_CardInteractions[0].ActionName,Grind,磨り潰す
 GreenstoneQWE_CardInteractions[1].ActionName,Grind,磨り潰す
 GreenstonePowderQWE_CardName,Greenstone Powder,グリーンストーン粉末
-GreenstonePowderQWE_CardDescription,Can be smelted in a Furnace to obtain Copper Nuggets and Greenstone Slag.,炉で精錬すると銅粒とグリーンストーンスラグを得られる。
+GreenstonePowderQWE_CardDescription,Can be smelted in a Furnace to obtain Copper Nuggets and Greenstone Slag.,炉で精錬すると銅の粒とグリーンストーンスラグを得られる。
 GreenstonePowder_Progress.CardStatName,Smelted,精錬済み
 GreenstonePowder_Progress.OnFull.ActionDescription,Greenstone smelted!,グリーンストーンの精錬完了！
 GreenstonePowderQWE_SpecialDurability2.CardStatName,Quality,クオリティ
 GreenstonePowderQWE_SpecialDurability3.CardStatName,Mill,製粉
-GreenstoneSlagQWE_CardName,Greenstone Slag,グリーンストーン鉱滓
+GreenstoneSlagQWE_CardName,Greenstone Slag,グリーンストーンスラグ
 GreenstoneSlag_CardDescription,Can be ground into powder and refined into greenstone powder.,挽いて粉末にし、グリーンストーン粉へ精製できる。
 GreenstoneSlagQWE_SpecialDurability2.CardStatName,Quality,クオリティ
 GreenstoneSlag_SpecialDurability3.CardStatName,Mill,製粉
 GreenstoneSlag_CardInteractions[0].ActionName,Grind,磨り潰す
 GreenstoneSlag_CardInteractions[1].ActionName,Grind,磨り潰す
-GreenstoneSlagPowder_CardName,Greenstone Slag Powder,グリーンストーン鉱滓粉末
+GreenstoneSlagPowder_CardName,Greenstone Slag Powder,グリーンストーンスラグ粉末
 GreenstoneSlagPowder_CardDescription,Can be refined into greenstone powder.,グリーンストーン粉末へ精製できる。
 GreenstoneSlagPowder_SpecialDurability2.CardStatName,Quality,クオリティ
 HandleWood_CardName,Wood Handle,木のハンドル
@@ -17085,9 +17085,9 @@ IronSlagCrushed_CardDescription,Can be smelted in a bloomery to produce iron blo
 IronSlagCrushed_Progress.CardStatName,Smelted,精錬済み
 IronSlagCrushed_Progress.OnFull.ActionDescription,Iron smelted!,
 IronSlagCrushed_SpecialDurability2.CardStatName,Quality,クオリティ
-IronStriker_CardName,Iron Striker,火打金
+IronStriker_CardName,Iron Striker,火打ち金
 IronStriker_CardDescription,A fire starting device. Needs a piece of flint to work.,着火具。使用するには火打石が必要。
-IronStrikerWithFlint_CardName,Iron Striker,火打金
+IronStrikerWithFlint_CardName,Iron Striker,火打ち金
 IronStrikerWithFlint_CardDescription,A fire starting device. Use it on tinder.,着火具。火口に使用しよう。
 IronStrikerWithFlint_SpecialDurability2.CardStatName,Quality,クオリティ
 IronStrikerWithFlint_CardInteractions[0].ActionName,Light Tinder,火口に火をつける
@@ -17167,20 +17167,20 @@ LumpOfMetalUnfinishedQWE_SpecialDurability2.CardStatName,Metal Quality,金属の
 LumpOfMetalUnfinishedQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 LumpOfMetalUnfinishedQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 LumpOfCopperUnfinishedQWE_CardInteractions[0].ActionName,Smith,鍛造
-CopperNuggetQWE_CardName,Metal Nugget,金属粒
+CopperNuggetQWE_CardName,Metal Nugget,金属の粒
 CopperNuggetQWE_CardDescription,A small piece of metal. Can be used to make metal tools and objects.\n\nShould be heated on a hot enough fire.,
-MetalNugget_AlternateNames[0].Name,Copper Nugget,銅塊
-MetalNugget_AlternateNames[1].Name,Ghost Bronze Nugget,ゴーストブロンズ塊
-MetalNugget_AlternateNames[2].Name,Tin Nugget,スズ塊
-MetalNugget_AlternateNames[3].Name,Tin Bronze Nugget,スズ青銅塊
-MetalNugget_AlternateNames[4].Name,White Bronze Nugget,ホワイトブロンズ塊
-MetalNugget_AlternateNames[10].Name,Iron Nugget,鉄塊
-MetalNugget_AlternateNames[5].Name,Heated Copper Nugget,加熱された銅塊
-MetalNugget_AlternateNames[6].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズ塊
-MetalNugget_AlternateNames[7].Name,Heated Tin Nugget,加熱されたスズ塊
-MetalNugget_AlternateNames[8].Name,Heated Tin Bronze Nugget,加熱されたスズ青銅塊
-MetalNugget_AlternateNames[9].Name,Heated White Bronze Nugget,加熱されたホワイトブロンズ塊
-MetalNugget_AlternateNames[11].Name,Heated Iron Nugget,加熱された鉄塊
+MetalNugget_AlternateNames[0].Name,Copper Nugget,銅の粒
+MetalNugget_AlternateNames[1].Name,Ghost Bronze Nugget,ゴーストブロンズの粒
+MetalNugget_AlternateNames[2].Name,Tin Nugget,スズの粒
+MetalNugget_AlternateNames[3].Name,Tin Bronze Nugget,スズ青銅の粒
+MetalNugget_AlternateNames[4].Name,White Bronze Nugget,ホワイトブロンズの粒
+MetalNugget_AlternateNames[10].Name,Iron Nugget,鉄の粒
+MetalNugget_AlternateNames[5].Name,Heated Copper Nugget,加熱された銅の粒
+MetalNugget_AlternateNames[6].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズの粒
+MetalNugget_AlternateNames[7].Name,Heated Tin Nugget,加熱されたスズの粒
+MetalNugget_AlternateNames[8].Name,Heated Tin Bronze Nugget,加熱されたスズ青銅の粒
+MetalNugget_AlternateNames[9].Name,Heated White Bronze Nugget,加熱されたホワイトブロンズの粒
+MetalNugget_AlternateNames[11].Name,Heated Iron Nugget,加熱された鉄の粒
 CopperNuggetQWE_FuelCapacity.CardStatName,Temperature,温度
 MetalNugget_SpecialDurability1.CardStatName,Strikes,打撃数
 MetalNuggetQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -17837,13 +17837,13 @@ Shape_MetalSpoonBit_AlternateNames[0].Name,Copper Spoon Bit,銅のスプーン�
 Shape_MetalSpoonBit_AlternateNames[1].Name,Ghost Bronze Spoon Bit,ゴーストブロンズのスプーンビット
 Shape_MetalSpoonBit_AlternateNames[2].Name,Tin Spoon Bit,スズのスプーンビット
 Shape_MetalSpoonBit_AlternateNames[3].Name,Tin Bronze Spoon Bit,スズ青銅のスプーンビット
-Shape_MetalSpoonBit_AlternateNames[4].Name,White Bronze Spoon Bit,加熱された銅のスプーンビット
+Shape_MetalSpoonBit_AlternateNames[4].Name,White Bronze Spoon Bit,ホワイトブロンズのスプーンビット
 Shape_MetalSpoonBit_AlternateNames[10].Name,Iron Spoon Bit,
 Shape_MetalSpoonBit_AlternateNames[5].Name,Copper Spoon Bit,銅のスプーンビット
 Shape_MetalSpoonBit_AlternateNames[6].Name,Ghost Bronze Spoon Bit,ゴーストブロンズのスプーンビット
 Shape_MetalSpoonBit_AlternateNames[7].Name,Tin Spoon Bit,スズのスプーンビット
 Shape_MetalSpoonBit_AlternateNames[8].Name,Tin Bronze Spoon Bit,スズ青銅のスプーンビット
-Shape_MetalSpoonBit_AlternateNames[9].Name,White Bronze Spoon Bit,加熱された銅のスプーンビット
+Shape_MetalSpoonBit_AlternateNames[9].Name,White Bronze Spoon Bit,ホワイトブロンズのスプーンビット
 Shape_MetalSpoonBit_AlternateNames[11].Name,Iron Spoon Bit,
 Shape_MetalSpoonBit_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalSpoonBit_Progress.CardStatName,Smelted,精錬済み
@@ -17893,7 +17893,7 @@ TendonQQQ_FuelCapacity.CardStatName,Wetness,水分
 TendonQQQ_FuelCapacity.OnZero.ActionDescription,Tendon dried!,腱が乾燥した！
 TinderLit_CardName,Lit Tinder,火のついた火口
 TinderLit_CardDescription,Drag to a fire to start it.,火に近づけたら点く。
-ToolOrWeapon_FireStrikerWithFlint_Metal_CardName,Iron Striker,火打金
+ToolOrWeapon_FireStrikerWithFlint_Metal_CardName,Iron Striker,火打ち金
 ToolOrWeapon_FireStrikerWithFlint_Metal_CardDescription,A fire starting device. Use it on tinder.,着火具。火口に使用しよう。
 ToolOrWeapon_FireStrikerWithFlint_Metal_SpoilageTime.CardStatName,Beauty,美しさ
 ToolOrWeapon_FireStrikerWithFlint_Metal_FuelCapacity.CardStatName,Temperature,温度
@@ -17906,7 +17906,7 @@ ToolOrWeapon_FireStrikerWithFlint_Metal_SpecialDurability4.CardStatName,Metal Ty
 ToolOrWeapon_FireStrikerWithFlint_Metal_CardInteractions[0].ActionName,Light Tinder,火口に火をつける
 ToolOrWeapon_FireStrikerWithFlint_Metal_CardInteractions[1].ActionName,Light Tinder,火口に火をつける
 ToolOrWeapon_FireStrikerWithFlint_Metal_DismantleActions[0].ActionName,Throw away the Flint,
-ToolOrWeapon_FireStriker_Metal_CardName,Iron Striker,火打金
+ToolOrWeapon_FireStriker_Metal_CardName,Iron Striker,火打ち金
 ToolOrWeapon_FireStriker_Metal_CardDescription,A fire starting device. Needs a piece of flint to work.,着火具。使用するには火打石が必要。
 ToolOrWeapon_FireStriker_Metal_SpoilageTime.CardStatName,Beauty,美しさ
 ToolOrWeapon_FireStriker_Metal_FuelCapacity.CardStatName,Temperature,温度
@@ -18188,22 +18188,22 @@ Pk_5_1_7_WeavingGear_ToolOrWeapon_Needle_Metal_SpecialDurability2.CardStatName,M
 Pk_5_1_7_WeavingGear_ToolOrWeapon_Needle_Metal_SpecialDurability3.CardStatName,Quality,クオリティ
 Pk_5_1_7_WeavingGear_ToolOrWeapon_Needle_Metal_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Pk_5_1_7_WeavingGear_ToolOrWeapon_Needle_Metal_OnStatsChangeActions[0].ActionName,Transform from Starting to Regular,通常状態にする
-Pk_5_1_8_SmithingGear_CopperNugget_CardName,Metal Nugget,金属粒
+Pk_5_1_8_SmithingGear_CopperNugget_CardName,Metal Nugget,金属の粒
 Pk_5_1_8_SmithingGear_CopperNugget_CardDescription,A small piece of metal. Can be used to make metal tools and objects.\n\nCan be heated on any fire.,小さな金属片。金属製の道具や物品を作るために使える。\n\nどんな火でも加熱できる。
-Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[0].Name,Copper Nugget,銅塊
-Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[1].Name,Heated Copper Nugget,加熱された銅塊
-Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[2].Name,Ghost Bronze Nugget,ゴーストブロンズ塊
-Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[3].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズ塊
+Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[0].Name,Copper Nugget,銅の粒
+Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[1].Name,Heated Copper Nugget,加熱された銅の粒
+Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[2].Name,Ghost Bronze Nugget,ゴーストブロンズの粒
+Pk_5_1_8_SmithingGear_CopperNugget_AlternateNames[3].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズの粒
 Pk_5_1_8_SmithingGear_CopperNugget_FuelCapacity.CardStatName,Temperature,温度
 Pk_5_1_8_SmithingGear_CopperNugget_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Pk_5_1_8_SmithingGear_CopperNugget_SpecialDurability3.CardStatName,Quality,クオリティ
 Pk_5_1_8_SmithingGear_CopperNugget_SpecialDurability4.CardStatName,Metal Type,金属の種類
-Pk_5_1_8_SmithingGear_TinNugget_CardName,Metal Nugget,金属粒
+Pk_5_1_8_SmithingGear_TinNugget_CardName,Metal Nugget,金属の粒
 Pk_5_1_8_SmithingGear_TinNugget_CardDescription,A small piece of metal. Can be used to make metal tools and objects.\n\nCan be heated on any fire.,小さな金属片。金属製の道具や物品を作るために使える。\n\nどんな火でも加熱できる。
-Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[0].Name,Copper Nugget,銅塊
-Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[1].Name,Heated Copper Nugget,加熱された銅塊
-Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[2].Name,Ghost Bronze Nugget,ゴーストブロンズ塊
-Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[3].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズ塊
+Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[0].Name,Copper Nugget,銅の粒
+Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[1].Name,Heated Copper Nugget,加熱された銅の粒
+Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[2].Name,Ghost Bronze Nugget,ゴーストブロンズの粒
+Pk_5_1_8_SmithingGear_TinNugget_AlternateNames[3].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズの粒
 Pk_5_1_8_SmithingGear_TinNugget_FuelCapacity.CardStatName,Temperature,温度
 Pk_5_1_8_SmithingGear_TinNugget_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Pk_5_1_8_SmithingGear_TinNugget_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -19763,11 +19763,11 @@ ToolOrWeaponBlunt_ButcheringKnife_Metal_CardInteractions[2].ActionName,Sharpen,�
 ToolOrWeaponBlunt_ButcheringKnife_Metal_DismantleActions[0].ActionName,Dismantle,解体する
 ToolOrWeaponBlunt_Chisel_Metal_CardName,Blunt Metal Chisel,刃こぼれした金属製のみ
 ToolOrWeaponBlunt_Chisel_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[0].Name,Blunt Copper Chisel,再び使うには石で研ぐ必要がある。
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Chisel,刃こぼれした銅ののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[2].Name,Blunt Tin Chisel,刃こぼれしたゴーストブロンズののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[3].Name,Blunt Tin Bronze Chisel,刃こぼれしたスズののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[4].Name,Blunt White Bronze Chisel,刃こぼれしたスズ青銅ののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[0].Name,Blunt Copper Chisel,刃こぼれした銅ののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Chisel,刃こぼれしたゴーストブロンズののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[2].Name,Blunt Tin Chisel,刃こぼれしたスズののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[3].Name,Blunt Tin Bronze Chisel,刃こぼれしたスズ青銅ののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[4].Name,Blunt White Bronze Chisel,刃こぼれしたホワイトブロンズののみ
 ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[5].Name,Blunt Iron Chisel,
 ToolOrWeaponBlunt_Chisel_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_Chisel_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -20343,12 +20343,12 @@ WoodenPlate_Unfinished_CardName,Unfinished Wood Plate,未完成の木の皿
 WoodenPlate_Unfinished_CardDescription,A work in progress. Should continue working on it with a knife.,まだ未完成。ナイフで仕上げた方がいい。
 WoodenPlate_Unfinished_Progress.OnFull.ActionName,Finished!,終わった！
 WoodenPlate_Unfinished_CardInteractions[0].ActionName,Carve,彫る
-MetalNuggetTraderTin_CardName,Metal Nugget,金属粒
+MetalNuggetTraderTin_CardName,Metal Nugget,金属の粒
 MetalNuggetTraderTin_CardDescription,A small piece of metal. Can be used to make metal tools and objects.\n\nCan be heated on any fire.,小さな金属片。金属製の道具や物品を作るために使える。\n\nどんな火でも加熱できる。
-MetalNuggetTraderTin_AlternateNames[0].Name,Copper Nugget,銅塊
-MetalNuggetTraderTin_AlternateNames[1].Name,Heated Copper Nugget,加熱された銅塊
-MetalNuggetTraderTin_AlternateNames[2].Name,Ghost Bronze Nugget,ゴーストブロンズ塊
-MetalNuggetTraderTin_AlternateNames[3].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズ塊
+MetalNuggetTraderTin_AlternateNames[0].Name,Copper Nugget,銅の粒
+MetalNuggetTraderTin_AlternateNames[1].Name,Heated Copper Nugget,加熱された銅の粒
+MetalNuggetTraderTin_AlternateNames[2].Name,Ghost Bronze Nugget,ゴーストブロンズの粒
+MetalNuggetTraderTin_AlternateNames[3].Name,Heated Ghost Bronze Nugget,加熱されたゴーストブロンズの粒
 MetalNuggetTraderTin_FuelCapacity.CardStatName,Temperature,温度
 MetalNuggetTraderTin_SpecialDurability2.CardStatName,Metal Quality,金属の質
 MetalNuggetTraderTin_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -21765,7 +21765,7 @@ LQ_StewWater_Progress.CardStatName,Thickness,濃厚さ
 LQ_StewWater_SpecialDurability1.CardStatName,Calories,カロリー
 LQ_StewWater_SpecialDurability2.CardStatName,Quality,クオリティ
 LQ_StewWater_SpecialDurability3.CardStatName,Proteins,タンパク質
-LQ_StewWater_SpecialDurability4.CardStatName,Iron,鉄
+LQ_StewWater_SpecialDurability4.CardStatName,Iron,鉄分
 LQ_StewWater_CardInteractions[0].ActionName,Brew Firebrew,妖精ポーションを作る
 LQ_StewWater_CardInteractions[0].RequiredReceivingDurabilities.SpecificFailMessages[0].Message,The mixture is too thick...,濃度が高すぎる・・・
 LQ_StewWater_CardInteractions[0].RequiredReceivingDurabilities.SpecificFailMessages[1].Message,Not hot enough...,もっと温めないと・・・
@@ -21835,7 +21835,7 @@ LQ_StewWater_CardInteractions[33].RequiredReceivingDurabilities.SpecificFailMess
 LQ_StewWater_CardInteractions[29].ActionName,Add Frostleaf,フロストリーフを入れる
 LQ_StewWater_CardInteractions[29].RequiredReceivingDurabilities.SpecificFailMessages[0].Message,The mixture is too thick...,濃度が高すぎる・・・
 LQ_StewWater_CardInteractions[29].RequiredReceivingDurabilities.SpecificFailMessages[1].Message,Not hot enough...,もっと温めないと・・・
-LQ_StewWater_CardInteractions[21].ActionName,Add Juniper Berries,焼いたファイヤールートを入れる
+LQ_StewWater_CardInteractions[21].ActionName,Add Juniper Berries,ジュニパーベリーを入れる
 LQ_StewWater_CardInteractions[21].RequiredReceivingDurabilities.SpecificFailMessages[0].Message,The mixture is too thick...,濃度が高すぎる・・・
 LQ_StewWater_CardInteractions[21].RequiredReceivingDurabilities.SpecificFailMessages[1].Message,Not hot enough...,もっと温めないと・・・
 LQ_StewWater_CardInteractions[49].ActionName,Add Tiny Mammal,
@@ -23623,7 +23623,7 @@ Pk_5_19_Everdry_PerkDescription,It never rains.,雨が降らない。
 Pk_5_1_RusticClothing_PerkName,Rustic Clothing,粗末な服
 Pk_5_1_RusticClothing_PerkDescription,"Start the game with Leather Trousers, Leather Tunic, Leather Shoes and a Reed Coat.",革のズボン、革のチュニック、革の靴、ヨシのコートを持った状態でゲームを開始する。
 Pk_5_2_SurvivalGear_PerkName,Survival Gear,サバイバル装備
-Pk_5_2_SurvivalGear_PerkDescription,"Start the game with Waterskin, Leather Bag, Flint Knife, Flint Axe, Iron Striker, Wood Shavings and three Hardtacks.",水筒、革の袋、火打石のナイフ、火打石の斧、火打金、木くず、乾パン3つを持った状態でゲームを開始する。
+Pk_5_2_SurvivalGear_PerkDescription,"Start the game with Waterskin, Leather Bag, Flint Knife, Flint Axe, Iron Striker, Wood Shavings and three Hardtacks.",水筒、革の袋、火打石のナイフ、火打石の斧、火打ち金、木くず、乾パン3つを持った状態でゲームを開始する。
 Pk_5_3_HuntingGear_PerkName,Hunting Gear,ハンティング装備
 Pk_5_3_HuntingGear_PerkDescription,"Start the game with Simple Bow, three Flint Arrows, Quiver and a Flint Spear.",簡単な弓、火打石の矢3本、矢筒、火打石の槍を持った状態でゲームを開始する。
 Pk_5_4_FarmingGear_PerkName,Farming Gear,農業装備
@@ -23635,7 +23635,7 @@ Pk_5_1_6_ScribeGear_PerkDescription,"Start the game with Map, 6 Parchments, Jar 
 Pk_5_1_7_WeavingGear_PerkName,Weaving Gear,織物装備
 Pk_5_1_7_WeavingGear_PerkDescription,"Start the game with Spindle, Hackle, 3 Copper Needles, Leather Gloves and 8 Flax Seeds.",紡錘器、櫛、銅の針3本、革の手袋、亜麻の種8つを持った状態でゲームを開始する。
 Pk_5_1_8_SmithingGear_PerkName,Smithing Gear,鍛冶装備
-Pk_5_1_8_SmithingGear_PerkDescription,"Start the game with Forge Hammer, 6 Copper Nuggets and 3 Tin Nuggets",鍛冶ハンマー、銅の塊6つ、スズの塊3つを持った状態でゲームを開始する。
+Pk_5_1_8_SmithingGear_PerkDescription,"Start the game with Forge Hammer, 6 Copper Nuggets and 3 Tin Nuggets",鍛冶ハンマー、銅の粒6つ、スズの粒3つを持った状態でゲームを開始する。
 Pk_5_20_Wetlands_PerkName,Wetlands,湿地
 Pk_5_20_Wetlands_PerkDescription,It rains a lot more.,雨がよく降る。
 Pk_5_21_Drylands_PerkName,Drylands,乾燥地
@@ -26574,10 +26574,10 @@ Hydration_Statuses[4].PreventingActionMessage,Too thirsty to perform this action
 Hydration_Statuses[5].GameName,Dead of Thirst,渇死
 Hydration_Statuses[5].Description,You died of dehydration.,脱水症状で死んでしまった。
 Hydration_Statuses[5].PreventingActionMessage,Too thirsty to perform this action.,喉が渇きすぎてこのアクションは起こせない。
-IronQQQ_GameName,Iron,鉄
+IronQQQ_GameName,Iron,鉄分
 IronQQQ_Description,"Helps your immune system, mood and focus. Can be gained by eating meat and some plants (like nettle or rye).",免疫、気分、集中力を助ける。肉や一部の植物（イラクサやライ麦など）を食べることで得られる。
 IronQQQ_Statuses[0].GameName,Low Iron,鉄分不足
-Iron_StomachQQQ_GameName,Iron,鉄
+Iron_StomachQQQ_GameName,Iron,鉄分
 Iron_StomachQQQ_Description,Food here will be gradually transferred into iron. Try not to vomit while there's food in your stomach.,ここにある食物は徐々に鉄分へ変換される。胃に食べ物が残っている間は吐かないように。
 Iron_StomachQQQ_Statuses[0].GameName,Digestion,消化
 Iron_StomachQQQ_Statuses[1].GameName,Digestion,消化
@@ -27264,7 +27264,7 @@ GpTag_Cloth_TabName,Cloth,布
 GpTag_Containers_TabName,Containers,容器
 GpTag_CookedFish_TabName,Cooked Fish,焼き魚
 GpTag_CookedRodent_TabName,Cooked Rodent,焼いたネズミ
-GpTag_CopperNuggetQWE_TabName,Copper Nugget,銅塊
+GpTag_CopperNuggetQWE_TabName,Copper Nugget,銅の粒
 GpTag_CuttingTool_TabName,Cutting Tool,切るツール
 GpTag_DeerFavorite_TabName,Deer Favorite,鹿の好物
 GpTag_DiggingTool_TabName,Digging Tool,掘削道具
@@ -27287,7 +27287,7 @@ GpTag_FurCuredOrLeatherSmall_TabName,Small Pelt,毛皮（小）
 GpTag_FurCuredOrLeatherVeryLarge_TabName,Very Large Pelt,毛皮（特大）
 GpTag_FurPelts_TabName,Fur pelts,ペルト
 GpTag_Garlic_TabName,Garlic,ニンニク
-GpTag_GhostBronzeNuggetQWE_TabName,Ghost Bronze Nugget,ゴーストブロンズ塊
+GpTag_GhostBronzeNuggetQWE_TabName,Ghost Bronze Nugget,ゴーストブロンズの粒
 GpTag_Grain_TabName,Grain,穀物
 GpTag_GreaseDough_TabName,Grease Dough,
 GpTag_GrindingTool_TabName,Grinding Tool,研磨道具
@@ -27297,7 +27297,7 @@ GpTag_HammeringToolSoft_TabName,Soft Hammering Tool,軟質打撃工具
 GpTag_HareFavorite_TabName,Hare Favorite,ノウサギのお気に入り
 GpTag_Heart_TabName,Heart,心臓
 GpTag_HeatedIronBar_TabName,Heated Iron Bar,
-GpTag_HeatedMetalNuggetQWE_TabName,Heated Metal Nugget,加熱された金属塊
+GpTag_HeatedMetalNuggetQWE_TabName,Heated Metal Nugget,加熱された金属の粒
 GpTag_HeatherFlowers_TabName,Heather Flowers,ヒースの花
 GpTag_Hoe_TabName,Hoe,クワ
 GpTag_Hook_TabName,Hook,釣り針
@@ -27316,7 +27316,7 @@ GpTag_Leech_TabName,Leech,ヒル
 GpTag_Log_TabName,Log,丸太
 GpTag_LogPiece_TabName,Log Piece,丸太の一部
 GpTag_Meat_TabName,Meat,肉
-GpTag_MetalNuggetQWE_TabName,Metal Nugget,金属粒
+GpTag_MetalNuggetQWE_TabName,Metal Nugget,金属の粒
 GpTag_MetalWire_TabName,Metal Wire,金属のワイヤー
 GpTag_MiningTools_TabName,Mining Tool,
 GpTag_Myrtle_TabName,Myrtle,
@@ -27343,8 +27343,8 @@ GpTag_SpiritMushroom_TabName,Spirit Mushroom,精霊キノコ
 GpTag_Sweetener_TabName,Sweetener,甘味料
 GpTag_SweetWater_TabName,Sweet Water,甘い水
 GpTag_Temper_TabName,Temper,骨材
-GpTag_TinBronzeNugget_TabName,Tin Bronze Nugget,スズ青銅塊
-GpTag_TinNugget_TabName,Tin Nugget,スズ塊
+GpTag_TinBronzeNugget_TabName,Tin Bronze Nugget,スズ青銅の粒
+GpTag_TinNugget_TabName,Tin Nugget,スズの粒
 GpTag_Vase_TabName,Vase,壺
 GpTag_VoidFavoriteQWE_TabName,Void Favorite,虚無のお気に入り
 GpTag_WaterAny_TabName,Water,水
@@ -27355,7 +27355,7 @@ GpTag_WaterFresh_TabName,Fresh Water,綺麗な水
 GpTag_WaterproofingAgent_TabName,Waterproofing Agent,防水剤
 GpTag_WaterShower_TabName,Showering Water,シャワーの水
 GpTag_WaxFat_TabName,Wax / Fat,ワックス／脂肪
-GpTag_WhiteBronzeNugget_TabName,White Bronze Nugget,ホワイトブロンズ塊
+GpTag_WhiteBronzeNugget_TabName,White Bronze Nugget,ホワイトブロンズの粒
 GpTag_WillowBark_TabName,Willow Bark,ヤナギの樹皮
 GpTag_WitchstoneDust_TabName,Witchstone Dust,ウィッチストーン粉末
 GpTag_Wolfsbane_TabName,Wolfsbane,トリカブト
@@ -27415,7 +27415,7 @@ tag_WolfPackDomesticPrey_InGameName,tag_WolfPackDomesticPreyDangerous,
 tag_WolfPackDomesticPreyDangerous_InGameName,tag_WolfPackDomesticPreyDangerous,
 tag_Arrows_InGameName,Arrows,矢
 tag_FightEvent_InGameName,Fight Event,戦闘
-tag_AppleweedDerivate_InGameName,Appleweed Derivate,食べさせる
+tag_AppleweedDerivate_InGameName,Appleweed Derivate,アップルウィード誘導体
 tag_Bakeable_InGameName,Bakeable,焼ける
 tag_BoarSpiritUrgeReducer_InGameName,Mushroom or Root,キノコかルート
 tag_Boilable_InGameName,Boilable,茹でられる
@@ -27445,7 +27445,7 @@ tag_FoodSavoury_InGameName,Savoury,美味しい
 tag_FoodSoft_InGameName,Soft Food,
 tag_FoodStarchy_InGameName,Starchy,
 tag_FoodSweet_InGameName,Sweet,甘味
-tag_FrostleafDerivate_InGameName,Frost Leaf Derivate,食べさせる
+tag_FrostleafDerivate_InGameName,Frost Leaf Derivate,フロストリーフ誘導体
 tag_Heatable_InGameName,Heatable,熱しても良い
 tag_HumanDrink_InGameName,Human Drink,
 tag_HumanFood_InGameName,Human Food,人間の食べ物
