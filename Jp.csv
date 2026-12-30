@@ -937,7 +937,7 @@ TraderTalk_Request Hub_Line,The trader listens attentively.,商人は注意深�
 TraderTalk_Request Hub_PossibleAnswers[0].Answer,Change the subject,話題を変える
 TraderTalk_Request Hub_PossibleAnswers[8].Answer,Request a Partner,
 TraderTalk_Request Hub_PossibleAnswers[1].Answer,Request Food,食料を要求する
-TraderTalk_Request Hub_PossibleAnswers[3].Answer,Request a Metal Knife,金属ナイフを要求する
+TraderTalk_Request Hub_PossibleAnswers[3].Answer,Request a Metal Knife,金属製のナイフを要求する
 TraderTalk_Request Hub_PossibleAnswers[4].Answer,Request a Fire Striker,火打ち金を要求する
 TraderTalk_Request Hub_PossibleAnswers[5].Answer,Request a Mortar and Pestle,乳鉢と乳棒を要求する
 TraderTalk_Request Hub_PossibleAnswers[6].Answer,Request Tin,スズを要求する
@@ -2080,9 +2080,9 @@ Bp_Cabin_CardName,Cabin,小屋
 Bp_Cabin_UnlockConditionsDesc,Rustic Table Needed,シンプルなテーブルが必要
 Bp_Cabin_BpDutySetup.DutyName,Build Cabin,
 Bp_Cabin_BpDutySetup.DutySummary,Bulding a cabin.,
-Bp_Cast_BlankArrowBroadheadQQQ_CardName,Cast Broadhead Arrows,鋳造の幅広の矢
+Bp_Cast_BlankArrowBroadheadQQQ_CardName,Cast Broadhead Arrows,鋳造された幅広矢
 Bp_Cast_BlankArrowBroadheadQQQ_CardDescription,Metal arrow heads.,金属製の鏃。
-Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutyName,Cast Broadhead Arrows,鋳造の幅広の矢
+Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutyName,Cast Broadhead Arrows,鋳造された幅広矢
 Bp_Cast_BlankArrowBroadhead_BpDutySetup.DutySummary,Casting broadhead arrows.,
 Bp_Cast_BlankArrowHeadsQWE_CardName,Cast Arrow Heads,鋳造された鏃
 Bp_Cast_BlankArrowHeadsQWE_CardDescription,Metal arrow heads.,金属製の鏃。
@@ -2092,57 +2092,57 @@ Bp_BlankAxeHeadCastQWE_CardName,Cast Axe Head,鋳造された斧頭
 Bp_BlankAxeHeadCastQWE_CardDescription,A metal axe head.,金属製の斧頭。
 Bp_Cast_BlankAxeHead_BpDutySetup.DutyName,Cast Axe Head,鋳造された斧頭
 Bp_Cast_BlankAxeHead_BpDutySetup.DutySummary,Casting an axe head.,
-Bp_Cast_BlankButcheringKnifeBlade_CardName,Cast Butchering Knife Blade,鋳造解体用ナイフの刃
-Bp_Cast_BlankButcheringKnifeBlade_CardDescription,A metal butchering knife blade.,金属製の解体包丁の刃。
-Bp_Cast_BlankButcheringKnifeBlade_BpDutySetup.DutyName,Cast Butchering Knife Blade,鋳造解体用ナイフの刃
+Bp_Cast_BlankButcheringKnifeBlade_CardName,Cast Butchering Knife Blade,鋳造された解体ナイフの刃
+Bp_Cast_BlankButcheringKnifeBlade_CardDescription,A metal butchering knife blade.,金属製の解体ナイフの刃。
+Bp_Cast_BlankButcheringKnifeBlade_BpDutySetup.DutyName,Cast Butchering Knife Blade,鋳造された解体ナイフの刃
 Bp_Cast_BlankButcheringKnifeBlade_BpDutySetup.DutySummary,Casting a butchering knife blade.,
-Bp_Cast_BlankChiselBlade_CardName,Cast Chisel Blade,鋳造されたのみ刃
+Bp_Cast_BlankChiselBlade_CardName,Cast Chisel Blade,鋳造されたのみの刃
 Bp_Cast_BlankChiselBlade_CardDescription,A metal chisel blade.,金属製ののみの刃。
-Bp_Cast_BlankChiselBlade_BpDutySetup.DutyName,Cast Chisel Blade,鋳造されたのみ刃
+Bp_Cast_BlankChiselBlade_BpDutySetup.DutyName,Cast Chisel Blade,鋳造されたのみの刃
 Bp_Cast_BlankChiselBlade_BpDutySetup.DutySummary,Casting a chisel blade.,
-Bp_Cast_BlankDrawknifeBlade_CardName,Cast Drawknife Blade,鋳造ドローナイフの刃
+Bp_Cast_BlankDrawknifeBlade_CardName,Cast Drawknife Blade,鋳造されたドローナイフの刃
 Bp_Cast_BlankDrawknifeBlade_CardDescription,A metal drawknife blade.,金属製のドローナイフの刃。
-Bp_Cast_BlankDrawknifeBlade_BpDutySetup.DutyName,Cast Drawknife Blade,鋳造ドローナイフの刃
+Bp_Cast_BlankDrawknifeBlade_BpDutySetup.DutyName,Cast Drawknife Blade,鋳造されたドローナイフの刃
 Bp_Cast_BlankDrawknifeBlade_BpDutySetup.DutySummary,Casting a drawknife blade.,
 Bp_Cast_BlankHoeHead_CardName,Cast Hoe Head,鋳造されたクワの刃
 Bp_Cast_BlankHoeHead_CardDescription,A metal hoe head.,金属製のクワの刃
 Bp_Cast_BlankHoeHead_BpDutySetup.DutyName,Cast Hoe Head,鋳造されたクワの刃
 Bp_Cast_BlankHoeHead_BpDutySetup.DutySummary,Casting a hoe head.,
-Bp_Cast_BlankHuntingSpearHeadQQQ_CardName,Cast Hunting Spearhead,鋳造狩猟用槍先
-Bp_Cast_BlankHuntingSpearHeadQQQ_CardDescription,A metal spearhead.,金属製の槍先。
+Bp_Cast_BlankHuntingSpearHeadQQQ_CardName,Cast Hunting Spearhead,鋳造された狩猟槍の穂先
+Bp_Cast_BlankHuntingSpearHeadQQQ_CardDescription,A metal spearhead.,金属製の槍の穂先。
 Bp_Cast_BlankHuntingSpearHead_BpDutySetup.DutyName,Cast Hunting Spear Head,
 Bp_Cast_BlankHuntingSpearHead_BpDutySetup.DutySummary,Casting a hunting spear head.,
-Bp_Cast_BlankKnifeBladeQWE_CardName,Cast Knife Blade,鋳造されたナイフ刃
-Bp_Cast_BlankKnifeBladeQWE_CardDescription,A metal knife blade.,金属製のナイフ刃。
-Bp_Cast_BlankKnifeBlade_BpDutySetup.DutyName,Cast Knife Blade,鋳造されたナイフ刃
+Bp_Cast_BlankKnifeBladeQWE_CardName,Cast Knife Blade,鋳造されたナイフの刃
+Bp_Cast_BlankKnifeBladeQWE_CardDescription,A metal knife blade.,金属製のナイフの刃。
+Bp_Cast_BlankKnifeBlade_BpDutySetup.DutyName,Cast Knife Blade,鋳造されたナイフの刃
 Bp_Cast_BlankKnifeBlade_BpDutySetup.DutySummary,Casting a knife blade.,
-Bp_Cast_BlankMeatHook_CardName,Cast Meat Hook,鋳造の肉吊りフック
-Bp_Cast_BlankMeatHook_CardDescription,A metal meat hook.,金属製の肉のフック。
-Bp_Cast_BlankMeatHook_BpDutySetup.DutyName,Cast Meat Hook,鋳造の肉吊りフック
+Bp_Cast_BlankMeatHook_CardName,Cast Meat Hook,鋳造された肉吊りフック
+Bp_Cast_BlankMeatHook_CardDescription,A metal meat hook.,金属製の肉吊りフック。
+Bp_Cast_BlankMeatHook_BpDutySetup.DutyName,Cast Meat Hook,鋳造された肉吊りフック
 Bp_Cast_BlankMeatHook_BpDutySetup.DutySummary,Casting a meat hook.,
-Bp_Cast_BlankScytheBlade_CardName,Cast Scythe Blade,鋳造された大鎌刃
-Bp_Cast_BlankScytheBlade_CardDescription,A metal scythe blade.,金属製の大鎌刃
-Bp_Cast_BlankScytheBlade_BpDutySetup.DutyName,Cast Scythe Blade,鋳造された大鎌刃
+Bp_Cast_BlankScytheBlade_CardName,Cast Scythe Blade,鋳造された大鎌の刃
+Bp_Cast_BlankScytheBlade_CardDescription,A metal scythe blade.,金属製の大鎌の刃
+Bp_Cast_BlankScytheBlade_BpDutySetup.DutyName,Cast Scythe Blade,鋳造された大鎌の刃
 Bp_Cast_BlankScytheBlade_BpDutySetup.DutySummary,Casting a scythe blade.,
-Bp_Cast_BlankShovelHeadQWE_CardName,Cast Shovel Head,鋳造されたシャベル頭
-Bp_Cast_BlankShovelHeadQWE_CardDescription,A metal shovel head.,金属製のシャベル頭。
-Bp_Cast_BlankShovelHead_BpDutySetup.DutyName,Cast Shovel Head,鋳造されたシャベル頭
+Bp_Cast_BlankShovelHeadQWE_CardName,Cast Shovel Head,鋳造されたシャベルの刃
+Bp_Cast_BlankShovelHeadQWE_CardDescription,A metal shovel head.,金属製のシャベルの刃。
+Bp_Cast_BlankShovelHead_BpDutySetup.DutyName,Cast Shovel Head,鋳造されたシャベルの刃
 Bp_Cast_BlankShovelHead_BpDutySetup.DutySummary,Casting a shovel head.,
-Bp_Cast_BlankSickleBlade_CardName,Cast Sickle Blade,鋳造された鎌刃
-Bp_Cast_BlankSickleBlade_CardDescription,A metal sickle blade.,金属製の鎌刃
-Bp_Cast_BlankSickleBlade_BpDutySetup.DutyName,Cast Sickle Blade,鋳造された鎌刃
+Bp_Cast_BlankSickleBlade_CardName,Cast Sickle Blade,鋳造された鎌の刃
+Bp_Cast_BlankSickleBlade_CardDescription,A metal sickle blade.,金属製の鎌の刃
+Bp_Cast_BlankSickleBlade_BpDutySetup.DutyName,Cast Sickle Blade,鋳造された鎌の刃
 Bp_Cast_BlankSickleBlade_BpDutySetup.DutySummary,Casting a sickle blade.,
-Bp_Cast_BlankSkinningKnifeBlade_CardName,Cast Skinning Knife Blade,鋳造皮剥ぎナイフの刃
+Bp_Cast_BlankSkinningKnifeBlade_CardName,Cast Skinning Knife Blade,鋳造された皮剥ぎナイフの刃
 Bp_Cast_BlankSkinningKnifeBlade_CardDescription,A metal skinning knife blade.,金属製の皮剥ぎナイフの刃。
-Bp_Cast_BlankSkinningKnifeBlade_BpDutySetup.DutyName,Cast Skinning Knife Blade,鋳造皮剥ぎナイフの刃
+Bp_Cast_BlankSkinningKnifeBlade_BpDutySetup.DutyName,Cast Skinning Knife Blade,鋳造された皮剥ぎナイフの刃
 Bp_Cast_BlankSkinningKnifeBlade_BpDutySetup.DutySummary,Casting a skinning knife blade.,
-Bp_Cast_BlankSpearHeadQWE_CardName,Cast Spear Head,鋳造された槍先
-Bp_Cast_BlankSpearHeadQWE_CardDescription,A metal spear head.,金属製の槍先。
-Bp_Cast_BlankSpearHead_BpDutySetup.DutyName,Cast Spear Head,鋳造された槍先
+Bp_Cast_BlankSpearHeadQWE_CardName,Cast Spear Head,鋳造された槍の穂先
+Bp_Cast_BlankSpearHeadQWE_CardDescription,A metal spear head.,金属製の槍の穂先。
+Bp_Cast_BlankSpearHead_BpDutySetup.DutyName,Cast Spear Head,鋳造された槍の穂先
 Bp_Cast_BlankSpearHead_BpDutySetup.DutySummary,Casting a spear head.,
-Bp_Cast_BlankSpoonBit_CardName,Cast Spoon Bit,鋳造スプーンビット
+Bp_Cast_BlankSpoonBit_CardName,Cast Spoon Bit,鋳造されたスプーンビット
 Bp_Cast_BlankSpoonBit_CardDescription,A metal spoon bit.,金属製のスプーンビット。
-Bp_Cast_BlankSpoonBit_BpDutySetup.DutyName,Cast Spoon Bit,鋳造スプーンビット
+Bp_Cast_BlankSpoonBit_BpDutySetup.DutyName,Cast Spoon Bit,鋳造されたスプーンビット
 Bp_Cast_BlankSpoonBit_BpDutySetup.DutySummary,Casting a spoon bit.,
 Bp_Cellar_CardName,Cellar,セラー
 Bp_Cellar_CardDescription,"An underground room, food stored here will last longer.",地下の部屋。ここに入れた食べ物は長持ちする。
@@ -2260,7 +2260,7 @@ Bp_SaddleQuern_CardDescription,A stone basin for crushing things into powder mor
 Bp_SaddleQuern_UnlockConditionsDesc,Millable Item Needed,製粉可能なアイテムが必要
 Bp_SaddleQuern_BpDutySetup.DutyName,Craft Saddle Quern,
 Bp_SaddleQuern_BpDutySetup.DutySummary,Crafting a Saddle Quern.,
-Bp_Smithed_BlankArrowBroadheadQQQ__CardName,Forged Broadhead Arrow,鍛造の幅広の矢
+Bp_Smithed_BlankArrowBroadheadQQQ__CardName,Forged Broadhead Arrow,鍛造された幅広矢
 Bp_Smithed_BlankArrowBroadheadQQQ__CardDescription,A metal arrow head.,金属製の鏃。
 Bp_Smithed_BlankArrowBroadhead_BpDutySetup.DutyName,Smith Broadhead Arrow,
 Bp_Smithed_BlankArrowBroadhead_BpDutySetup.DutySummary,Smithing a broadhead arrow.,
@@ -2272,19 +2272,19 @@ Bp_BlankAxeHeadSmithedQWE_CardName,Forged Axe Head,鍛造された斧頭
 Bp_BlankAxeHeadSmithedQWE_CardDescription,A metal axe head.,金属製の斧頭。
 Bp_Smithed_BlankAxeHead_BpDutySetup.DutyName,Smith Axe Head,
 Bp_Smithed_BlankAxeHead_BpDutySetup.DutySummary,Smithing an axe head.,
-Bp_CopperBladeQWE_CardName,Forged Knife Blade,鍛造されたナイフ刃
-Bp_CopperBladeQWE_CardDescription,A metal knife blade.,金属製のナイフ刃。
+Bp_CopperBladeQWE_CardName,Forged Knife Blade,鍛造されたナイフの刃
+Bp_CopperBladeQWE_CardDescription,A metal knife blade.,金属製のナイフの刃。
 Bp_Smithed_BlankBlade_BpDutySetup.DutyName,Smith Blade,
 Bp_Smithed_BlankBlade_BpDutySetup.DutySummary,Smithing a blade.,
-Bp_Smithed_BlankButcheringKnifeBlade_CardName,Forged Butchering Knife Blade,鍛造解体用ナイフ の刃
-Bp_Smithed_BlankButcheringKnifeBlade_CardDescription,A metal butchering knife blade.,金属製の解体包丁の刃。
+Bp_Smithed_BlankButcheringKnifeBlade_CardName,Forged Butchering Knife Blade,鍛造された解体ナイフの刃
+Bp_Smithed_BlankButcheringKnifeBlade_CardDescription,A metal butchering knife blade.,金属製の解体ナイフの刃。
 Bp_Smithed_BlankButcheringKnifeBlade_BpDutySetup.DutyName,Smith Butchering Knife Blade,
 Bp_Smithed_BlankButcheringKnifeBlade_BpDutySetup.DutySummary,Smithing a butchering knife blade.,
-Bp_Smithed_BlankChiselBlade_CardName,Forged Chisel Blade,鍛造のみ刃
+Bp_Smithed_BlankChiselBlade_CardName,Forged Chisel Blade,鍛造されたのみの刃
 Bp_Smithed_BlankChiselBlade_CardDescription,A metal chisel blade.,金属製ののみの刃。
 Bp_Smithed_BlankChiselBlade_BpDutySetup.DutyName,Smith Chisel Blade,
 Bp_Smithed_BlankChiselBlade_BpDutySetup.DutySummary,Smithing a chisel blade.,
-Bp_Smithed_BlankDrawknifeBlade_CardName,Forged Drawknife Blade,鍛造ドローナイフ刃
+Bp_Smithed_BlankDrawknifeBlade_CardName,Forged Drawknife Blade,鍛造されたドローナイフの刃
 Bp_Smithed_BlankDrawknifeBlade_CardDescription,A metal drawknife blade.,金属製のドローナイフの刃。
 Bp_Smithed_BlankDrawknifeBlade_BpDutySetup.DutyName,Smith Drawknife Blade,
 Bp_Smithed_BlankDrawknifeBlade_BpDutySetup.DutySummary,Smithing a drawknife blade.,
@@ -2305,12 +2305,12 @@ Bp_Smithed_BlankHoeHead_CardName,Forged Hoe Head,鍛造されたクワの刃
 Bp_Smithed_BlankHoeHead_CardDescription,A metal hoe head.,金属製のクワの刃
 Bp_Smithed_BlankHoeHead_BpDutySetup.DutyName,Smith Hoe Head,
 Bp_Smithed_BlankHoeHead_BpDutySetup.DutySummary,Smithing a hoe head.,
-Bp_Smithed_BlankHuntingSpearHeadQQQ_CardName,Forged Hunting Spearhead,鍛造狩猟用槍先
-Bp_Smithed_BlankHuntingSpearHeadQQQ_CardDescription,A metal spear head.,金属製の槍先。
+Bp_Smithed_BlankHuntingSpearHeadQQQ_CardName,Forged Hunting Spearhead,鍛造された狩猟槍の穂先
+Bp_Smithed_BlankHuntingSpearHeadQQQ_CardDescription,A metal spear head.,金属製の槍の穂先。
 Bp_Smithed_BlankHuntingSpearHead_BpDutySetup.DutyName,Smith Hunting Spear Head,
 Bp_Smithed_BlankHuntingSpearHead_BpDutySetup.DutySummary,Smithing a hunting spear head.,
-Bp_Smithed_BlankMeatHook_CardName,Forged Meat Hook,鍛造肉吊りフック
-Bp_Smithed_BlankMeatHook_CardDescription,A metal meat hook.,金属製の肉のフック。
+Bp_Smithed_BlankMeatHook_CardName,Forged Meat Hook,鍛造された肉吊りフック
+Bp_Smithed_BlankMeatHook_CardDescription,A metal meat hook.,金属製の肉吊りフック。
 Bp_Smithed_BlankMeatHook_BpDutySetup.DutyName,Smith Meat Hook,
 Bp_Smithed_BlankMeatHook_BpDutySetup.DutySummary,Smithing a meat hook.,
 Bp_Smithed_BlankPickaxeHead_CardName,Forged Pickaxe Head,
@@ -2321,27 +2321,27 @@ Bp_Smithed_BlankRynd_CardName,Forged Rynd,
 Bp_Smithed_BlankRynd_CardDescription,A metal rynd.,
 Bp_Smithed_BlankRynd_BpDutySetup.DutyName,Smith Rynd,
 Bp_Smithed_BlankRynd_BpDutySetup.DutySummary,Smithing a rynd.,
-Bp_Smithed_BlankScytheBlade_CardName,Forged Scythe Blade,鍛造された大鎌刃
-Bp_Smithed_BlankScytheBlade_CardDescription,A metal scythe blade.,金属製の大鎌刃
+Bp_Smithed_BlankScytheBlade_CardName,Forged Scythe Blade,鍛造された大鎌の刃
+Bp_Smithed_BlankScytheBlade_CardDescription,A metal scythe blade.,金属製の大鎌の刃
 Bp_Smithed_BlankScytheBlade_BpDutySetup.DutyName,Smith Scythe Blade,
 Bp_Smithed_BlankScytheBlade_BpDutySetup.DutySummary,Smithing a scythe blade.,
-Bp_Smithed_BlankShovelHeadQWE_CardName,Forged Shovel Head,鍛造されたシャベル頭
-Bp_Smithed_BlankShovelHeadQWE_CardDescription,A metal shovel head.,金属製のシャベル頭。
+Bp_Smithed_BlankShovelHeadQWE_CardName,Forged Shovel Head,鍛造されたシャベルの刃
+Bp_Smithed_BlankShovelHeadQWE_CardDescription,A metal shovel head.,金属製のシャベルの刃。
 Bp_Smithed_BlankShovelHead_BpDutySetup.DutyName,Smith Shovel Head,
 Bp_Smithed_BlankShovelHead_BpDutySetup.DutySummary,Smithing a shovel head.,
-Bp_Smithed_BlankSickleBlade_CardName,Forged Sickle Blade,鍛造された鎌刃
-Bp_Smithed_BlankSickleBlade_CardDescription,A metal sickle blade.,金属製の鎌刃
+Bp_Smithed_BlankSickleBlade_CardName,Forged Sickle Blade,鍛造された鎌の刃
+Bp_Smithed_BlankSickleBlade_CardDescription,A metal sickle blade.,金属製の鎌の刃
 Bp_Smithed_BlankSickleBlade_BpDutySetup.DutyName,Smith Sickle Blade,
 Bp_Smithed_BlankSickleBlade_BpDutySetup.DutySummary,Smithing a sickle blade.,
-Bp_Smithed_BlankSkinningKnifeBlade_CardName,Forged Skinning Knife Blade,鍛造皮剥ぎナイフの刃
+Bp_Smithed_BlankSkinningKnifeBlade_CardName,Forged Skinning Knife Blade,鍛造された皮剥ぎナイフの刃
 Bp_Smithed_BlankSkinningKnifeBlade_CardDescription,A metal skinning knife blade.,金属製の皮剥ぎナイフの刃。
 Bp_Smithed_BlankSkinningKnifeBlade_BpDutySetup.DutyName,Smith Skinning Knife Blade,
 Bp_Smithed_BlankSkinningKnifeBlade_BpDutySetup.DutySummary,Smithing a skinning knife blade.,
-Bp_CopperSpearHeadQWE_CardName,Forged Spear Head,鍛造された槍先
-Bp_CopperSpearHeadQWE_CardDescription,A metal spear head.,金属製の槍先。
+Bp_CopperSpearHeadQWE_CardName,Forged Spear Head,鍛造された槍の穂先
+Bp_CopperSpearHeadQWE_CardDescription,A metal spear head.,金属製の槍の穂先。
 Bp_Smithed_BlankSpearHead_BpDutySetup.DutyName,Smith Spear Head,
 Bp_Smithed_BlankSpearHead_BpDutySetup.DutySummary,Smithing a spear head.,
-Bp_Smithed_BlankSpoonBit_CardName,Forged Spoon Bit,鍛造スプーンビット
+Bp_Smithed_BlankSpoonBit_CardName,Forged Spoon Bit,鍛造されたスプーンビット
 Bp_Smithed_BlankSpoonBit_CardDescription,A metal spoon bit.,金属製のスプーンビット。
 Bp_Smithed_BlankSpoonBit_BpDutySetup.DutyName,Smith Spoon Bit,
 Bp_Smithed_BlankSpoonBit_BpDutySetup.DutySummary,Smithing a spoon bit.,
@@ -2360,7 +2360,7 @@ Bp_TilledField_CardDescription,"A more effective way to grow crops en masse, as 
 Bp_TilledField_UnlockConditionsDesc,Hoe Needed,クワが必要
 Bp_TilledField_BpDutySetup.DutyName,Till Field,
 Bp_TilledField_BpDutySetup.DutySummary,Tilling a field.,
-Bp_Smithed_Torc_Metal_CardName,Metal Torc,金属製トルク
+Bp_Smithed_Torc_Metal_CardName,Metal Torc,金属製のトルク
 Bp_Smithed_Torc_Metal_CardDescription,A neck ornament.\n\n\nIncreases wellbeing.,首飾り。\n\n\n幸福度を上昇させる。
 Bp_Smithed_Torc_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_Torc_Metal_BpDutySetup.DutyName,Smith Torc,
@@ -2374,7 +2374,7 @@ Bp_Whetstone_CardName,Whetstone,砥石
 Bp_Whetstone_UnlockConditionsDesc,Metal Blank Needed,地金が必要
 Bp_Whetstone_BpDutySetup.DutyName,Craft Whetstone,
 Bp_Whetstone_BpDutySetup.DutySummary,Crafting a whetstone.,
-Bp_Smithed_Wire_Metal_CardName,Metal Wire,金属のワイヤー
+Bp_Smithed_Wire_Metal_CardName,Metal Wire,金属製のワイヤー
 Bp_Smithed_Wire_Metal_CardDescription,A stretched strip of metal.\n\n\nCan be used for jewelry and multiple crafts.,引き延ばされた金属片。\n\n\n装飾品や様々な製作に使える。
 Bp_Smithed_Wire_Metal_UnlockConditionsDesc,Metal Nugget Needed,金属の粒が必要
 Bp_Wire_Metal_BpDutySetup.DutyName,Smith Metal Wire,
@@ -2651,7 +2651,7 @@ Bp_Knife_Flint_CardDescription,Sharp enough to work wood and leather.,木や革�
 Bp_Knife_Flint_UnlockConditionsDesc,Flint Needed,火打石が必要
 Bp_Knife_Flint_BpDutySetup.DutyName,Craft Flint Knife,
 Bp_Knife_Flint_BpDutySetup.DutySummary,Crafting a flint knife.,
-Bp_LeatherBracers_CardName,Leather Bracers,革のブレイサー
+Bp_LeatherBracers_CardName,Leather Bracers,革の腕当て
 Bp_LeatherBracers_CardDescription,Provides protection and insulation.,体を温め、身を守ってくれる。
 Bp_LeatherBracers_UnlockConditionsDesc,More Leatherworking Needed,革加工のスキルが足りない
 Bp_LeatherBracers_BpDutySetup.DutyName,Sew Leather Bracers,
@@ -3162,17 +3162,17 @@ Bp_ToolOrWeapon_ArrowBroadhead_MetalQQQ_CardDescription,Wide bladed arrows desig
 Bp_ToolOrWeapon_ArrowBroadhead_MetalQQQ_UnlockConditionsDesc,More Archery Needed,弓術のスキルが足りない
 Bp_ToolOrWeapon_ArrowBroadhead_Metal_BpDutySetup.DutyName,Craft Broadhead Arrow,
 Bp_ToolOrWeapon_ArrowBroadhead_Metal_BpDutySetup.DutySummary,Crafting a broadhead arrow.,
-Bp_Arrow_CopperQWE_CardName,Metal Arrow,金属の矢
+Bp_Arrow_CopperQWE_CardName,Metal Arrow,金属製の矢
 Bp_Arrow_CopperQWE_CardDescription,Sharp enough to pierce through the hides of larger animal.,大型動物の皮膚を貫通できる鋭さを持つ。
 Bp_Arrow_CopperQWE_UnlockConditionsDesc,Metal Nugget Needed\n,金属の粒が必要
 Bp_ToolOrWeapon_Arrow_Metal_BpDutySetup.DutyName,Craft Metal Arrow,
 Bp_ToolOrWeapon_Arrow_Metal_BpDutySetup.DutySummary,Crafting a metal arrow.,
-Bp_CopperAxe_CardName,Metal Axe,金属の斧
+Bp_CopperAxe_CardName,Metal Axe,金属製の斧
 Bp_CopperAxe_CardDescription,A sharp metal tool for cutting wood. Can be resharpened and reforged.,木を切るための鋭い金属工具。研ぎ直しや再鍛造が可能。
 Bp_CopperAxe_UnlockConditionsDesc,Finished Lump of Metal Needed,精錬された金属塊が必要
 Bp_ToolOrWeapon_Axe_Metal_BpDutySetup.DutyName,Craft a Metal Axe,
 Bp_ToolOrWeapon_Axe_Metal_BpDutySetup.DutySummary,Crafting a metal axe.,
-Bp_ToolOrWeapon_ButcheringKnife_Metal_CardName,Butchering Knife,解体用ナイフ
+Bp_ToolOrWeapon_ButcheringKnife_Metal_CardName,Butchering Knife,解体ナイフ
 Bp_ToolOrWeapon_ButcheringKnife_Metal_CardDescription,A specialized knife for butchering animals and processing meat.,動物の解体や肉の処理に使う専用ナイフ。
 Bp_ToolOrWeapon_ButcheringKnife_Metal_UnlockConditionsDesc,More Smithing or Butchering Needed,より高い鍛冶か解体のスキルが必要
 Bp_ToolOrWeapon_ButcheringKnife_Metal_BpDutySetup.DutyName,Craft Butchering Knife,
@@ -3202,11 +3202,11 @@ Bp_ToolOrWeapon_Hoe_Metal_CardDescription,A farming tool for tilling fields and 
 Bp_ToolOrWeapon_Hoe_Metal_UnlockConditionsDesc,Flint Hoe and Metal Nugget Needed,火打石のクワと金属の粒が必要
 Bp_ToolOrWeapon_Hoe_Metal_BpDutySetup.DutyName,Craft Metal Hoe,
 Bp_ToolOrWeapon_Hoe_Metal_BpDutySetup.DutySummary,Crafting a metal hoe.,
-Bp_Knife_CopperQWE_CardName,Metal Knife,金属ナイフ
+Bp_Knife_CopperQWE_CardName,Metal Knife,金属製のナイフ
 Bp_Knife_CopperQWE_UnlockConditionsDesc,Finished Lump of Metal Needed,精錬された金属塊が必要
 Bp_ToolOrWeapon_Knife_Metal_BpDutySetup.DutyName,Craft Metal Knife.,
 Bp_ToolOrWeapon_Knife_Metal_BpDutySetup.DutySummary,Crafting a metal knife.,
-Bp_ToolOrWeapon_MeatHook_Metal_CardName,Meat Hook,ミートフック
+Bp_ToolOrWeapon_MeatHook_Metal_CardName,Meat Hook,肉吊りフック
 Bp_ToolOrWeapon_MeatHook_Metal_CardDescription,A specialized device for butchering and skinning animals.,動物の解体や皮剥ぎに使う専用設備。
 Bp_ToolOrWeapon_MeatHook_Metal_UnlockConditionsDesc,More Smithing or Butchering Needed,より高い鍛冶か解体のスキルが必要
 Bp_ToolOrWeapon_MeatHook_Metal_BpDutySetup.DutyName,Craft Metal Meat Hook.,
@@ -3221,7 +3221,7 @@ Bp_ToolOrWeapon_Scythe_Metal_CardDescription,A farming tool for harvesting field
 Bp_ToolOrWeapon_Scythe_Metal_UnlockConditionsDesc,More Smithing or Herbalism Needed,より高い鍛冶か薬草学のスキルが必要
 Bp_ToolOrWeapon_Scythe_Metal_BpDutySetup.DutyName,Craft Metal Scythe,
 Bp_ToolOrWeapon_Scythe_Metal_BpDutySetup.DutySummary,Crafting a metal scythe.,
-Bp_ToolOrWeapon_Shovel_MetalQWE_CardName,Metal Shovel,金属製シャベル
+Bp_ToolOrWeapon_Shovel_MetalQWE_CardName,Metal Shovel,金属製のシャベル
 Bp_ToolOrWeapon_Shovel_MetalQWE_UnlockConditionsDesc,Finished Lump of Metal Needed,精錬された金属塊が必要
 Bp_ToolOrWeapon_Shovel_Metal_BpDutySetup.DutyName,Craft Metal Shovel,
 Bp_ToolOrWeapon_Shovel_Metal_BpDutySetup.DutySummary,Crafting a metal shovel.,
@@ -3240,7 +3240,7 @@ Bp_ToolOrWeapon_SpearHunting_MetalQQQ_CardDescription,"A strong metal spear fitt
 Bp_ToolOrWeapon_SpearHunting_MetalQQQ_UnlockConditionsDesc,Regular Spearhead Needed,標準的な槍の穂先が必要
 Bp_ToolOrWeapon_SpearHunting_Metal_BpDutySetup.DutyName,Craft Metal Hunting Spear,
 Bp_ToolOrWeapon_SpearHunting_Metal_BpDutySetup.DutySummary,Crafting a metal hunting spear.,
-Bp_CopperSpear_CardName,Metal Spear,金属の槍
+Bp_CopperSpear_CardName,Metal Spear,金属製の槍
 Bp_CopperSpear_CardDescription,A close combat metal weapon with good reach. Good for hunting large game and defending yourself from predators.\n\nSharp enough to pierce through thick animal hides.,近接戦闘用のリーチに優れた金属武器。大型動物の狩猟や捕食者からの防御に適している。\n\n厚い動物の皮膚を貫通できる鋭さを持つ。
 Bp_CopperSpear_UnlockConditionsDesc,Finished Lump of Metal Needed,精錬された金属塊が必要
 Bp_ToolOrWeapon_Spear_Metal_BpDutySetup.DutyName,Craft Metal Spear.,
@@ -3285,7 +3285,7 @@ Bp_WoodenPlate_CardName,Wooden Plate,木の皿
 Bp_WoodenPlate_UnlockConditionsDesc,Log Piece Needed,丸太の一部が必要
 Bp_WoodenPlate_BpDutySetup.DutyName,Carve Wooden Plate\n,
 Bp_WoodenPlate_BpDutySetup.DutySummary,Carving a wooden plate.,
-Bp_WoodenShovel_CardName,Wooden Shovel,木のショベル
+Bp_WoodenShovel_CardName,Wooden Shovel,木のシャベル
 Bp_WoodenShovel_CardDescription,"A tool for digging dirt, mud and snow more effectively.",土、泥、雪をより効率よく掘るために使える。
 Bp_WoodenShovel_UnlockConditionsDesc,Log Piece Needed,丸太の一部が必要
 Bp_WoodenShovel_BpDutySetup.DutyName,Carve Wooden Shovel,
@@ -12401,26 +12401,26 @@ ClayBasinUnfired_CardName,Unfired Clay Basin,未焼成の粘土のたらい
 ClayBasinUnfired_CardDescription,Needs to be fired in a kiln to become usable.,窯で焼かないと使えない。
 ClayBasinUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayBasinUnfired_SpecialDurability1.OnFull.ActionDescription,Clay Basin fired.,粘土のたらいを焼いた。
-ClayBowlUnfired_CardName,Unfired Clay Bowl,焼いてない粘土のボウル
+ClayBowlUnfired_CardName,Unfired Clay Bowl,未焼成の粘土のボウル
 ClayBowlUnfired_CardDescription,"Needs to be fired in a campfire, oven or kiln to become usable.",焚き火、オーブン、窯のどちらかで焼いたら使えるようになる。
 ClayBowlUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayBowlUnfired_SpecialDurability1.OnFull.ActionDescription,Clay Bowl fired.,粘土のボウルを焼いた。
 ClayBowlUnfired_CardInteractions[0].ActionName,Craft Vase,壺を作る
 ClayBowlUnfired_DismantleActions[0].ActionName,Scrap,捨てる
-ClayCauldronUnfired_CardName,Unfired Clay Cauldron,焼いてない粘土の鍋
+ClayCauldronUnfired_CardName,Unfired Clay Cauldron,未焼成の粘土の鍋
 ClayCauldronUnfired_CardDescription,Needs to be fired in a kiln to become usable.,窯で焼かないと使えない。
 ClayCauldronUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayCauldronUnfired_SpecialDurability1.OnFull.ActionDescription,Clay Cauldron fired.,粘土の鍋を焼いた。
-ClayJarUnfired_CardName,Unfired Clay Jar,焼いてない粘土の瓶
+ClayJarUnfired_CardName,Unfired Clay Jar,未焼成の粘土の瓶
 ClayJarUnfired_CardDescription,Needs to be fired in an oven or kiln to become usable.,オーブンか窯で焼かないと使えない。
 ClayJarUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayJarUnfired_SpecialDurability1.OnFull.ActionDescription,Clay Jar fired.,粘土の瓶を焼いた。
 ClayJarUnfired_SpecialDurability2.CardStatName,Quality,クオリティ
-ClayPlateUnfired_CardName,Unfired Clay Plate,焼いてない粘土の皿
+ClayPlateUnfired_CardName,Unfired Clay Plate,未焼成の粘土の皿
 ClayPlateUnfired_CardDescription,Needs to be fired in an oven or kiln.,オーブンか窯で焼かないと使えない。
 ClayPlateUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayPlateUnfired_SpecialDurability1.OnFull.ActionDescription,Clay Plate fired.,粘土の皿を焼いた。
-ClayStoragePotUnfired_CardName,Unfired Storage Pot,焼いてない収納ポット
+ClayStoragePotUnfired_CardName,Unfired Storage Pot,未焼成の収納ポット
 ClayStoragePotUnfired_CardDescription,Needs to be fired in a kiln to become usable.,窯で焼かないと使えない。
 ClayStoragePotUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayStoragePotUnfired_SpecialDurability1.OnFull.ActionDescription,Storage Pot fired.,収納ポットを焼いた。
@@ -12429,11 +12429,11 @@ ClayVase_CardDescription,A medium sized container for storing water and other li
 ClayVase_FuelCapacity.CardStatName,Container Temperature,容器の温度
 ClayVase_DismantleActions[0].ActionName,Urinate,放尿する
 ClayVase_DismantleActions[1].ActionName,Urinate,放尿する
-ClayVaseUnfired_CardName,Unfired Clay Vase,焼いてない粘土の壺
+ClayVaseUnfired_CardName,Unfired Clay Vase,未焼成の粘土の壺
 ClayVaseUnfired_CardDescription,Needs to be fired in a kiln to become usable.,窯で焼かないと使えない。
 ClayVaseUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 ClayVaseUnfired_SpecialDurability1.OnFull.ActionDescription,Clay Vase fired.,粘土の壺を焼いた。
-CookingPotUnfired_CardName,Unfired Cooking Pot,焼いてないポット
+CookingPotUnfired_CardName,Unfired Cooking Pot,未焼成の料理ポット
 CookingPotUnfired_CardDescription,It needs to be fired in a Oven or a Kiln.,オーブンか窯で焼かないといけない。
 CookingPotUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 CookingPotUnfired_SpecialDurability1.OnFull.ActionDescription,Cooking Pot fired.,ポットを焼いた
@@ -12453,7 +12453,7 @@ CrucibleSmallUnfiredQWE_CardDescription,Needs to be fired in a kiln to become us
 CrucibleSmallUnfiredQWE_SpecialDurability1.CardStatName,Fired,焼いた
 CrucibleSmallUnfiredQWE_SpecialDurability1.OnFull.ActionDescription,Small Crucible fired.,小型るつぼを焼成した。
 CrucibleSmallUnfiredQWE_SpecialDurability2.CardStatName,Quality,クオリティ
-FermentationBinUnfired_CardName,Unfired Fermentation Bin,焼いてない発酵箱
+FermentationBinUnfired_CardName,Unfired Fermentation Bin,未焼成の発酵箱
 FermentationBinUnfired_CardDescription,Needs to be fired in a kiln to become usable.,窯で焼かないと使えない。
 FermentationBinUnfired_SpecialDurability1.CardStatName,Fired,焼いた
 FermentationBinUnfired_SpecialDurability1.OnFull.ActionDescription,Fermentation Bin fired.,発酵箱を焼いた。
@@ -16103,54 +16103,54 @@ AlderBark_CardInteractions[1].RequiredReceivingDurabilities.SpecificFailMessages
 Ash_CardName,Ash,灰
 Ash_CardDescription,"Could use it to temper clay, lower soil acidity or to make lye, by mixing it with water and boiling it.",粘土の調整や土壌の酸度を下げるために使える。水と混ぜて沸騰させたらあくが取れる。
 Ash_CardInteractions[0].ActionName,Soak,浸す
-Blank_ArrowBroadheadQQQ_CardName,Heated Broadhead Blank,加熱した幅広矢：未成形品
+Blank_ArrowBroadheadQQQ_CardName,Heated Broadhead Blank,加熱された幅広鏃：未完成
 Blank_ArrowBroadheadQQQ_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_MetalArrowBroadheadQQQ_AlternateNames[0].Name,Copper Broadhead Blank,銅の幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead Blank,ゴーストブロンズの幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[2].Name,Tin Broadhead Blank,スズの幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[3].Name,Tin Bronze Broadhead Blank,スズ青銅の幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[4].Name,White Bronze Broadhead Blank,ホワイトブロンズの幅広鏃素材
+Blank_MetalArrowBroadheadQQQ_AlternateNames[0].Name,Copper Broadhead Blank,銅の幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead Blank,ゴーストブロンズの幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[2].Name,Tin Broadhead Blank,スズの幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[3].Name,Tin Bronze Broadhead Blank,スズ青銅の幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[4].Name,White Bronze Broadhead Blank,ホワイトブロンズの幅広鏃：未完成
 Blank_MetalArrowBroadheadQQQ_AlternateNames[10].Name,Iron Broadhead Blank,
-Blank_MetalArrowBroadheadQQQ_AlternateNames[5].Name,Copper Broadhead Blank,銅の幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[6].Name,Ghost Bronze Broadhead Blank,ゴーストブロンズの幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[7].Name,Tin Broadhead Blank,スズの幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[8].Name,Tin Bronze Broadhead Blank,スズ青銅の幅広鏃素材
-Blank_MetalArrowBroadheadQQQ_AlternateNames[9].Name,White Bronze Broadhead Blank,ホワイトブロンズの幅広鏃素材
+Blank_MetalArrowBroadheadQQQ_AlternateNames[5].Name,Copper Broadhead Blank,銅の幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[6].Name,Ghost Bronze Broadhead Blank,ゴーストブロンズの幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[7].Name,Tin Broadhead Blank,スズの幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[8].Name,Tin Bronze Broadhead Blank,スズ青銅の幅広鏃：未完成
+Blank_MetalArrowBroadheadQQQ_AlternateNames[9].Name,White Bronze Broadhead Blank,ホワイトブロンズの幅広鏃：未完成
 Blank_MetalArrowBroadheadQQQ_AlternateNames[11].Name,Iron Broadhead Blank,
 Blank_ArrowBroadheadQQQ_FuelCapacity.CardStatName,Temperature,温度
 Blank_ArrowBroadheadQQQ_Progress.CardStatName,Smelted,精錬済み
 Blank_ArrowBroadheadQQQ_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Blank_ArrowBroadheadQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ArrowBroadheadQQQ_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃の未成形品が完成した！
+Blank_ArrowBroadheadQQQ_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃が完成した！
 Blank_ArrowBroadheadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ArrowBroadheadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ArrowBroadheadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Blank_ArrowBroadheadQQQ_CardInteractions[0].ActionName,Smith,鍛造
 Blank_MetalArrowBroadhead_OnStatsChangeActions[2].ActionName,Set Strikes to +1 if Material is Iron ( metal type 200 ) of 50% quality or higher,
-CopperArrowHeadBlankQWE_CardName,Heated Metal Arrow Head Blank,加熱された金属鏃の未成形品
+CopperArrowHeadBlankQWE_CardName,Heated Metal Arrow Head Blank,加熱された金属製の鏃：未完成
 CopperArrowHeadBlankQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_ArrowHeadQWE_AlternateNames[0].Name,Copper Arrowhead Blank,銅製の鏃未成形品
-Blank_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[2].Name,Tin Arrowhead Blank,スズの鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未成形品
-Blank_ArrowHeadQWE_AlternateNames[2].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の鏃未成形品
+Blank_ArrowHeadQWE_AlternateNames[0].Name,Copper Arrowhead Blank,銅の鏃：未完成
+Blank_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未完成
+Blank_MetalArrowHead_AlternateNames[2].Name,Tin Arrowhead Blank,スズの鏃：未完成
+Blank_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未完成
+Blank_ArrowHeadQWE_AlternateNames[2].Name,White Bronze Arrowhead Blank,ホワイトブロンズの鏃：未完成
 Blank_ArrowHeadQWE_AlternateNames[3].Name,Iron Arrowhead Blank,
-Blank_ArrowHeadQWE_AlternateNames[1].Name,Copper Arrowhead Blank,銅製の鏃未成形品
-Blank_MetalArrowHead_AlternateNames[6].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[7].Name,Tin Arrowhead Blank,スズの鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[8].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未成形品
-Blank_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead Blank,ホワイトブロンズ製の鏃未成形品
+Blank_ArrowHeadQWE_AlternateNames[1].Name,Copper Arrowhead Blank,銅の鏃：未完成
+Blank_MetalArrowHead_AlternateNames[6].Name,Ghost Bronze Arrowhead Blank,ゴーストブロンズの鏃：未完成
+Blank_MetalArrowHead_AlternateNames[7].Name,Tin Arrowhead Blank,スズの鏃：未完成
+Blank_MetalArrowHead_AlternateNames[8].Name,Tin Bronze Arrowhead Blank,スズ青銅の鏃：未完成
+Blank_MetalArrowHead_AlternateNames[9].Name,White Bronze Arrowhead Blank,ホワイトブロンズの鏃：未完成
 Blank_MetalArrowHead_AlternateNames[10].Name,Iron Arrowhead Blank,
 Blank_ArrowHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Blank_ArrowHeadQWE_Progress.CardStatName,Smelted,精錬済み
 Blank_ArrowHeadQWE_Progress.OnFull.ActionDescription,Arrow Head smelted!,鏃の精錬完了！
 Blank_ArrowHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ArrowHeadQWE_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃の未成形品が完成した！
+Blank_ArrowHeadQWE_SpecialDurability1.OnZero.ActionDescription,Arrow Head Blank Finished!,鏃が完成した！
 Blank_ArrowHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ArrowHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ArrowHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Blank_ArrowHeadQWE_CardInteractions[0].ActionName,Smith,鍛造
-CopperAxeHeadBlankQWE_CardName,Heated Metal Axe Head Blank,加熱された金属斧刃の未成形品
+CopperAxeHeadBlankQWE_CardName,Heated Metal Axe Head Blank,加熱された金属製の斧頭：未完成
 CopperAxeHeadBlankQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 MetalAxeHeadBlankQWE_AlternateNames[0].Name,Copper Axe Blank,
 Blank_MetalAxeHead_AlternateNames[1].Name,Ghost Bronze Axe Blank,
@@ -16168,7 +16168,7 @@ CopperAxeHeadBlankQWE_FuelCapacity.CardStatName,Temperature,温度
 MetalAxeHeadBlankQWE_Progress.CardStatName,Smelted,精錬済み
 MetalAxeHeadBlankQWE_Progress.OnFull.ActionDescription,Axe Head smelted!,斧頭の精錬完了！
 MetalAxeHeadBlankQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-MetalAxeHeadBlankQWE_SpecialDurability1.OnZero.ActionDescription,Axe Head Blank Finished!,斧頭未成形品が完成した！
+MetalAxeHeadBlankQWE_SpecialDurability1.OnZero.ActionDescription,Axe Head Blank Finished!,斧頭が完成した！
 Blank_AxeHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 MetalAxeHeadBlankQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 MetalAxeHeadBlankQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16184,7 +16184,7 @@ Blank_MetalAxeHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Materi
 Blank_MetalAxeHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalAxeHead_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalAxeHead_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalButcheringKnifeBlade_CardName,Heated Butchering Knife Blade Blank,加熱された解体ナイフ刃：未成形品
+Blank_MetalButcheringKnifeBlade_CardName,Heated Butchering Knife Blade Blank,加熱された解体ナイフの刃：未完成
 Blank_MetalButcheringKnifeBlade_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalButcheringKnifeBlade_AlternateNames[0].Name,Copper Butchering Knife Blank,
 Blank_MetalButcheringKnifeBlade_AlternateNames[1].Name,Ghost Bronze Butchering Knife Blank,
@@ -16200,9 +16200,9 @@ Blank_MetalButcheringKnifeBlade_AlternateNames[9].Name,White Bronze Butchering K
 Blank_MetalButcheringKnifeBlade_AlternateNames[11].Name,Iron Butchering Knife Blank,
 Blank_MetalButcheringKnifeBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalButcheringKnifeBlade_Progress.CardStatName,Smelted,精錬済み
-Blank_MetalButcheringKnifeBlade_Progress.OnFull.ActionDescription,Butchering Knife Blade smelted!,解体ナイフ刃が鋳造された！
+Blank_MetalButcheringKnifeBlade_Progress.OnFull.ActionDescription,Butchering Knife Blade smelted!,解体ナイフの刃が鋳造された！
 Blank_MetalButcheringKnifeBlade_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalButcheringKnifeBlade_SpecialDurability1.OnZero.ActionDescription,Butchering Knife Blade Blank Finished!,解体ナイフ刃素材が完成した！
+Blank_MetalButcheringKnifeBlade_SpecialDurability1.OnZero.ActionDescription,Butchering Knife Blade Blank Finished!,解体ナイフの刃が完成した！
 Blank_MetalButcheringKnifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalButcheringKnifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalButcheringKnifeBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16218,7 +16218,7 @@ Blank_MetalButcheringKnifeBlade_OnStatsChangeActions[7].ActionName,Set Strikes t
 Blank_MetalButcheringKnifeBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalButcheringKnifeBlade_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalButcheringKnifeBlade_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalChiselBlade_CardName,Heated Metal Chisel Blade Blank,加熱された金属製のみ刃素材
+Blank_MetalChiselBlade_CardName,Heated Metal Chisel Blade Blank,加熱された金属製ののみの刃：未完成
 Blank_MetalChiselBlade_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalChiselBlade_AlternateNames[0].Name,Copper Chisel Blank,
 Blank_MetalChiselBlade_AlternateNames[1].Name,Ghost Bronze Chisel Blank,
@@ -16234,9 +16234,9 @@ Blank_MetalChiselBlade_AlternateNames[9].Name,White Bronze Chisel Blank,
 Blank_MetalChiselBlade_AlternateNames[11].Name,Iron Chisel Blank,
 Blank_MetalChiselBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalChiselBlade_Progress.CardStatName,Smelted,精錬済み
-Blank_MetalChiselBlade_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみ刃が鋳造された！
+Blank_MetalChiselBlade_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみの刃が鋳造された！
 Blank_MetalChiselBlade_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalChiselBlade_SpecialDurability1.OnZero.ActionDescription,Chisel Blade Blank Finished!,のみ刃：未成形品が完成した！
+Blank_MetalChiselBlade_SpecialDurability1.OnZero.ActionDescription,Chisel Blade Blank Finished!,のみの刃が完成した！
 Blank_MetalChiselBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalChiselBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalChiselBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16252,7 +16252,7 @@ Blank_MetalChiselBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Ma
 Blank_MetalChiselBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalChiselBlade_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalChiselBlade_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalDrawknifeBlade_CardName,Heated Metal Drawknife Blade Blank,加熱された金属製ドローナイフ刃：未成形品
+Blank_MetalDrawknifeBlade_CardName,Heated Metal Drawknife Blade Blank,加熱された金属製のドローナイフの刃：未完成
 Blank_MetalDrawknifeBlade_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalDrawknifeBlade_AlternateNames[0].Name,Copper Drawknife Blank,
 Blank_MetalDrawknifeBlade_AlternateNames[1].Name,Ghost Bronze Drawknife Blank,
@@ -16268,9 +16268,9 @@ Blank_MetalDrawknifeBlade_AlternateNames[9].Name,White Bronze Drawknife Blank,
 Blank_MetalDrawknifeBlade_AlternateNames[10].Name,Iron Drawknife Blank,
 Blank_MetalDrawknifeBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalDrawknifeBlade_Progress.CardStatName,Smelted,精錬済み
-Blank_MetalDrawknifeBlade_Progress.OnFull.ActionDescription,Drawknife Blade smelted!,ドローナイフ刃が鋳造された！
+Blank_MetalDrawknifeBlade_Progress.OnFull.ActionDescription,Drawknife Blade smelted!,ドローナイフの刃が鋳造された！
 Blank_MetalDrawknifeBlade_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalDrawknifeBlade_SpecialDurability1.OnZero.ActionDescription,Drawknife Blade Blank Finished!,ドローナイフ刃：未成形品が完成した！
+Blank_MetalDrawknifeBlade_SpecialDurability1.OnZero.ActionDescription,Drawknife Blade Blank Finished!,ドローナイフの刃が完成した！
 Blank_MetalDrawknifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalDrawknifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalDrawknifeBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16311,7 +16311,7 @@ Blank_MetalHammerHead_AlternateNames[0].Name,Iron Hammer Blank,
 Blank_MetalHammerHead_AlternateNames[1].Name,Iron Hammer Blank,
 Blank_MetalHammerHead_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalHammerHead_Progress.CardStatName,Smelted,精錬済み
-Blank_MetalHammerHead_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみ刃が鋳造された！
+Blank_MetalHammerHead_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみの刃が鋳造された！
 Blank_MetalHammerHead_SpecialDurability1.CardStatName,Strikes,打撃数
 Blank_MetalHammerHead_SpecialDurability1.OnZero.ActionDescription,Hammer Blank Finished!,
 Blank_MetalHammerHead_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -16330,14 +16330,14 @@ Blank_MetalHandsawBlade_AlternateNames[0].Name,Iron Handsaw Blank,
 Blank_MetalHandsawBlade_AlternateNames[1].Name,Iron Handsaw Blank,
 Blank_MetalHandsawBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalHandsawBlade_Progress.CardStatName,Smelted,精錬済み
-Blank_MetalHandsawBlade_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベル頭の精錬完了！
+Blank_MetalHandsawBlade_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベルの刃の精錬完了！
 Blank_MetalHandsawBlade_SpecialDurability1.CardStatName,Strikes,打撃数
 Blank_MetalHandsawBlade_SpecialDurability1.OnZero.ActionDescription,Handsaw Blade Blank Finished!,
 Blank_MetalHandsawBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalHandsawBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalHandsawBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Blank_MetalHandsawBlade_CardInteractions[0].ActionName,Smith,鍛造
-Blank_MetalHoeHead_CardName,Heated Hoe Head Blank,加熱されたクワの刃：未成形品
+Blank_MetalHoeHead_CardName,Heated Hoe Head Blank,加熱されたクワの刃：未完成
 Blank_MetalHoeHead_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalHoeHead_AlternateNames[0].Name,Copper Hoe Blank,
 Blank_MetalHoeHead_AlternateNames[1].Name,Ghost Bronze Hoe Blank,
@@ -16355,7 +16355,7 @@ Blank_MetalHoeHead_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalHoeHead_Progress.CardStatName,Smelted,精錬済み
 Blank_MetalHoeHead_Progress.OnFull.ActionDescription,Hoe Heat smelted!,クワの刃が鋳造された！
 Blank_MetalHoeHead_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalHoeHead_SpecialDurability1.OnZero.ActionDescription,Hoe Head Blank Finished!,クワの刃：未成形品が完成した！
+Blank_MetalHoeHead_SpecialDurability1.OnZero.ActionDescription,Hoe Head Blank Finished!,クワの刃が完成した！
 Blank_MetalHoeHead_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalHoeHead_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalHoeHead_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16371,25 +16371,25 @@ Blank_MetalHoeHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Materi
 Blank_MetalHoeHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalHoeHead_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalHoeHead_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_HuntingSpearHeadBlankQQQ_CardName,Heated Hunting Spear Blank,加熱した狩猟槍：未成形品
+Blank_HuntingSpearHeadBlankQQQ_CardName,Heated Hunting Spear Blank,加熱された狩猟槍：未完成
 Blank_HuntingSpearHeadBlankQQQ_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_HuntingSpearHeadBlankQQQ_AlternateNames[0].Name,Copper Hunting Spear Blank,銅製狩猟槍の未成形品
-Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[1].Name,Ghost Bronze Hunting Spear Blank,ゴーストブロンズの狩猟槍：未成形品
-Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[2].Name,Tin Hunting Spear Blank,スズの狩猟槍：未成形品
-Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[3].Name,Tin Bronze Hunting Spear Blank,スズ青銅の狩猟槍：未成形品
-Blank_HuntingSpearHeadBlankQQQ_AlternateNames[2].Name,White Bronze Hunting Spear Blank,ホワイトブロンズ製狩猟槍：未成形品
+Blank_HuntingSpearHeadBlankQQQ_AlternateNames[0].Name,Copper Hunting Spear Blank,銅の狩猟槍：未完成
+Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[1].Name,Ghost Bronze Hunting Spear Blank,ゴーストブロンズの狩猟槍：未完成
+Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[2].Name,Tin Hunting Spear Blank,スズの狩猟槍：未完成
+Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[3].Name,Tin Bronze Hunting Spear Blank,スズ青銅の狩猟槍：未完成
+Blank_HuntingSpearHeadBlankQQQ_AlternateNames[2].Name,White Bronze Hunting Spear Blank,ホワイトブロンズの狩猟槍：未完成
 Blank_HuntingSpearHeadBlankQQQ_AlternateNames[4].Name,Iron Hunting Spear Blank,
-Blank_HuntingSpearHeadBlankQQQ_AlternateNames[1].Name,Copper Hunting Spear Blank,銅製狩猟槍の未成形品
-Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[6].Name,Ghost Bronze Hunting Spear Blank,ゴーストブロンズの狩猟槍：未成形品
-Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[7].Name,Tin Hunting Spear Blank,スズの狩猟槍：未成形品
-Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[8].Name,Tin Bronze Hunting Spear Blank,スズ青銅の狩猟槍：未成形品
-Blank_HuntingSpearHeadBlankQQQ_AlternateNames[3].Name,White Bronze Hunting Spear Blank,ホワイトブロンズ製狩猟槍：未成形品
+Blank_HuntingSpearHeadBlankQQQ_AlternateNames[1].Name,Copper Hunting Spear Blank,銅の狩猟槍：未完成
+Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[6].Name,Ghost Bronze Hunting Spear Blank,ゴーストブロンズの狩猟槍：未完成
+Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[7].Name,Tin Hunting Spear Blank,スズの狩猟槍：未完成
+Blank_MetalHuntingSpearHeadBlankQQQ_AlternateNames[8].Name,Tin Bronze Hunting Spear Blank,スズ青銅の狩猟槍：未完成
+Blank_HuntingSpearHeadBlankQQQ_AlternateNames[3].Name,White Bronze Hunting Spear Blank,ホワイトブロンズの狩猟槍：未完成
 Blank_HuntingSpearHeadBlankQQQ_AlternateNames[5].Name,Iron Hunting Spear Blank,
 Blank_HuntingSpearHeadBlankQQQ_FuelCapacity.CardStatName,Temperature,温度
 Blank_HuntingSpearHeadBlankQQQ_Progress.CardStatName,Smelted,精錬済み
-Blank_HuntingSpearHeadBlankQQQ_Progress.OnFull.ActionDescription,Spear Head smelted!,槍先の精錬完了！
+Blank_HuntingSpearHeadBlankQQQ_Progress.OnFull.ActionDescription,Spear Head smelted!,槍の穂先の精錬完了！
 Blank_HuntingSpearHeadBlankQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_HuntingSpearHeadBlankQQQ_SpecialDurability1.OnZero.ActionDescription,Spear Head Blank Finished!,槍先の未成形品が完成した！
+Blank_HuntingSpearHeadBlankQQQ_SpecialDurability1.OnZero.ActionDescription,Spear Head Blank Finished!,槍の穂先が完成した！
 Blank_HuntingSpearHeadBlankQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_HuntingSpearHeadBlankQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_HuntingSpearHeadBlankQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16405,7 +16405,7 @@ Blank_MetalHuntingSpearHeadBlank_OnStatsChangeActions[7].ActionName,Set Strikes 
 Blank_MetalHuntingSpearHeadBlank_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalHuntingSpearHeadBlank_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalHuntingSpearHeadBlank_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-CopperBladeBlankQWE_CardName,Heated Metal Knife Blade Blank,加熱された金属ナイフ刃未成形品
+CopperBladeBlankQWE_CardName,Heated Metal Knife Blade Blank,加熱された金属製のナイフの刃：未完成
 CopperBladeBlankQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_KnifeBladeQWE_AlternateNames[0].Name,Copper Knife Blank,
 Blank_MetalKnifeBlade_AlternateNames[1].Name,Ghost Bronze Knife Blank,
@@ -16421,9 +16421,9 @@ Blank_KnifeBladeQWE_AlternateNames[3].Name,White Bronze Knife Blank,
 Blank_KnifeBladeQWE_AlternateNames[5].Name,Iron Knife Blank,
 Blank_KnifeBladeQWE_FuelCapacity.CardStatName,Temperature,温度
 Blank_KnifeBladeQWE_Progress.CardStatName,Smelted,精錬済み
-Blank_KnifeBladeQWE_Progress.OnFull.ActionDescription,Knife Blade smelted!,ナイフ刃の精錬完了！
+Blank_KnifeBladeQWE_Progress.OnFull.ActionDescription,Knife Blade smelted!,ナイフの刃の精錬完了！
 Blank_KnifeBladeQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_KnifeBladeQWE_SpecialDurability1.OnZero.ActionDescription,Knife Blade Blank Finished!,ナイフ刃未成形品が完成した！
+Blank_KnifeBladeQWE_SpecialDurability1.OnZero.ActionDescription,Knife Blade Blank Finished!,ナイフの刃が完成した！
 Blank_KnifeBladeQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_KnifeBladeQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_KnifeBladeQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16439,25 +16439,25 @@ Blank_MetalKnifeBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Mat
 Blank_MetalKnifeBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalKnifeBlade_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalKnifeBlade_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalMeatHook_CardName,Heated Meat Hook Blank,加熱された肉鉤：未成形品
+Blank_MetalMeatHook_CardName,Heated Meat Hook Blank,加熱された肉吊りフック：未完成
 Blank_MetalMeatHook_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_MetalMeatHook_AlternateNames[0].Name,Copper Meat Hook Blank,銅の肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[1].Name,Ghost Bronze Meat Hook Blank,ゴーストブロンズの肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[2].Name,Tin Meat Hook Blank,スズの肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[3].Name,Tin Bronze Meat Hook Blank,スズ青銅の肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[4].Name,White Bronze Meat Hook Blank,ホワイトブロンズの肉吊りフック：未成形品
+Blank_MetalMeatHook_AlternateNames[0].Name,Copper Meat Hook Blank,銅の肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[1].Name,Ghost Bronze Meat Hook Blank,ゴーストブロンズの肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[2].Name,Tin Meat Hook Blank,スズの肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[3].Name,Tin Bronze Meat Hook Blank,スズ青銅の肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[4].Name,White Bronze Meat Hook Blank,ホワイトブロンズの肉吊りフック：未完成
 Blank_MetalMeatHook_AlternateNames[10].Name,Iron Meat Hook Blank,
-Blank_MetalMeatHook_AlternateNames[5].Name,Copper Meat Hook Blank,銅の肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[6].Name,Ghost Bronze Meat Hook Blank,ゴーストブロンズの肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[7].Name,Tin Meat Hook Blank,スズの肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[8].Name,Tin Bronze Meat Hook Blank,スズ青銅の肉吊りフック：未成形品
-Blank_MetalMeatHook_AlternateNames[9].Name,White Bronze Meat Hook Blank,ホワイトブロンズの肉吊りフック：未成形品
+Blank_MetalMeatHook_AlternateNames[5].Name,Copper Meat Hook Blank,銅の肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[6].Name,Ghost Bronze Meat Hook Blank,ゴーストブロンズの肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[7].Name,Tin Meat Hook Blank,スズの肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[8].Name,Tin Bronze Meat Hook Blank,スズ青銅の肉吊りフック：未完成
+Blank_MetalMeatHook_AlternateNames[9].Name,White Bronze Meat Hook Blank,ホワイトブロンズの肉吊りフック：未完成
 Blank_MetalMeatHook_AlternateNames[11].Name,Iron Meat Hook Blank,
 Blank_MetalMeatHook_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalMeatHook_Progress.CardStatName,Smelted,精錬済み
 Blank_MetalMeatHook_Progress.OnFull.ActionDescription,Meat Hook smelted!,肉吊りフックが鋳造された！
 Blank_MetalMeatHook_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalMeatHook_SpecialDurability1.OnZero.ActionDescription,Meat Hook Blank Finished!,肉吊りフック：未成形品が完成した！
+Blank_MetalMeatHook_SpecialDurability1.OnZero.ActionDescription,Meat Hook Blank Finished!,肉吊りフックが完成した！
 Blank_MetalMeatHook_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalMeatHook_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalMeatHook_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16511,7 +16511,7 @@ Blank_MetalRynd_OnStatsChangeActions[2].ActionName,Set Strikes to +1 if Material
 Blank_MetalRynd_OnStatsChangeActions[3].ActionName,Backwards Comptability - if Metal Type is 0 put it to 200,
 Blank_MetalRynd_OnStatsChangeActions[4].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalRynd_OnStatsChangeActions[5].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalScytheBlade_CardName,Heated Scythe Blade Blank,加熱された大鎌の刃：未成形品
+Blank_MetalScytheBlade_CardName,Heated Scythe Blade Blank,加熱された大鎌の刃：未完成
 Blank_MetalScytheBlade_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalScytheBlade_AlternateNames[0].Name,Copper Scythe Blank,
 Blank_MetalScytheBlade_AlternateNames[1].Name,Ghost Bronze Scythe Blank,
@@ -16529,7 +16529,7 @@ Blank_MetalScytheBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalScytheBlade_Progress.CardStatName,Smelted,精錬済み
 Blank_MetalScytheBlade_Progress.OnFull.ActionDescription,Scythe Blade smelted!,大鎌の刃が鋳造された！
 Blank_MetalScytheBlade_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalScytheBlade_SpecialDurability1.OnZero.ActionDescription,Scythe Blade Blank Finished!,大鎌の刃：未成形品が完成した！
+Blank_MetalScytheBlade_SpecialDurability1.OnZero.ActionDescription,Scythe Blade Blank Finished!,大鎌の刃が完成した！
 Blank_MetalScytheBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalScytheBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalScytheBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16545,7 +16545,7 @@ Blank_MetalScytheBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Ma
 Blank_MetalScytheBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalScytheBlade_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalScytheBlade_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_ShovelHeadQWE_CardName,Heated Shovel Head Blank,加熱されたシャベル頭：未成形品
+Blank_ShovelHeadQWE_CardName,Heated Shovel Head Blank,加熱されたシャベルの刃：未完成
 Blank_ShovelHeadQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_ShovelHeadQWE_AlternateNames[0].Name,Copper Shovel Blank,
 Blank_MetalShovelHead_AlternateNames[1].Name,Ghost Bronze Shovel Blank,
@@ -16561,9 +16561,9 @@ Blank_ShovelHeadQWE_AlternateNames[3].Name,White Bronze Shovel Blank,
 Blank_ShovelHeadQWE_AlternateNames[5].Name,Iron Shovel Blank,
 Blank_ShovelHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Blank_ShovelHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Blank_ShovelHeadQWE_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベル頭の精錬完了！
+Blank_ShovelHeadQWE_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベルの刃の精錬完了！
 Blank_ShovelHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_ShovelHeadQWE_SpecialDurability1.OnZero.ActionDescription,Shovel Head Blank Finished!,シャベル頭未成形品が完成した！
+Blank_ShovelHeadQWE_SpecialDurability1.OnZero.ActionDescription,Shovel Head Blank Finished!,シャベルの刃が完成した！
 Blank_ShovelHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_ShovelHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_ShovelHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16579,7 +16579,7 @@ Blank_MetalShovelHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Mat
 Blank_MetalShovelHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalShovelHead_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalShovelHead_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalSickleBlade_CardName,Heated Metal Sickle Blade Blank,加熱された金属製鎌の刃：未成形品
+Blank_MetalSickleBlade_CardName,Heated Metal Sickle Blade Blank,加熱された金属製の鎌の刃：未完成
 Blank_MetalSickleBlade_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalSickleBlade_AlternateNames[0].Name,Copper Sickle Blank,
 Blank_MetalSickleBlade_AlternateNames[1].Name,Ghost Bronze Sickle Blank,
@@ -16597,7 +16597,7 @@ Blank_MetalSickleBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalSickleBlade_Progress.CardStatName,Smelted,精錬済み
 Blank_MetalSickleBlade_Progress.OnFull.ActionDescription,Sickle Blade smelted!,鎌の刃が鋳造された！
 Blank_MetalSickleBlade_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalSickleBlade_SpecialDurability1.OnZero.ActionDescription,Sickle Blade Blank Finished!,鎌の刃：未成形品が完成した！
+Blank_MetalSickleBlade_SpecialDurability1.OnZero.ActionDescription,Sickle Blade Blank Finished!,鎌の刃が完成した！
 Blank_MetalSickleBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalSickleBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalSickleBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16613,7 +16613,7 @@ Blank_MetalSickleBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if Ma
 Blank_MetalSickleBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalSickleBlade_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalSickleBlade_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalSkinningKnifeBlade_CardName,Heated Skinning Knife Blade Blank,加熱された皮剥ぎナイフの刃：未成形品
+Blank_MetalSkinningKnifeBlade_CardName,Heated Skinning Knife Blade Blank,加熱された皮剥ぎナイフの刃：未完成
 Blank_MetalSkinningKnifeBlade_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
 Blank_MetalSkinningKnifeBlade_AlternateNames[0].Name,Copper Skinning Knife Blank,
 Blank_MetalSkinningKnifeBlade_AlternateNames[1].Name,Ghost Bronze Skinning Knife Blank,
@@ -16631,7 +16631,7 @@ Blank_MetalSkinningKnifeBlade_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalSkinningKnifeBlade_Progress.CardStatName,Smelted,精錬済み
 Blank_MetalSkinningKnifeBlade_Progress.OnFull.ActionDescription,Skinning Knife Blade smelted!,皮剥ぎナイフの刃が鋳造された！
 Blank_MetalSkinningKnifeBlade_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalSkinningKnifeBlade_SpecialDurability1.OnZero.ActionDescription,Skinning Knife Blade Blank Finished!,皮剥ぎナイフの刃：未成形品が完成した！
+Blank_MetalSkinningKnifeBlade_SpecialDurability1.OnZero.ActionDescription,Skinning Knife Blade Blank Finished!,皮剥ぎナイフの刃が完成した！
 Blank_MetalSkinningKnifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalSkinningKnifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalSkinningKnifeBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16647,25 +16647,25 @@ Blank_MetalSkinningKnifeBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 
 Blank_MetalSkinningKnifeBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalSkinningKnifeBlade_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalSkinningKnifeBlade_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-CopperSpearHeadBlankQWE_CardName,Heated Metal Spear Head Blank,加熱された金属槍先未成形品
+CopperSpearHeadBlankQWE_CardName,Heated Metal Spear Head Blank,加熱された金属製の槍の穂先：未完成
 CopperSpearHeadBlankQWE_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_SpearHeadBlankQWE_AlternateNames[0].Name,Copper Spear Head Blank,銅製の槍先：未成形品
-Blank_MetalSpearHeadBlank_AlternateNames[1].Name,Ghost Bronze Spear Head Blank,ゴーストブロンズの槍穂先：未成形品
-Blank_MetalSpearHeadBlank_AlternateNames[2].Name,Tin Spear Head Blank,スズの槍穂先：未成形品
-Blank_MetalSpearHeadBlank_AlternateNames[3].Name,Tin Bronze Spear Head Blank,スズ青銅の槍穂先：未成形品
-Blank_SpearHeadBlankQWE_AlternateNames[2].Name,White Bronze Spear Head Blank,ホワイトブロンズ製の槍先：未成形品
+Blank_SpearHeadBlankQWE_AlternateNames[0].Name,Copper Spear Head Blank,銅の槍の穂先：未完成
+Blank_MetalSpearHeadBlank_AlternateNames[1].Name,Ghost Bronze Spear Head Blank,ゴーストブロンズの槍の穂先：未完成
+Blank_MetalSpearHeadBlank_AlternateNames[2].Name,Tin Spear Head Blank,スズの槍の穂先：未完成
+Blank_MetalSpearHeadBlank_AlternateNames[3].Name,Tin Bronze Spear Head Blank,スズ青銅の槍の穂先：未完成
+Blank_SpearHeadBlankQWE_AlternateNames[2].Name,White Bronze Spear Head Blank,ホワイトブロンズの槍の穂先：未完成
 Blank_SpearHeadBlankQWE_AlternateNames[4].Name,Iron Spear Head Blank,
-Blank_SpearHeadBlankQWE_AlternateNames[1].Name,Heated Copper Spear Head Blank,加熱された銅製の槍先：未成形品
-Blank_MetalSpearHeadBlank_AlternateNames[6].Name,Heated Ghost Bronze Spear Head Blank,加熱されたゴーストブロンズの槍穂先：未成形品
-Blank_MetalSpearHeadBlank_AlternateNames[7].Name,Heated Tin Spear Head Blank,加熱されたスズの槍穂先：未成形品
-Blank_MetalSpearHeadBlank_AlternateNames[8].Name,Heated Tin Bronze Spear Head Blank,加熱されたスズ青銅の槍穂先：未成形品
-Blank_SpearHeadBlankQWE_AlternateNames[3].Name,Heated White Bronze Spear Head Blank,加熱されたホワイトブロンズ製槍先：未成形品
+Blank_SpearHeadBlankQWE_AlternateNames[1].Name,Heated Copper Spear Head Blank,加熱された銅の槍の穂先：未完成
+Blank_MetalSpearHeadBlank_AlternateNames[6].Name,Heated Ghost Bronze Spear Head Blank,加熱されたゴーストブロンズの槍の穂先：未完成
+Blank_MetalSpearHeadBlank_AlternateNames[7].Name,Heated Tin Spear Head Blank,加熱されたスズの槍の穂先：未完成
+Blank_MetalSpearHeadBlank_AlternateNames[8].Name,Heated Tin Bronze Spear Head Blank,加熱されたスズ青銅の槍の穂先：未完成
+Blank_SpearHeadBlankQWE_AlternateNames[3].Name,Heated White Bronze Spear Head Blank,加熱されたホワイトブロンズの槍の穂先：未完成
 Blank_SpearHeadBlankQWE_AlternateNames[5].Name,Heated Iron Spear Head Blank,
 Blank_SpearHeadBlankQWE_FuelCapacity.CardStatName,Temperature,温度
 Blank_SpearHeadBlankQWE_Progress.CardStatName,Smelted,精錬済み
-Blank_SpearHeadBlankQWE_Progress.OnFull.ActionDescription,Spear Head smelted!,槍先の精錬完了！
+Blank_SpearHeadBlankQWE_Progress.OnFull.ActionDescription,Spear Head smelted!,槍の穂先の精錬完了！
 Blank_SpearHeadBlankQWE_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_SpearHeadBlankQWE_SpecialDurability1.OnZero.ActionDescription,Spear Head Blank Finished!,槍先の未成形品が完成した！
+Blank_SpearHeadBlankQWE_SpecialDurability1.OnZero.ActionDescription,Spear Head Blank Finished!,槍の穂先が完成した！
 Blank_SpearHeadBlankQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_SpearHeadBlankQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_SpearHeadBlankQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16681,25 +16681,25 @@ Blank_MetalSpearHeadBlank_OnStatsChangeActions[7].ActionName,Set Strikes to 2 if
 Blank_MetalSpearHeadBlank_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
 Blank_MetalSpearHeadBlank_OnStatsChangeActions[9].ActionName,Add Metal Quality to QualityBonus Stat ( Only if Quality is 0 ),
 Blank_MetalSpearHeadBlank_OnStatsChangeActions[10].ActionName,Transfer QualityBonus Stat to Quality ( only if Quality is 0 ),
-Blank_MetalSpoonBit_CardName,Heated Metal Spoon Bit Blank,加熱された金属製スプーンビット：未成形品
+Blank_MetalSpoonBit_CardName,Heated Metal Spoon Bit Blank,加熱された金属製のスプーンビット：未完成
 Blank_MetalSpoonBit_CardDescription,Must be struck into shape.,打ち鍛えて成形する必要がある。
-Blank_MetalSpoonBit_AlternateNames[0].Name,Copper Spoon Bit Blank,銅のスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[1].Name,Ghost Bronze Spoon Bit Blank,ゴーストブロンズのスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[2].Name,Tin Spoon Bit Blank,スズのスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[3].Name,Tin Bronze Spoon Bit Blank,スズ青銅のスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[4].Name,White Bronze Spoon Bit Blank,ホワイトブロンズのスプーンビット：未成形品
+Blank_MetalSpoonBit_AlternateNames[0].Name,Copper Spoon Bit Blank,銅のスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[1].Name,Ghost Bronze Spoon Bit Blank,ゴーストブロンズのスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[2].Name,Tin Spoon Bit Blank,スズのスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[3].Name,Tin Bronze Spoon Bit Blank,スズ青銅のスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[4].Name,White Bronze Spoon Bit Blank,ホワイトブロンズのスプーンビット：未完成
 Blank_MetalSpoonBit_AlternateNames[10].Name,Iron Spoon Bit Blank,
-Blank_MetalSpoonBit_AlternateNames[5].Name,Heated Copper Spoon Bit Blank,加熱された銅のスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[6].Name,Heated Ghost Bronze Spoon Bit Blank,加熱されたゴーストブロンズのスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[7].Name,Heated Tin Spoon Bit Blank,加熱されたスズのスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[8].Name,Heated Tin Bronze Spoon Bit Blank,加熱されたスズ青銅のスプーンビット：未成形品
-Blank_MetalSpoonBit_AlternateNames[9].Name,Heated White Bronze Spoon Bit Blank,加熱されたホワイトブロンズのスプーンビット：未成形品
+Blank_MetalSpoonBit_AlternateNames[5].Name,Heated Copper Spoon Bit Blank,加熱された銅のスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[6].Name,Heated Ghost Bronze Spoon Bit Blank,加熱されたゴーストブロンズのスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[7].Name,Heated Tin Spoon Bit Blank,加熱されたスズのスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[8].Name,Heated Tin Bronze Spoon Bit Blank,加熱されたスズ青銅のスプーンビット：未完成
+Blank_MetalSpoonBit_AlternateNames[9].Name,Heated White Bronze Spoon Bit Blank,加熱されたホワイトブロンズのスプーンビット：未完成
 Blank_MetalSpoonBit_AlternateNames[11].Name,Heated Iron Spoon Bit Blank,
 Blank_MetalSpoonBit_FuelCapacity.CardStatName,Temperature,温度
 Blank_MetalSpoonBit_Progress.CardStatName,Smelted,精錬済み
 Blank_MetalSpoonBit_Progress.OnFull.ActionDescription,Spoon Bit smelted!,スプーンビットが鋳造された！
 Blank_MetalSpoonBit_SpecialDurability1.CardStatName,Strikes,打撃数
-Blank_MetalSpoonBit_SpecialDurability1.OnZero.ActionDescription,Spoon Bit Blank Finished!,スプーンビット：未成形品が完成した！
+Blank_MetalSpoonBit_SpecialDurability1.OnZero.ActionDescription,Spoon Bit Blank Finished!,スプーンビットが完成した！
 Blank_MetalSpoonBit_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Blank_MetalSpoonBit_SpecialDurability3.CardStatName,Quality,クオリティ
 Blank_MetalSpoonBit_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -16769,74 +16769,74 @@ BoneSplinters_CardDescription,"Can be used to craft hooks and needles or further
 BoneSplinters_CardInteractions[0].ActionName,Grind,磨り潰す
 BoneSplinters_DismantleActions[0].ActionName,Craft Hook,フックを作る
 BoneSplinters_DismantleActions[1].ActionName,Craft Needle,針を作る
-Cast_MetalArrowBroadhead_CardName,Metal Broadhead Arrows Mold,金属製幅広矢の鋳型
-Cast_MetalArrowBroadhead_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalArrowBroadhead_AlternateNames[0].Name,Copper Broadhead Arrows Mold,銅製幅広矢の鋳型
-Cast_MetalArrowBroadhead_AlternateNames[1].Name,Ghost Bronze Broadhead Arrows Mold,ゴーストブロンズ製幅広矢の鋳型
-Cast_MetalArrowBroadhead_AlternateNames[2].Name,Tin Broadhead Arrows Mold,スズの幅広鏃矢型
-Cast_MetalArrowBroadhead_AlternateNames[3].Name,Tin Bronze Broadhead Arrows Mold,スズ青銅の幅広鏃矢型
-Cast_MetalArrowBroadhead_AlternateNames[4].Name,White Bronze Broadhead Arrows Mold,ホワイトブロンズの幅広鏃矢型
+Cast_MetalArrowBroadhead_CardName,Metal Broadhead Arrows Mold,金属製の幅広矢の鋳型
+Cast_MetalArrowBroadhead_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalArrowBroadhead_AlternateNames[0].Name,Copper Broadhead Arrows Mold,銅の幅広矢の鋳型
+Cast_MetalArrowBroadhead_AlternateNames[1].Name,Ghost Bronze Broadhead Arrows Mold,ゴーストブロンズの幅広矢の鋳型
+Cast_MetalArrowBroadhead_AlternateNames[2].Name,Tin Broadhead Arrows Mold,スズの幅広矢の鋳型
+Cast_MetalArrowBroadhead_AlternateNames[3].Name,Tin Bronze Broadhead Arrows Mold,スズ青銅の幅広矢の鋳型
+Cast_MetalArrowBroadhead_AlternateNames[4].Name,White Bronze Broadhead Arrows Mold,ホワイトブロンズの幅広矢の鋳型
 Cast_MetalArrowBroadhead_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalArrowBroadhead_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalArrowBroadhead_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalArrowBroadhead_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalArrowHeadQWE_CardName,Metal Arrow Heads Mold,金属製鏃の鋳型
-Cast_MetalArrowHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalArrowHeadQWE_AlternateNames[0].Name,Copper Arrow Heads Mold,銅製鏃の鋳型
-Cast_MetalArrowHeadQWE_AlternateNames[1].Name,Ghost Bronze Arrow Heads Mold,ゴーストブロンズ製鏃の鋳型
-Cast_MetalArrowHead_AlternateNames[2].Name,Tin Arrow Heads Mold,スズの鏃型
-Cast_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrow Heads Mold,スズ青銅の鏃型
-Cast_MetalArrowHead_AlternateNames[4].Name,White Bronze Arrow Heads Mold,ホワイトブロンズの鏃型
+Cast_MetalArrowHeadQWE_CardName,Metal Arrow Heads Mold,金属製の鏃の鋳型
+Cast_MetalArrowHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalArrowHeadQWE_AlternateNames[0].Name,Copper Arrow Heads Mold,銅の鏃の鋳型
+Cast_MetalArrowHeadQWE_AlternateNames[1].Name,Ghost Bronze Arrow Heads Mold,ゴーストブロンズの鏃の鋳型
+Cast_MetalArrowHead_AlternateNames[2].Name,Tin Arrow Heads Mold,スズの鏃の鋳型
+Cast_MetalArrowHead_AlternateNames[3].Name,Tin Bronze Arrow Heads Mold,スズ青銅の鏃の鋳型
+Cast_MetalArrowHead_AlternateNames[4].Name,White Bronze Arrow Heads Mold,ホワイトブロンズの鏃の鋳型
 Cast_MetalArrowHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalArrowHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalArrowHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalArrowHeadQWE_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalAxeHeadCastQWE_CardName,Metal Axe Head Mold,金属製斧頭の鋳型
-Cast_MetalAxeHeadCastQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalAxeHeadCastQWE_AlternateNames[0].Name,Copper Axe Head Mold,銅製斧頭の鋳型
-Cast_MetalAxeHeadCast_AlternateNames[1].Name,Ghost Bronze Axe Head Mold,ゴーストブロンズの斧頭型
-Cast_MetalAxeHeadCast_AlternateNames[2].Name,Tin Axe Head Mold,スズの斧頭型
-Cast_MetalAxeHeadCast_AlternateNames[3].Name,Tin Bronze Axe Head Mold,スズ青銅の斧頭型
-Cast_MetalAxeHeadCastQWE_AlternateNames[1].Name,White Bronze Axe Head Mold,ホワイトブロンズ製斧頭の鋳型
+Cast_MetalAxeHeadCastQWE_CardName,Metal Axe Head Mold,金属製の斧頭の鋳型
+Cast_MetalAxeHeadCastQWE_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalAxeHeadCastQWE_AlternateNames[0].Name,Copper Axe Head Mold,銅の斧頭の鋳型
+Cast_MetalAxeHeadCast_AlternateNames[1].Name,Ghost Bronze Axe Head Mold,ゴーストブロンズの斧頭の鋳型
+Cast_MetalAxeHeadCast_AlternateNames[2].Name,Tin Axe Head Mold,スズの斧頭の鋳型
+Cast_MetalAxeHeadCast_AlternateNames[3].Name,Tin Bronze Axe Head Mold,スズ青銅の斧頭の鋳型
+Cast_MetalAxeHeadCastQWE_AlternateNames[1].Name,White Bronze Axe Head Mold,ホワイトブロンズの斧頭の鋳型
 Cast_MetalAxeHeadCastQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalAxeHeadCastQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalAxeHeadCastQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalAxeHeadCastQWE_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalButcheringKnifeBlade_CardName,Metal Butchering Knife Blade Mold,金属製解体ナイフ刃の鋳型
-Cast_MetalButcheringKnifeBlade_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalButcheringKnifeBlade_AlternateNames[0].Name,Copper Butchering Knife Blade Mold,銅の解体ナイフ刃の鋳型
-Cast_MetalButcheringKnifeBlade_AlternateNames[1].Name,Ghost Butchering Knife Blade Mold,ゴーストブロンズの解体ナイフ刃の鋳型
-Cast_MetalButcheringKnifeBlade_AlternateNames[2].Name,Tin Butchering Knife Blade Mold,スズの解体ナイフ刃の鋳型
-Cast_MetalButcheringKnifeBlade_AlternateNames[3].Name,Tin Bronze Butchering Knife Blade Mold,スズ青銅の解体ナイフ刃の鋳型
-Cast_MetalButcheringKnifeBlade_AlternateNames[4].Name,White Bronze Butchering Knife Blade Mold,ホワイトブロンズの解体ナイフ刃の鋳型
+Cast_MetalButcheringKnifeBlade_CardName,Metal Butchering Knife Blade Mold,金属製の解体ナイフの刃の鋳型
+Cast_MetalButcheringKnifeBlade_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalButcheringKnifeBlade_AlternateNames[0].Name,Copper Butchering Knife Blade Mold,銅の解体ナイフの刃の鋳型
+Cast_MetalButcheringKnifeBlade_AlternateNames[1].Name,Ghost Butchering Knife Blade Mold,ゴーストブロンズの解体ナイフの刃の鋳型
+Cast_MetalButcheringKnifeBlade_AlternateNames[2].Name,Tin Butchering Knife Blade Mold,スズの解体ナイフの刃の鋳型
+Cast_MetalButcheringKnifeBlade_AlternateNames[3].Name,Tin Bronze Butchering Knife Blade Mold,スズ青銅の解体ナイフの刃の鋳型
+Cast_MetalButcheringKnifeBlade_AlternateNames[4].Name,White Bronze Butchering Knife Blade Mold,ホワイトブロンズの解体ナイフの刃の鋳型
 Cast_MetalButcheringKnifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalButcheringKnifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalButcheringKnifeBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalButcheringKnifeBlade_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalChiselBlade_CardName,Metal Chisel Blade Mold,金属製のみ刃の鋳型
-Cast_MetalChiselBlade_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalChiselBlade_AlternateNames[0].Name,Copper Chisel Blade Mold,銅ののみ刃の鋳型
-Cast_MetalChiselBlade_AlternateNames[1].Name,Ghost Bronze Chisel Blade Mold,ゴーストブロンズののみ刃の鋳型
-Cast_MetalChiselBlade_AlternateNames[2].Name,Tin Chisel Blade Mold,スズののみ刃の鋳型
-Cast_MetalChiselBlade_AlternateNames[3].Name,Tin Bronze Chisel Blade Mold,スズ青銅ののみ刃の鋳型
-Cast_MetalChiselBlade_AlternateNames[4].Name,White Bronze Chisel Blade Mold,ホワイトブロンズののみ刃の鋳型
+Cast_MetalChiselBlade_CardName,Metal Chisel Blade Mold,金属製ののみの刃の鋳型
+Cast_MetalChiselBlade_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalChiselBlade_AlternateNames[0].Name,Copper Chisel Blade Mold,銅ののみの刃の鋳型
+Cast_MetalChiselBlade_AlternateNames[1].Name,Ghost Bronze Chisel Blade Mold,ゴーストブロンズののみの刃の鋳型
+Cast_MetalChiselBlade_AlternateNames[2].Name,Tin Chisel Blade Mold,スズののみの刃の鋳型
+Cast_MetalChiselBlade_AlternateNames[3].Name,Tin Bronze Chisel Blade Mold,スズ青銅ののみの刃の鋳型
+Cast_MetalChiselBlade_AlternateNames[4].Name,White Bronze Chisel Blade Mold,ホワイトブロンズののみの刃の鋳型
 Cast_MetalChiselBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalChiselBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalChiselBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalChiselBlade_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalDrawknifeBlade_CardName,Metal Drawknife Blade Mold,金属製ドローナイフ刃の鋳型
-Cast_MetalDrawknifeBlade_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalDrawknifeBlade_AlternateNames[0].Name,Copper Drawknife Blade Mold,銅のドローナイフ刃の鋳型
-Cast_MetalDrawknifeBlade_AlternateNames[1].Name,Ghost Bronze Drawknife Blade Mold,ゴーストブロンズのドローナイフ刃の鋳型
-Cast_MetalDrawknifeBlade_AlternateNames[2].Name,Tin Drawknife Blade Mold,スズのドローナイフ刃の鋳型
-Cast_MetalDrawknifeBlade_AlternateNames[3].Name,Tin Bronze Drawknife Blade Mold,スズ青銅のドローナイフ刃の鋳型
-Cast_MetalDrawknifeBlade_AlternateNames[4].Name,White Bronze Drawknife Blade Mold,ホワイトブロンズのドローナイフ刃の鋳型
+Cast_MetalDrawknifeBlade_CardName,Metal Drawknife Blade Mold,金属製のドローナイフの刃の鋳型
+Cast_MetalDrawknifeBlade_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalDrawknifeBlade_AlternateNames[0].Name,Copper Drawknife Blade Mold,銅のドローナイフの刃の鋳型
+Cast_MetalDrawknifeBlade_AlternateNames[1].Name,Ghost Bronze Drawknife Blade Mold,ゴーストブロンズのドローナイフの刃の鋳型
+Cast_MetalDrawknifeBlade_AlternateNames[2].Name,Tin Drawknife Blade Mold,スズのドローナイフの刃の鋳型
+Cast_MetalDrawknifeBlade_AlternateNames[3].Name,Tin Bronze Drawknife Blade Mold,スズ青銅のドローナイフの刃の鋳型
+Cast_MetalDrawknifeBlade_AlternateNames[4].Name,White Bronze Drawknife Blade Mold,ホワイトブロンズのドローナイフの刃の鋳型
 Cast_MetalDrawknifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalDrawknifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalDrawknifeBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalDrawknifeBlade_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalHoeHead_CardName,Metal Hoe Head Mold,金属製クワの刃の鋳型
-Cast_MetalHoeHead_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
+Cast_MetalHoeHead_CardName,Metal Hoe Head Mold,金属製のクワの刃の鋳型
+Cast_MetalHoeHead_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
 Cast_MetalHoeHead_AlternateNames[0].Name,Copper Hoe Head Mold,銅のクワの刃の鋳型
 Cast_MetalHoeHead_AlternateNames[1].Name,Ghost Bronze Hoe Head Mold,ゴーストブロンズのクワの刃の鋳型
 Cast_MetalHoeHead_AlternateNames[2].Name,Tin Hoe Head Mold,スズのクワの刃の鋳型
@@ -16846,30 +16846,30 @@ Cast_MetalHoeHead_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalHoeHead_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalHoeHead_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalHoeHead_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalHuntingSpearHeadQQQ_CardName,Metal Hunting Spearhead Mold,金属製狩猟槍先の鋳型
-Cast_MetalHuntingSpearHeadQQQ_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalHuntingSpearHeadQQQ_AlternateNames[0].Name,Copper Hunting Spearhead Mold,銅製狩猟槍先の鋳型
-Cast_MetalHuntingSpearHeadQQQ_AlternateNames[1].Name,Ghost Bronze Hunting Spearhead Mold,ゴーストブロンズ製狩猟槍先の鋳型
-Cast_MetalHuntingSpearHeadQQQ_AlternateNames[2].Name,Tin Hunting Spearhead Mold,スズの狩猟槍穂先型
-Cast_MetalHuntingSpearHeadQQQ_AlternateNames[3].Name,Tin Bronze Hunting Spearhead Mold,スズ青銅の狩猟槍穂先型
-Cast_MetalHuntingSpearHeadQQQ_AlternateNames[4].Name,White Bronze Hunting Spearhead Mold,ホワイトブロンズの狩猟槍穂先型
+Cast_MetalHuntingSpearHeadQQQ_CardName,Metal Hunting Spearhead Mold,金属製の狩猟槍の穂先の鋳型
+Cast_MetalHuntingSpearHeadQQQ_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalHuntingSpearHeadQQQ_AlternateNames[0].Name,Copper Hunting Spearhead Mold,銅の狩猟槍の穂先の鋳型
+Cast_MetalHuntingSpearHeadQQQ_AlternateNames[1].Name,Ghost Bronze Hunting Spearhead Mold,ゴーストブロンズの狩猟槍の穂先の鋳型
+Cast_MetalHuntingSpearHeadQQQ_AlternateNames[2].Name,Tin Hunting Spearhead Mold,スズの狩猟槍の穂先の鋳型
+Cast_MetalHuntingSpearHeadQQQ_AlternateNames[3].Name,Tin Bronze Hunting Spearhead Mold,スズ青銅の狩猟槍の穂先の鋳型
+Cast_MetalHuntingSpearHeadQQQ_AlternateNames[4].Name,White Bronze Hunting Spearhead Mold,ホワイトブロンズの狩猟槍の穂先の鋳型
 Cast_MetalHuntingSpearHeadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalHuntingSpearHeadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalHuntingSpearHeadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalHuntingSpearHeadQQQ_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalKnifeBladeQWE_CardName,Metal Knife Blade Mold,金属製ナイフ刃の鋳型
-Cast_MetalKnifeBladeQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalKnifeBladeQWE_AlternateNames[0].Name,Copper Knife Blade Mold,銅製ナイフ刃の鋳型
-Cast_MetalKnifeBlade_AlternateNames[1].Name,Ghost Bronze Knife Blade Mold,ゴーストブロンズのナイフ刃型
-Cast_MetalKnifeBlade_AlternateNames[2].Name,Tin Knife Blade Mold,スズのナイフ刃型
-Cast_MetalKnifeBlade_AlternateNames[3].Name,Tin Bronze Knife Blade Mold,スズ青銅のナイフ刃型
-Cast_MetalKnifeBladeQWE_AlternateNames[1].Name,White Bronze Knife Blade Mold,ホワイトブロンズ製ナイフ刃の鋳型
+Cast_MetalKnifeBladeQWE_CardName,Metal Knife Blade Mold,金属製のナイフの刃の鋳型
+Cast_MetalKnifeBladeQWE_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalKnifeBladeQWE_AlternateNames[0].Name,Copper Knife Blade Mold,銅のナイフの刃の鋳型
+Cast_MetalKnifeBlade_AlternateNames[1].Name,Ghost Bronze Knife Blade Mold,ゴーストブロンズのナイフの刃の鋳型
+Cast_MetalKnifeBlade_AlternateNames[2].Name,Tin Knife Blade Mold,スズのナイフの刃の鋳型
+Cast_MetalKnifeBlade_AlternateNames[3].Name,Tin Bronze Knife Blade Mold,スズ青銅のナイフの刃の鋳型
+Cast_MetalKnifeBladeQWE_AlternateNames[1].Name,White Bronze Knife Blade Mold,ホワイトブロンズのナイフの刃の鋳型
 Cast_MetalKnifeBladeQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalKnifeBladeQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalKnifeBladeQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalKnifeBladeQWE_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalMeatHook_CardName,Metal Meat Hook Mold,金属製肉吊りフックの鋳型
-Cast_MetalMeatHook_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
+Cast_MetalMeatHook_CardName,Metal Meat Hook Mold,金属製の肉吊りフックの鋳型
+Cast_MetalMeatHook_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
 Cast_MetalMeatHook_AlternateNames[0].Name,Copper Meat Hook Mold,銅の肉吊りフックの鋳型
 Cast_MetalMeatHook_AlternateNames[1].Name,Ghost Bronze Meat Hook Mold,ゴーストブロンズの肉吊りフックの鋳型
 Cast_MetalMeatHook_AlternateNames[2].Name,Tin Meat Hook Mold,スズの肉吊りフックの鋳型
@@ -16879,8 +16879,8 @@ Cast_MetalMeatHook_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalMeatHook_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalMeatHook_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalMeatHook_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalScytheBlade_CardName,Metal Scythe Blade Mold,金属製大鎌の刃の鋳型
-Cast_MetalScytheBlade_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
+Cast_MetalScytheBlade_CardName,Metal Scythe Blade Mold,金属製の大鎌の刃の鋳型
+Cast_MetalScytheBlade_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
 Cast_MetalScytheBlade_AlternateNames[0].Name,Copper Scythe Blade Mold,銅の大鎌の刃の鋳型
 Cast_MetalScytheBlade_AlternateNames[1].Name,Ghost Bronze Scythe Blade Mold,ゴーストブロンズの大鎌の刃の鋳型
 Cast_MetalScytheBlade_AlternateNames[2].Name,Tin Scythe Blade Mold,スズの大鎌の刃の鋳型
@@ -16890,19 +16890,19 @@ Cast_MetalScytheBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalScytheBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalScytheBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalScytheBlade_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalShovelHeadQWE_CardName,Metal Shovel Head Mold,金属製シャベル頭の鋳型
-Cast_MetalShovelHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalShovelHeadQWE_AlternateNames[0].Name,Copper Shovel Head Mold,銅製シャベル頭の鋳型
-Cast_MetalShovelHead_AlternateNames[1].Name,Ghost Bronze Shovel Head Mold,ゴーストブロンズのシャベル頭型
-Cast_MetalShovelHead_AlternateNames[2].Name,Tin Shovel Head Mold,スズのシャベル頭型
-Cast_MetalShovelHead_AlternateNames[3].Name,Tin Bronze Shovel Head Mold,スズ青銅のシャベル頭型
-Cast_MetalShovelHeadQWE_AlternateNames[1].Name,White Bronze Shovel Head Mold,ホワイトブロンズ製シャベル頭の鋳型
+Cast_MetalShovelHeadQWE_CardName,Metal Shovel Head Mold,金属製のシャベルの刃の鋳型
+Cast_MetalShovelHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalShovelHeadQWE_AlternateNames[0].Name,Copper Shovel Head Mold,銅のシャベルの刃の鋳型
+Cast_MetalShovelHead_AlternateNames[1].Name,Ghost Bronze Shovel Head Mold,ゴーストブロンズのシャベルの刃の鋳型
+Cast_MetalShovelHead_AlternateNames[2].Name,Tin Shovel Head Mold,スズのシャベルの刃の鋳型
+Cast_MetalShovelHead_AlternateNames[3].Name,Tin Bronze Shovel Head Mold,スズ青銅のシャベルの刃の鋳型
+Cast_MetalShovelHeadQWE_AlternateNames[1].Name,White Bronze Shovel Head Mold,ホワイトブロンズのシャベルの刃の鋳型
 Cast_MetalShovelHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalShovelHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalShovelHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalShovelHeadQWE_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalSickleBlade_CardName,Metal Sickle Blade Mold,金属製鎌の刃の鋳型
-Cast_MetalSickleBlade_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
+Cast_MetalSickleBlade_CardName,Metal Sickle Blade Mold,金属製の鎌の刃の鋳型
+Cast_MetalSickleBlade_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
 Cast_MetalSickleBlade_AlternateNames[0].Name,Copper Sickle Blade Mold,銅の鎌の刃の鋳型
 Cast_MetalSickleBlade_AlternateNames[1].Name,Ghost Bronze Sickle Blade Mold,ゴーストブロンズの鎌の刃の鋳型
 Cast_MetalSickleBlade_AlternateNames[2].Name,Tin Knife Sickle Mold,スズの鎌の刃の鋳型
@@ -16912,8 +16912,8 @@ Cast_MetalSickleBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalSickleBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalSickleBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalSickleBlade_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalSkinningKnifeBlade_CardName,Metal Skinning Knife Blade Mold,金属製皮剥ぎナイフの刃の鋳型
-Cast_MetalSkinningKnifeBlade_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
+Cast_MetalSkinningKnifeBlade_CardName,Metal Skinning Knife Blade Mold,金属製の皮剥ぎナイフの刃の鋳型
+Cast_MetalSkinningKnifeBlade_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
 Cast_MetalSkinningKnifeBlade_AlternateNames[0].Name,Copper Skinning Knife Blade Mold,銅の皮剥ぎナイフの刃の鋳型
 Cast_MetalSkinningKnifeBlade_AlternateNames[1].Name,Ghost Bronze Skinning Knife Blade Mold,ゴーストブロンズの皮剥ぎナイフの刃の鋳型
 Cast_MetalSkinningKnifeBlade_AlternateNames[2].Name,Tin Skinning Knife Blade Mold,スズの皮剥ぎナイフの刃の鋳型
@@ -16923,19 +16923,19 @@ Cast_MetalSkinningKnifeBlade_SpecialDurability2.CardStatName,Metal Quality,金�
 Cast_MetalSkinningKnifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalSkinningKnifeBlade_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalSkinningKnifeBlade_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalSpearHeadQWE_CardName,Metal Spear Head Mold,金属製槍先の鋳型
-Cast_MetalSpearHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
-Cast_MetalSpearHeadQWE_AlternateNames[0].Name,Copper Spear Head Mold,銅製槍先の鋳型
-Cast_MetalSpearHead_AlternateNames[1].Name,Ghost Bronze Spear Head Mold,ゴーストブロンズの槍穂先型
-Cast_MetalSpearHead_AlternateNames[2].Name,Tin Spear Head Mold,スズの槍穂先型
-Cast_MetalSpearHead_AlternateNames[3].Name,Tin Bronze Spear Head Mold,スズ青銅の槍頭鋳型
-Cast_MetalSpearHeadQWE_AlternateNames[1].Name,White Bronze Spear Head Mold,ホワイトブロンズ製槍先の鋳型
+Cast_MetalSpearHeadQWE_CardName,Metal Spear Head Mold,金属製の槍の穂先の鋳型
+Cast_MetalSpearHeadQWE_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
+Cast_MetalSpearHeadQWE_AlternateNames[0].Name,Copper Spear Head Mold,銅の槍の穂先の鋳型
+Cast_MetalSpearHead_AlternateNames[1].Name,Ghost Bronze Spear Head Mold,ゴーストブロンズの槍の穂先の鋳型
+Cast_MetalSpearHead_AlternateNames[2].Name,Tin Spear Head Mold,スズの槍の穂先の鋳型
+Cast_MetalSpearHead_AlternateNames[3].Name,Tin Bronze Spear Head Mold,スズ青銅の槍の穂先の鋳型
+Cast_MetalSpearHeadQWE_AlternateNames[1].Name,White Bronze Spear Head Mold,ホワイトブロンズの槍の穂先の鋳型
 Cast_MetalSpearHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Cast_MetalSpearHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 Cast_MetalSpearHeadQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Cast_MetalSpearHeadQWE_CardInteractions[0].ActionName,Break,壊す
-Cast_MetalSpoonBit_CardName,Metal Spoon Bit Mold,金属製スプーンビットの鋳型
-Cast_MetalSpoonBit_CardDescription,Should break it to extract the blank from inside.,中の未成形品を取り出すには壊す必要がある。
+Cast_MetalSpoonBit_CardName,Metal Spoon Bit Mold,金属製のスプーンビットの鋳型
+Cast_MetalSpoonBit_CardDescription,Should break it to extract the blank from inside.,中の未完成品を取り出すには壊す必要がある。
 Cast_MetalSpoonBit_AlternateNames[0].Name,Copper Spoon Bit Mold,銅のスプーンビットの鋳型
 Cast_MetalSpoonBit_AlternateNames[1].Name,Ghost Bronze Spoon Bit Mold,ゴーストブロンズのスプーンビットの鋳型
 Cast_MetalSpoonBit_AlternateNames[2].Name,Tin Spoon Bit Mold,スズのスプーンビットの鋳型
@@ -17187,7 +17187,7 @@ MetalNuggetQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 MetalNuggetQWE_SpecialDurability3.CardStatName,Quality,クオリティ
 MetalNuggetQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 MetalNugget_CardInteractions[0].ActionName,Smith,鍛造
-MetalWireFinished_CardName,Metal Wire,金属のワイヤー
+MetalWireFinished_CardName,Metal Wire,金属製のワイヤー
 MetalWireFinished_CardDescription,A stretched strip of metal.\n\n\nCan be used for jewelry and multiple crafts.,引き延ばされた金属片。\n\n\n装飾品や様々な製作に使える。
 MetalWireFinished_AlternateNames[0].Name,Copper Wire,銅のワイヤー
 MetalWireFinished_AlternateNames[1].Name,Ghost Bronze Wire,ゴーストブロンズのワイヤー
@@ -17203,13 +17203,13 @@ MetalWireFinished_AlternateNames[9].Name,Heated White Bronze Wire,加熱され�
 MetalWireFinished_AlternateNames[11].Name,Heated Iron Wire,加熱された鉄のワイヤー
 MetalWireFinished_FuelCapacity.CardStatName,Temperature,温度
 MetalWireFinished_Progress.CardStatName,Smelted,精錬済み
-MetalWireFinished_Progress.OnFull.ActionDescription,Metal Wirel smelted!,金属のワイヤーが完成した！
+MetalWireFinished_Progress.OnFull.ActionDescription,Metal Wirel smelted!,金属製のワイヤーが完成した！
 MetalWireFinished_SpecialDurability1.CardStatName,Strikes,打撃数
 MetalWireFinished_SpecialDurability2.CardStatName,Metal Quality,金属の質
 MetalWireFinished_SpecialDurability3.CardStatName,Quality,クオリティ
 MetalWireFinished_SpecialDurability4.CardStatName,Metal Type,金属の種類
 MetalWireFinished_CardInteractions[0].ActionName,Smith,鍛造
-MetalWireUnfinished_CardName,Unfinished Metal Wire,未完成の金属のワイヤー
+MetalWireUnfinished_CardName,Unfinished Metal Wire,未完成の金属製のワイヤー
 MetalWireUnfinished_CardDescription,Must be heated up and struck with a hammering tool further before it can be used.\n\n\nCan be used for jewelry and multiple crafts.,使用するにはさらに加熱し、鍛造用工具で打ち鍛える必要がある。\n\n\n装飾品やさまざまな製作に使用できる。
 MetalWireUnfinished_AlternateNames[0].Name,Unfinished Copper Wire,未完成の銅のワイヤー
 MetalWireUnfinished_AlternateNames[1].Name,Unfinished Ghost Bronze Wire,未完成のゴーストブロンズのワイヤー
@@ -17225,7 +17225,7 @@ MetalWireUnfinished_AlternateNames[9].Name,Unfinished Heated White Bronze Wire,�
 MetalWireUnfinished_AlternateNames[11].Name,Unfinished Heated Iron Wire,未完成の加熱された鉄のワイヤー
 MetalWireUnfinished_FuelCapacity.CardStatName,Temperature,温度
 MetalWireUnfinished_Progress.CardStatName,Smelted,精錬済み
-MetalWireUnfinished_Progress.OnFull.ActionDescription,Metal Wire smelted!,金属のワイヤーが完成した！
+MetalWireUnfinished_Progress.OnFull.ActionDescription,Metal Wire smelted!,金属製のワイヤーが完成した！
 MetalWireUnfinished_SpecialDurability1.CardStatName,Strikes,打撃数
 MetalWireUnfinished_SpecialDurability1.OnZero.ActionDescription,Lump of Metal Finished!,金属塊の精錬完了！
 MetalWireUnfinished_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -17300,7 +17300,7 @@ Plank_AlternateNames[4].Name,Alder Plank,
 Plank_Progress.CardStatName,Dryness,乾燥度
 Plank_SpecialDurability4.CardStatName,ID,ID
 Plaster_CardName,Plaster,石膏
-Shape_MetalArrowBroadHeadQQQ_CardName,Broadhead,幅広
+Shape_MetalArrowBroadHeadQQQ_CardName,Broadhead,幅広鏃
 Shape_MetalArrowBroadHeadQQQ_CardDescription,Main component of a broadhead arrow.,幅広矢の主要部品。
 Shape_MetalArrowBroadHeadQQQ_AlternateNames[0].Name,Copper Broadhead,銅の幅広鏃
 Shape_MetalArrowBroadHeadQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead,ゴーストブロンズの幅広鏃
@@ -17322,7 +17322,7 @@ Shape_MetalArrowBroadHeadQQQ_SpecialDurability2.CardStatName,Metal Quality,金�
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
 Shape_MetalArrowBroadHeadQQQ_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Shape_MetalArrowBroadHeadQQQ_CardInteractions[0].ActionName,Smith,鍛造
-CopperArrowHeadQWE_CardName,Metal Arrow Head,金属の鏃
+CopperArrowHeadQWE_CardName,Metal Arrow Head,金属製の鏃
 CopperArrowHeadQWE_CardDescription,Can be used to make an arrow.,矢の製作に使用できる。
 Shape_MetalArrowHead_AlternateNames[0].Name,Copper Arrowhead,銅の鏃
 Shape_MetalArrowHead_AlternateNames[1].Name,Ghost Bronze Arrowhead,ゴーストブロンズの鏃
@@ -17353,8 +17353,8 @@ Shape_MetalArrowHead_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and inc
 Shape_MetalArrowHead_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalArrowHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalArrowHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-CopperAxeHeadQWE_CardName,Metal Axe Head,金属の斧頭
-CopperAxeHeadQWE_CardDescription,Required for crafting metal axes.,金属の斧の製作に必要。
+CopperAxeHeadQWE_CardName,Metal Axe Head,金属製の斧頭
+CopperAxeHeadQWE_CardDescription,Required for crafting metal axes.,金属製の斧の製作に必要。
 Shape_MetalAxeHead_AlternateNames[0].Name,Copper Axe Head,銅の斧頭
 Shape_MetalAxeHead_AlternateNames[1].Name,Ghost Bronze Axe Head,ゴーストブロンズの斧頭
 Shape_MetalAxeHead_AlternateNames[2].Name,Tin Axe Head,スズの斧頭
@@ -17384,23 +17384,23 @@ Shape_MetalAxeHead_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and incre
 Shape_MetalAxeHead_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalAxeHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalAxeHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalButcheringKnifeBlade_CardName,Metal Butchering Knife Blade,金属製解体ナイフ刃
+Shape_MetalButcheringKnifeBlade_CardName,Metal Butchering Knife Blade,金属製の解体ナイフの刃
 Shape_MetalButcheringKnifeBlade_CardDescription,Can be used to make a butchering knife.,解体ナイフを作るために使える。
-Shape_MetalButcheringKnifeBlade_AlternateNames[0].Name,Copper Butchering Knife Blade,銅の解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[1].Name,Ghost Bronze Butchering Knife Blade,ゴーストブロンズの解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[2].Name,Tin Butchering Knife Blade,スズの解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[3].Name,Tin Bronze Butchering Knife Blade,スズ青銅の解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[4].Name,White Bronze Butchering Knife Blade,ホワイトブロンズの解体ナイフ刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[0].Name,Copper Butchering Knife Blade,銅の解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[1].Name,Ghost Bronze Butchering Knife Blade,ゴーストブロンズの解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[2].Name,Tin Butchering Knife Blade,スズの解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[3].Name,Tin Bronze Butchering Knife Blade,スズ青銅の解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[4].Name,White Bronze Butchering Knife Blade,ホワイトブロンズの解体ナイフの刃
 Shape_MetalButcheringKnifeBlade_AlternateNames[10].Name,Iron Butchering Knife Blade,
-Shape_MetalButcheringKnifeBlade_AlternateNames[5].Name,Copper Butchering Knife Blade,銅の解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[6].Name,Ghost Bronze Butchering Knife Blade,ゴーストブロンズの解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[7].Name,Tin Butchering Knife Blade,スズの解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[8].Name,Tin Bronze Butchering Knife Blade,スズ青銅の解体ナイフ刃
-Shape_MetalButcheringKnifeBlade_AlternateNames[9].Name,White Bronze Butchering Knife Blade,ホワイトブロンズの解体ナイフ刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[5].Name,Copper Butchering Knife Blade,銅の解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[6].Name,Ghost Bronze Butchering Knife Blade,ゴーストブロンズの解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[7].Name,Tin Butchering Knife Blade,スズの解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[8].Name,Tin Bronze Butchering Knife Blade,スズ青銅の解体ナイフの刃
+Shape_MetalButcheringKnifeBlade_AlternateNames[9].Name,White Bronze Butchering Knife Blade,ホワイトブロンズの解体ナイフの刃
 Shape_MetalButcheringKnifeBlade_AlternateNames[11].Name,Iron Butchering Knife Blade,
 Shape_MetalButcheringKnifeBlade_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalButcheringKnifeBlade_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalButcheringKnifeBlade_Progress.OnFull.ActionDescription,Butchering Knife Blade smelted!,解体ナイフ刃が鋳造された！
+Shape_MetalButcheringKnifeBlade_Progress.OnFull.ActionDescription,Butchering Knife Blade smelted!,解体ナイフの刃が鋳造された！
 Shape_MetalButcheringKnifeBlade_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalButcheringKnifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalButcheringKnifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17415,23 +17415,23 @@ Shape_MetalButcheringKnifeBlade_OnStatsChangeActions[5].ActionName,Set Strikes t
 Shape_MetalButcheringKnifeBlade_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalButcheringKnifeBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalButcheringKnifeBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalChiselBlade_CardName,Metal Chisel Blade,金属製のみ刃
+Shape_MetalChiselBlade_CardName,Metal Chisel Blade,金属製ののみの刃
 Shape_MetalChiselBlade_CardDescription,Can be used to make a chisel.,のみを作るために使える。
-Shape_MetalChiselBlade_AlternateNames[0].Name,Copper Chisel Blade,銅ののみ刃
-Shape_MetalChiselBlade_AlternateNames[1].Name,Ghost Bronze Chisel Blade,ゴーストブロンズののみ刃
-Shape_MetalChiselBlade_AlternateNames[2].Name,Tin Chisel Blade,スズののみ刃
-Shape_MetalChiselBlade_AlternateNames[3].Name,Tin Bronze Chisel Blade,スズ青銅ののみ刃
-Shape_MetalChiselBlade_AlternateNames[4].Name,White Bronze Chisel Blade,ホワイトブロンズののみ刃
+Shape_MetalChiselBlade_AlternateNames[0].Name,Copper Chisel Blade,銅ののみの刃
+Shape_MetalChiselBlade_AlternateNames[1].Name,Ghost Bronze Chisel Blade,ゴーストブロンズののみの刃
+Shape_MetalChiselBlade_AlternateNames[2].Name,Tin Chisel Blade,スズののみの刃
+Shape_MetalChiselBlade_AlternateNames[3].Name,Tin Bronze Chisel Blade,スズ青銅ののみの刃
+Shape_MetalChiselBlade_AlternateNames[4].Name,White Bronze Chisel Blade,ホワイトブロンズののみの刃
 Shape_MetalChiselBlade_AlternateNames[10].Name,Iron Chisel Blade,
-Shape_MetalChiselBlade_AlternateNames[5].Name,Copper Chisel Blade,銅ののみ刃
-Shape_MetalChiselBlade_AlternateNames[6].Name,Ghost Bronze Chisel Blade,ゴーストブロンズののみ刃
-Shape_MetalChiselBlade_AlternateNames[7].Name,Tin Chisel Blade,スズののみ刃
-Shape_MetalChiselBlade_AlternateNames[8].Name,Tin Bronze Chisel Blade,スズ青銅ののみ刃
-Shape_MetalChiselBlade_AlternateNames[9].Name,White Bronze Chisel Blade,ホワイトブロンズののみ刃
+Shape_MetalChiselBlade_AlternateNames[5].Name,Copper Chisel Blade,銅ののみの刃
+Shape_MetalChiselBlade_AlternateNames[6].Name,Ghost Bronze Chisel Blade,ゴーストブロンズののみの刃
+Shape_MetalChiselBlade_AlternateNames[7].Name,Tin Chisel Blade,スズののみの刃
+Shape_MetalChiselBlade_AlternateNames[8].Name,Tin Bronze Chisel Blade,スズ青銅ののみの刃
+Shape_MetalChiselBlade_AlternateNames[9].Name,White Bronze Chisel Blade,ホワイトブロンズののみの刃
 Shape_MetalChiselBlade_AlternateNames[11].Name,Iron Chisel Blade,
 Shape_MetalChiselBlade_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalChiselBlade_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalChiselBlade_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみ刃が鋳造された！
+Shape_MetalChiselBlade_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみの刃が鋳造された！
 Shape_MetalChiselBlade_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalChiselBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalChiselBlade_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17446,23 +17446,23 @@ Shape_MetalChiselBlade_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and i
 Shape_MetalChiselBlade_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalChiselBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalChiselBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalDrawknifeBlade_CardName,Metal Drawknife Blade,金属製ドローナイフ刃
+Shape_MetalDrawknifeBlade_CardName,Metal Drawknife Blade,金属製のドローナイフの刃
 Shape_MetalDrawknifeBlade_CardDescription,Can be used to make a drawknife.,ドローナイフを作るために使える。
-Shape_MetalDrawknifeBlade_AlternateNames[0].Name,Copper Drawknife Blade,銅のドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[1].Name,Ghost Bronze Drawknife Blade,ゴーストブロンズのドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[2].Name,Tin Drawknife Blade,スズのドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[3].Name,Tin Bronze Drawknife Blade,スズ青銅のドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[4].Name,White Bronze Drawknife Blade,ホワイトブロンズのドローナイフ刃
+Shape_MetalDrawknifeBlade_AlternateNames[0].Name,Copper Drawknife Blade,銅のドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[1].Name,Ghost Bronze Drawknife Blade,ゴーストブロンズのドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[2].Name,Tin Drawknife Blade,スズのドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[3].Name,Tin Bronze Drawknife Blade,スズ青銅のドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[4].Name,White Bronze Drawknife Blade,ホワイトブロンズのドローナイフの刃
 Shape_MetalDrawknifeBlade_AlternateNames[10].Name,Iron Drawknife Blade,
-Shape_MetalDrawknifeBlade_AlternateNames[5].Name,Copper Drawknife Blade,銅のドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[6].Name,Ghost Bronze Drawknife Blade,ゴーストブロンズのドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[7].Name,Tin Drawknife Blade,スズのドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[8].Name,Tin Bronze Drawknife Blade,スズ青銅のドローナイフ刃
-Shape_MetalDrawknifeBlade_AlternateNames[9].Name,White Bronze Drawknife Blade,ホワイトブロンズのドローナイフ刃
+Shape_MetalDrawknifeBlade_AlternateNames[5].Name,Copper Drawknife Blade,銅のドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[6].Name,Ghost Bronze Drawknife Blade,ゴーストブロンズのドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[7].Name,Tin Drawknife Blade,スズのドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[8].Name,Tin Bronze Drawknife Blade,スズ青銅のドローナイフの刃
+Shape_MetalDrawknifeBlade_AlternateNames[9].Name,White Bronze Drawknife Blade,ホワイトブロンズのドローナイフの刃
 Shape_MetalDrawknifeBlade_AlternateNames[11].Name,Iron Drawknife Blade,
 Shape_MetalDrawknifeBlade_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalDrawknifeBlade_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalDrawknifeBlade_Progress.OnFull.ActionDescription,Drawknife Blade smelted!,ドローナイフ刃が鋳造された！
+Shape_MetalDrawknifeBlade_Progress.OnFull.ActionDescription,Drawknife Blade smelted!,ドローナイフの刃が鋳造された！
 Shape_MetalDrawknifeBlade_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalDrawknifeBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalDrawknifeBlade_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17500,7 +17500,7 @@ Shape_MetalHammerHead_AlternateNames[0].Name,Iron Hammer Head,
 Shape_MetalHammerHead_AlternateNames[1].Name,Iron Hammer Head,
 Shape_MetalHammerHead_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalHammerHead_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalHammerHead_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみ刃が鋳造された！
+Shape_MetalHammerHead_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみの刃が鋳造された！
 Shape_MetalHammerHead_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalHammerHead_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalHammerHead_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17516,7 +17516,7 @@ Shape_MetalHandsawBlade_AlternateNames[0].Name,Iron Handsaw Blade,
 Shape_MetalHandsawBlade_AlternateNames[1].Name,Iron Handsaw Blade,
 Shape_MetalHandsawBlade_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalHandsawBlade_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalHandsawBlade_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベル頭の精錬完了！
+Shape_MetalHandsawBlade_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベルの刃の精錬完了！
 Shape_MetalHandsawBlade_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalHandsawBlade_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalHandsawBlade_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17531,7 +17531,7 @@ Shape_MetalHandsawBlade_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and 
 Shape_MetalHandsawBlade_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalHandsawBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalHandsawBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalHoeHead_CardName,Metal Hoe Head,金属製クワの刃
+Shape_MetalHoeHead_CardName,Metal Hoe Head,金属製のクワの刃
 Shape_MetalHoeHead_CardDescription,Can be used to make a hoe,クワを作るのに使える。
 Shape_MetalHoeHead_AlternateNames[0].Name,Copper Hoe Head,銅のクワの刃
 Shape_MetalHoeHead_AlternateNames[1].Name,Ghost Bronze Hoe Head,ゴーストブロンズのクワの刃
@@ -17578,7 +17578,7 @@ Shape_MetalHuntingSpearHeadQQQ_AlternateNames[9].Name,White Bronze Hunting Spear
 Shape_MetalHuntingSpearHeadQQQ_AlternateNames[11].Name,Iron Hunting Spearhead,
 Shape_MetalHuntingSpearHeadQQQ_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalHuntingSpearHeadQQQ_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalHuntingSpearHeadQQQ_Progress.OnFull.ActionDescription,Spear Head smelted!,槍先の精錬完了！
+Shape_MetalHuntingSpearHeadQQQ_Progress.OnFull.ActionDescription,Spear Head smelted!,槍の穂先の精錬完了！
 Shape_MetalHuntingSpearHeadQQQ_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalHuntingSpearHeadQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalHuntingSpearHeadQQQ_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17593,23 +17593,23 @@ Shape_MetalHuntingSpearHead_OnStatsChangeActions[5].ActionName,Set Strikes to 1 
 Shape_MetalHuntingSpearHead_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalHuntingSpearHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalHuntingSpearHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-CopperBladeQWE_CardName,Metal Knife Blade,金属ナイフ刃
+CopperBladeQWE_CardName,Metal Knife Blade,金属製のナイフの刃
 CopperBladeQWE_CardDescription,Can be used to make a knife.,ナイフの製作に使用できる。
-Shape_MetalKnifeBlade_AlternateNames[0].Name,Copper Knife Blade,銅のナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[1].Name,Ghost Bronze Knife Blade,ゴーストブロンズのナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[2].Name,Tin Knife Blade,スズのナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[3].Name,Tin Bronze Knife Blade,スズ青銅のナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[4].Name,White Bronze Knife Blade,ホワイトブロンズのナイフ刃
+Shape_MetalKnifeBlade_AlternateNames[0].Name,Copper Knife Blade,銅のナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[1].Name,Ghost Bronze Knife Blade,ゴーストブロンズのナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[2].Name,Tin Knife Blade,スズのナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[3].Name,Tin Bronze Knife Blade,スズ青銅のナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[4].Name,White Bronze Knife Blade,ホワイトブロンズのナイフの刃
 Shape_MetalKnifeBlade_AlternateNames[10].Name,Iron Knife Blade,
-Shape_MetalKnifeBlade_AlternateNames[5].Name,Copper Knife Blade,銅のナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[6].Name,Ghost Bronze Knife Blade,ゴーストブロンズのナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[7].Name,Tin Knife Blade,スズのナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[8].Name,Tin Bronze Knife Blade,スズ青銅のナイフ刃
-Shape_MetalKnifeBlade_AlternateNames[9].Name,White Bronze Knife Blade,ホワイトブロンズのナイフ刃
+Shape_MetalKnifeBlade_AlternateNames[5].Name,Copper Knife Blade,銅のナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[6].Name,Ghost Bronze Knife Blade,ゴーストブロンズのナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[7].Name,Tin Knife Blade,スズのナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[8].Name,Tin Bronze Knife Blade,スズ青銅のナイフの刃
+Shape_MetalKnifeBlade_AlternateNames[9].Name,White Bronze Knife Blade,ホワイトブロンズのナイフの刃
 Shape_MetalKnifeBlade_AlternateNames[11].Name,Iron Knife Blade,
 Shape_MetalKnifeBladeQWE_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalKnifeBladeQWE_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalKnifeBladeQWE_Progress.OnFull.ActionDescription,Knife Blade smelted!,ナイフ刃の精錬完了！
+Shape_MetalKnifeBladeQWE_Progress.OnFull.ActionDescription,Knife Blade smelted!,ナイフの刃の精錬完了！
 Shape_MetalKnifeBladeQWE_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalKnifeBladeQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalKnifeBladeQWE_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17666,7 +17666,7 @@ Shape_MetalRynd_AlternateNames[1].Description,Needs to cool down before it can b
 Shape_MetalRynd_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalRynd_FuelCapacity.OnZero.ActionDescription,Fire Striker Finished!,
 Shape_MetalRynd_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalRynd_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみ刃が鋳造された！
+Shape_MetalRynd_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみの刃が鋳造された！
 Shape_MetalRynd_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalRynd_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalRynd_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17676,7 +17676,7 @@ Shape_MetalRynd_OnStatsChangeActions[0].ActionName,Set Strikes to 4 if Material 
 Shape_MetalRynd_OnStatsChangeActions[1].ActionName,Set Strikes to +1 if Material is Iron ( metal type 200 ) of 30% quality or higher,
 Shape_MetalRynd_OnStatsChangeActions[2].ActionName,Set Strikes to +1 if Material is Iron ( metal type 200 ) of 50% quality or higher,
 Shape_MetalRynd_OnStatsChangeActions[3].ActionName,Backwards Comptability - if Metal Type is 0 put it to 200,
-Shape_MetalScytheBlade_CardName,Metal Scythe Blade,金属製大鎌の刃
+Shape_MetalScytheBlade_CardName,Metal Scythe Blade,金属製の大鎌の刃
 Shape_MetalScytheBlade_CardDescription,Can be used to make a scythe.,大鎌を作るのに使える。
 Shape_MetalScytheBlade_AlternateNames[0].Name,Copper Scythe Blade,銅の大鎌の刃
 Shape_MetalScytheBlade_AlternateNames[1].Name,Ghost Bronze Scythe Blade,ゴーストブロンズの大鎌の刃
@@ -17707,23 +17707,23 @@ Shape_MetalScytheBlade_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and i
 Shape_MetalScytheBlade_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalScytheBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalScytheBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalShovelHeadQWE_CardName,Metal Shovel Head,金属製シャベル頭
-Shape_MetalShovelHeadQWE_CardDescription,Required for crafting metal shovels.,金属製シャベルの作成に必要。
-Shape_MetalShovelHead_AlternateNames[0].Name,Copper Shovel Head,銅のシャベル刃
-Shape_MetalShovelHead_AlternateNames[1].Name,Ghost Bronze Shovel Head,ゴーストブロンズのシャベル刃
-Shape_MetalShovelHead_AlternateNames[2].Name,Tin Shovel Head,スズのシャベル刃
-Shape_MetalShovelHead_AlternateNames[3].Name,Tin Bronze Shovel Head,スズ青銅のシャベル刃
-Shape_MetalShovelHead_AlternateNames[4].Name,White Bronze Shovel Head,ホワイトブロンズのシャベル刃
+Shape_MetalShovelHeadQWE_CardName,Metal Shovel Head,金属製のシャベルの刃
+Shape_MetalShovelHeadQWE_CardDescription,Required for crafting metal shovels.,金属製のシャベルの作成に必要。
+Shape_MetalShovelHead_AlternateNames[0].Name,Copper Shovel Head,銅のシャベルの刃
+Shape_MetalShovelHead_AlternateNames[1].Name,Ghost Bronze Shovel Head,ゴーストブロンズのシャベルの刃
+Shape_MetalShovelHead_AlternateNames[2].Name,Tin Shovel Head,スズのシャベルの刃
+Shape_MetalShovelHead_AlternateNames[3].Name,Tin Bronze Shovel Head,スズ青銅のシャベルの刃
+Shape_MetalShovelHead_AlternateNames[4].Name,White Bronze Shovel Head,ホワイトブロンズのシャベルの刃
 Shape_MetalShovelHead_AlternateNames[10].Name,Iron Shovel Head,
-Shape_MetalShovelHead_AlternateNames[5].Name,Copper Shovel Head,銅のシャベル刃
-Shape_MetalShovelHead_AlternateNames[6].Name,Ghost Bronze Shovel Head,ゴーストブロンズのシャベル刃
-Shape_MetalShovelHead_AlternateNames[7].Name,Tin Shovel Head,スズのシャベル刃
-Shape_MetalShovelHead_AlternateNames[8].Name,Tin Bronze Shovel Head,スズ青銅のシャベル刃
-Shape_MetalShovelHead_AlternateNames[9].Name,White Bronze Shovel Head,ホワイトブロンズのシャベル刃
+Shape_MetalShovelHead_AlternateNames[5].Name,Copper Shovel Head,銅のシャベルの刃
+Shape_MetalShovelHead_AlternateNames[6].Name,Ghost Bronze Shovel Head,ゴーストブロンズのシャベルの刃
+Shape_MetalShovelHead_AlternateNames[7].Name,Tin Shovel Head,スズのシャベルの刃
+Shape_MetalShovelHead_AlternateNames[8].Name,Tin Bronze Shovel Head,スズ青銅のシャベルの刃
+Shape_MetalShovelHead_AlternateNames[9].Name,White Bronze Shovel Head,ホワイトブロンズのシャベルの刃
 Shape_MetalShovelHead_AlternateNames[11].Name,Iron Shovel Head,
 Shape_MetalShovelHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalShovelHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalShovelHeadQWE_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベル頭の精錬完了！
+Shape_MetalShovelHeadQWE_Progress.OnFull.ActionDescription,Shovel Head smelted!,シャベルの刃の精錬完了！
 Shape_MetalShovelHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalShovelHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalShovelHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17738,7 +17738,7 @@ Shape_MetalShovelHead_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and in
 Shape_MetalShovelHead_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalShovelHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalShovelHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalSickleBlade_CardName,Metal Sickle Blade,金属製鎌の刃
+Shape_MetalSickleBlade_CardName,Metal Sickle Blade,金属製の鎌の刃
 Shape_MetalSickleBlade_CardDescription,Can be used to make a sickle.,鎌を作るのに使える。
 Shape_MetalSickleBlade_AlternateNames[0].Name,Copper Sickle Blade,銅の鎌の刃
 Shape_MetalSickleBlade_AlternateNames[1].Name,Ghost Bronze Sickle Blade,ゴーストブロンズの鎌の刃
@@ -17769,7 +17769,7 @@ Shape_MetalSickleBlade_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and i
 Shape_MetalSickleBlade_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalSickleBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalSickleBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalSkinningKnifeBlade_CardName,Metal Skinning Knife Blade,金属製皮剥ぎナイフの刃
+Shape_MetalSkinningKnifeBlade_CardName,Metal Skinning Knife Blade,金属製の皮剥ぎナイフの刃
 Shape_MetalSkinningKnifeBlade_CardDescription,Can be used to make a skinning knife.,皮剥ぎナイフを作るのに使える。
 Shape_MetalSkinningKnifeBlade_AlternateNames[0].Name,Copper Skinning Knife Blade,銅の皮剥ぎナイフの刃
 Shape_MetalSkinningKnifeBlade_AlternateNames[1].Name,Ghost Bronze Skinning Knife Blade,ゴーストブロンズの皮剥ぎナイフの刃
@@ -17800,15 +17800,15 @@ Shape_MetalSkinningKnifeBlade_OnStatsChangeActions[5].ActionName,Set Strikes to 
 Shape_MetalSkinningKnifeBlade_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalSkinningKnifeBlade_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalSkinningKnifeBlade_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-CopperSpearHeadQWE_CardName,Metal Spear Head,金属の槍先
+CopperSpearHeadQWE_CardName,Metal Spear Head,金属製の槍の穂先
 CopperSpearHeadQWE_CardDescription,Can be used to make a spear.,槍の製作に使用できる。
-Shape_MetalSpearHead_AlternateNames[0].Name,Copper Spear Head,銅製槍先
+Shape_MetalSpearHead_AlternateNames[0].Name,Copper Spear Head,銅の槍の穂先
 Shape_MetalSpearHead_AlternateNames[1].Name,Ghost Bronze Spear Head,ゴーストブロンズの槍の穂先
 Shape_MetalSpearHead_AlternateNames[2].Name,Tin Spear Head,スズの槍の穂先
 Shape_MetalSpearHead_AlternateNames[3].Name,Tin Bronze Spear Head,スズ青銅の槍の穂先
 Shape_MetalSpearHead_AlternateNames[4].Name,White Bronze Spear Head,ホワイトブロンズの槍の穂先
 Shape_MetalSpearHead_AlternateNames[10].Name,White Iron Head,
-Shape_MetalSpearHead_AlternateNames[5].Name,Copper Spear Head,銅製槍先
+Shape_MetalSpearHead_AlternateNames[5].Name,Copper Spear Head,銅の槍の穂先
 Shape_MetalSpearHead_AlternateNames[6].Name,Ghost Bronze Spear Head,ゴーストブロンズの槍の穂先
 Shape_MetalSpearHead_AlternateNames[7].Name,Tin Spear Head,スズの槍の穂先
 Shape_MetalSpearHead_AlternateNames[8].Name,Tin Bronze Spear Head,スズ青銅の槍の穂先
@@ -17816,7 +17816,7 @@ Shape_MetalSpearHead_AlternateNames[9].Name,White Bronze Spear Head,ホワイト
 Shape_MetalSpearHead_AlternateNames[11].Name,Iron Spear Head,
 Shape_MetalSpearHeadQWE_FuelCapacity.CardStatName,Temperature,温度
 Shape_MetalSpearHeadQWE_Progress.CardStatName,Smelted,精錬済み
-Shape_MetalSpearHeadQWE_Progress.OnFull.ActionDescription,Spear Head smelted!,槍先の精錬完了！
+Shape_MetalSpearHeadQWE_Progress.OnFull.ActionDescription,Spear Head smelted!,槍の穂先の精錬完了！
 Shape_MetalSpearHeadQWE_SpecialDurability1.CardStatName,Strikes,打撃数
 Shape_MetalSpearHeadQWE_SpecialDurability2.CardStatName,Metal Quality,金属の質
 Shape_MetalSpearHeadQWE_SpecialDurability3.CardStatName,Quality,クオリティ
@@ -17831,7 +17831,7 @@ Shape_MetalSpearHead_OnStatsChangeActions[5].ActionName,Set Strikes to 1 and inc
 Shape_MetalSpearHead_OnStatsChangeActions[6].ActionName,Set Strikes to 3 and increase quality by up to 6 if Material is Tin Bronze ( metal type 130 ),
 Shape_MetalSpearHead_OnStatsChangeActions[7].ActionName,Set Strikes to 2 and increase quality by up to 10 if Material is White Bronze ( metal type 140 ),
 Shape_MetalSpearHead_OnStatsChangeActions[8].ActionName,Backwards Comptability - if Metal Type is 0 put it to 100,
-Shape_MetalSpoonBit_CardName,Metal Spoon Bit,金属製スプーンビット
+Shape_MetalSpoonBit_CardName,Metal Spoon Bit,金属製のスプーンビット
 Shape_MetalSpoonBit_CardDescription,Can be used to make a spoon auger.,繰り錐を作るために使える。
 Shape_MetalSpoonBit_AlternateNames[0].Name,Copper Spoon Bit,銅のスプーンビット
 Shape_MetalSpoonBit_AlternateNames[1].Name,Ghost Bronze Spoon Bit,ゴーストブロンズのスプーンビット
@@ -17922,7 +17922,7 @@ ToolOrWeapon_Rynd_Metal_CardName,Iron Rynd,
 ToolOrWeapon_Rynd_Metal_SpoilageTime.CardStatName,Beauty,美しさ
 ToolOrWeapon_Rynd_Metal_FuelCapacity.CardStatName,Temperature,温度
 ToolOrWeapon_Rynd_Metal_Progress.CardStatName,Smelted,精錬済み
-ToolOrWeapon_Rynd_Metal_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみ刃が鋳造された！
+ToolOrWeapon_Rynd_Metal_Progress.OnFull.ActionDescription,Chisel Blade smelted!,のみの刃が鋳造された！
 ToolOrWeapon_Rynd_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
 ToolOrWeapon_Rynd_Metal_SpecialDurability3.CardStatName,Quality,クオリティ
 ToolOrWeapon_Rynd_Metal_SpecialDurability4.CardStatName,Metal Type,金属の種類
@@ -18567,7 +18567,7 @@ FurMittens__CardInteractions[0].ActionName,Repair,修理する
 FurMittens__DismantleActions[0].ActionName,Dismantle,解体する
 IceSkates_CardName,Ice Skates,スケート靴
 IceSkates_CardDescription,Bone skates that can be strapped to the feet and let you glide across frozen rivers with little effort and great entertainment.,足に括りつけて使う骨製の氷靴。少ない力で凍った川を滑走できる。
-LeatherBracers_CardName,Leather Bracers,革のブレイサー
+LeatherBracers_CardName,Leather Bracers,革の腕当て
 LeatherBracers_CardDescription,Provides protection and insulation.\n\n<b>MUST BE EQUIPPED TO WORK</b>,体を温め、身を守ってくれる。\n\n<b>装備しないと使えない</b>
 LeatherBracers_AlternateNames[0].Name,Green Leather Bracers,緑の革の腕当て
 LeatherBracers_AlternateNames[1].Name,Red Leather Bracers,赤い革の腕当て
@@ -19527,7 +19527,7 @@ WaterskinWaterProofed_UsageDurability.CardStatName,Waterproofing,防水性
 WaterskinWaterProofed_FuelCapacity.CardStatName,Temperature,温度
 WaterskinWaterProofed_CardInteractions[0].ActionName,Waterproof,防水
 AntlerPick_CardName,Antler,角のピック
-Antler_CardDescription,"A deer antler, can work as a makeshift shovel.",鹿の角。ショベルとして使えるかも。
+Antler_CardDescription,"A deer antler, can work as a makeshift shovel.",鹿の角。シャベルとして使えるかも。
 AntlerPick_SpecialDurability2.CardStatName,Quality,クオリティ
 Axe_Flint_CardName,Flint Axe,火打石の斧
 Axe_Flint_CardDescription,"Sharp enough to cut down trees, ideal for clearing overgrowth and producing wood.",木を切れるほど切れ味がいい。雑草の処理や木材を作るためにも使える。
@@ -19681,7 +19681,7 @@ SaddleQuern_CardDescription,A stone basin for crushing things into powder more e
 SaddleQuern_SpecialDurability2.CardStatName,Quality,クオリティ
 SaddleQuern_CardInteractions[0].ActionName,Combine,組み合わせる
 SaddleQuern_DismantleActions[0].ActionName,Mill,製粉
-ShovelWooden_CardName,Wooden Shovel,木のショベル
+ShovelWooden_CardName,Wooden Shovel,木のシャベル
 ShovelWooden_CardDescription,"A tool for digging dirt, mud and snow more effectively.",土、泥、雪をより効率よく掘るために使える。
 Spindle_CardName,Spindle,紡錘器
 Spindle_CardDescription,Used for spinning fibers into twine or yarn more effectively.,繊維をより効率的に紐や糸へ紡ぐために使用できる。
@@ -19703,9 +19703,9 @@ ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_CardName,Blunt Broadhead Arrow,鈍っ�
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[0].Name,Blunt Copper Broadhead Arrow,鈍った銅の幅広矢
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[1].Name,Blunt Ghost Bronze Broadhead Arrow,鈍ったゴーストブロンズの幅広矢
-ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[2].Name,Blunt Tin Broadhead Arrow,鈍ったスズの幅広鏃矢
-ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[3].Name,Blunt Tin Bronze Broadhead Arrow,鈍ったスズ青銅の幅広鏃矢
-ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[4].Name,Blunt White Bronze Broadhead Arrow,鈍ったホワイトブロンズの幅広鏃矢
+ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[2].Name,Blunt Tin Broadhead Arrow,鈍ったスズの幅広矢
+ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[3].Name,Blunt Tin Bronze Broadhead Arrow,鈍ったスズ青銅の幅広矢
+ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[4].Name,Blunt White Bronze Broadhead Arrow,鈍ったホワイトブロンズの幅広矢
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_AlternateNames[5].Name,Blunt Iron Broadhead Arrow,
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19715,7 +19715,7 @@ ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_CardInteractions[0].ActionName,Sharpen
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_ArrowBroadhead_MetalQQQ_DismantleActions[0].ActionName,Dismantle,解体する
-Arrow_CopperBluntQWE_CardName,Blunt Metal Arrow,鈍った金属の矢
+Arrow_CopperBluntQWE_CardName,Blunt Metal Arrow,鈍った金属製の矢
 Arrow_CopperBluntQWE_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
 ToolOrWeaponBlunt_Arrow_Metal_AlternateNames[0].Name,Blunt Copper Arrow,鈍った銅の矢
 ToolOrWeaponBlunt_Arrow_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Arrow,鈍ったゴーストブロンズの矢
@@ -19730,7 +19730,7 @@ ToolOrWeaponBlunt_Arrow_MetalQWE_SpecialDurability4.CardStatName,Metal Type,金�
 ToolOrWeaponBlunt_Arrow_MetalQWE_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Arrow_MetalQWE_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Arrow_MetalQWE_DismantleActions[0].ActionName,Dismantle,解体する
-Axe_CopperBluntQWE_CardName,Blunt Metal Axe,鈍った金属の斧
+Axe_CopperBluntQWE_CardName,Blunt Metal Axe,鈍った金属製の斧
 Axe_CopperBluntQWE_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
 ToolOrWeaponBlunt_Axe_MetalQWR_AlternateNames[0].Name,Blunt Copper Axe,鈍った銅の斧
 ToolOrWeaponBlunt_Axe_MetalQWR_AlternateNames[1].Name,Blunt Ghost Bronze Axe,鈍ったゴーストブロンズの斧
@@ -19745,13 +19745,13 @@ Axe_MetalBluntQWE_SpecialDurability4.CardStatName,Metal Type,金属の種類
 Axe_MetalBluntQWE_CardInteractions[0].ActionName,Sharpen,研ぐ
 Axe_MetalBluntQWE_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Axe_MetalQWE_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_ButcheringKnife_Metal_CardName,Blunt Metal Butchering Knife,刃こぼれした金属製の解体ナイフ
+ToolOrWeaponBlunt_ButcheringKnife_Metal_CardName,Blunt Metal Butchering Knife,鈍った金属製の解体ナイフ
 ToolOrWeaponBlunt_ButcheringKnife_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[0].Name,Blunt Copper Butchering Knife,刃こぼれした銅の解体ナイフ
-ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Butchering Knife,刃こぼれしたゴーストブロンズの解体ナイフ
-ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[2].Name,Blunt Tin Butchering Knife,刃こぼれしたスズの解体ナイフ
-ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[3].Name,Blunt Tin Bronze Butchering Knife,刃こぼれしたスズ青銅の解体ナイフ
-ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[4].Name,Blunt White Bronze Butchering Knife,刃こぼれしたホワイトブロンズの解体ナイフ
+ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[0].Name,Blunt Copper Butchering Knife,鈍った銅の解体ナイフ
+ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Butchering Knife,鈍ったゴーストブロンズの解体ナイフ
+ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[2].Name,Blunt Tin Butchering Knife,鈍ったスズの解体ナイフ
+ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[3].Name,Blunt Tin Bronze Butchering Knife,鈍ったスズ青銅の解体ナイフ
+ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[4].Name,Blunt White Bronze Butchering Knife,鈍ったホワイトブロンズの解体ナイフ
 ToolOrWeaponBlunt_ButcheringKnife_Metal_AlternateNames[5].Name,Blunt Iron Butchering Knife,
 ToolOrWeaponBlunt_ButcheringKnife_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_ButcheringKnife_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19761,13 +19761,13 @@ ToolOrWeaponBlunt_ButcheringKnife_Metal_CardInteractions[0].ActionName,Sharpen,�
 ToolOrWeaponBlunt_ButcheringKnife_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_ButcheringKnife_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_ButcheringKnife_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_Chisel_Metal_CardName,Blunt Metal Chisel,刃こぼれした金属製のみ
+ToolOrWeaponBlunt_Chisel_Metal_CardName,Blunt Metal Chisel,鈍った金属製ののみ
 ToolOrWeaponBlunt_Chisel_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[0].Name,Blunt Copper Chisel,刃こぼれした銅ののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Chisel,刃こぼれしたゴーストブロンズののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[2].Name,Blunt Tin Chisel,刃こぼれしたスズののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[3].Name,Blunt Tin Bronze Chisel,刃こぼれしたスズ青銅ののみ
-ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[4].Name,Blunt White Bronze Chisel,刃こぼれしたホワイトブロンズののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[0].Name,Blunt Copper Chisel,鈍った銅ののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Chisel,鈍ったゴーストブロンズののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[2].Name,Blunt Tin Chisel,鈍ったスズののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[3].Name,Blunt Tin Bronze Chisel,鈍ったスズ青銅ののみ
+ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[4].Name,Blunt White Bronze Chisel,鈍ったホワイトブロンズののみ
 ToolOrWeaponBlunt_Chisel_Metal_AlternateNames[5].Name,Blunt Iron Chisel,
 ToolOrWeaponBlunt_Chisel_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_Chisel_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19777,13 +19777,13 @@ ToolOrWeaponBlunt_Chisel_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Chisel_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Chisel_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Chisel_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_Drawknife_Metal_CardName,Blunt Metal Drawknife,刃こぼれした金属製ドローナイフ
+ToolOrWeaponBlunt_Drawknife_Metal_CardName,Blunt Metal Drawknife,鈍った金属製のドローナイフ
 ToolOrWeaponBlunt_Drawknife_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[0].Name,Blunt Copper Drawknife,刃こぼれした銅のドローナイフ
-ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Drawknife,刃こぼれしたゴーストブロンズのドローナイフ
-ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[2].Name,Blunt Tin Drawknife,刃こぼれしたスズのドローナイフ
-ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[3].Name,Blunt Tin Bronze Drawknife,刃こぼれしたスズ青銅のドローナイフ
-ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[4].Name,Blunt White Bronze Drawknife,刃こぼれしたホワイトブロンズのドローナイフ
+ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[0].Name,Blunt Copper Drawknife,鈍った銅のドローナイフ
+ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Drawknife,鈍ったゴーストブロンズのドローナイフ
+ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[2].Name,Blunt Tin Drawknife,鈍ったスズのドローナイフ
+ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[3].Name,Blunt Tin Bronze Drawknife,鈍ったスズ青銅のドローナイフ
+ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[4].Name,Blunt White Bronze Drawknife,鈍ったホワイトブロンズのドローナイフ
 ToolOrWeaponBlunt_Drawknife_Metal_AlternateNames[5].Name,Blunt Iron Drawknife,
 ToolOrWeaponBlunt_Drawknife_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_Drawknife_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19804,13 +19804,13 @@ ToolOrWeaponBlunt_Handsaw_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Handsaw_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Handsaw_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Handsaw_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_Hoe_Metal_CardName,Blunt Metal Hoe,刃こぼれした金属製クワ
+ToolOrWeaponBlunt_Hoe_Metal_CardName,Blunt Metal Hoe,鈍った金属製のクワ
 ToolOrWeaponBlunt_Hoe_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[0].Name,Blunt Copper Hoe,刃こぼれした銅のクワ
-ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Hoe,刃こぼれしたゴーストブロンズのクワ
-ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[2].Name,Blunt Tin Hoe,刃こぼれしたスズのクワ
-ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[3].Name,Blunt Tin Bronze Hoe,刃こぼれしたスズ青銅のクワ
-ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[4].Name,Blunt White Bronze Hoe,刃こぼれしたホワイトブロンズのクワ
+ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[0].Name,Blunt Copper Hoe,鈍った銅のクワ
+ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Hoe,鈍ったゴーストブロンズのクワ
+ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[2].Name,Blunt Tin Hoe,鈍ったスズのクワ
+ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[3].Name,Blunt Tin Bronze Hoe,鈍ったスズ青銅のクワ
+ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[4].Name,Blunt White Bronze Hoe,鈍ったホワイトブロンズのクワ
 ToolOrWeaponBlunt_Hoe_Metal_AlternateNames[5].Name,Blunt iron Hoe,
 ToolOrWeaponBlunt_Hoe_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_Hoe_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19820,7 +19820,7 @@ ToolOrWeaponBlunt_Hoe_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Hoe_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Hoe_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Hoe_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-KnifeCopperBlunt_CardName,Blunt Metal Knife,鈍った金属ナイフ
+KnifeCopperBlunt_CardName,Blunt Metal Knife,鈍った金属製のナイフ
 KnifeCopperBlunt_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
 ToolOrWeaponBlunt_Knife_MetalQWR_AlternateNames[0].Name,Blunt Copper Knife,鈍った銅のナイフ
 ToolOrWeaponBlunt_Knife_MetalQWR_AlternateNames[1].Name,Blunt Ghost Bronze Knife,鈍ったゴーストブロンズのナイフ
@@ -19835,7 +19835,7 @@ ToolOrWeaponBlunt_Knife_MetalQWE_SpecialDurability4.CardStatName,Metal Type,金�
 ToolOrWeaponBlunt_Knife_MetalQWE_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Knife_MetalQWE_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Knife_MetalQWE_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_Scythe_Metal_CardName,Blunt Metal Scythe,刃こぼれした金属製大鎌
+ToolOrWeaponBlunt_Scythe_Metal_CardName,Blunt Metal Scythe,鈍った金属製の大鎌
 ToolOrWeaponBlunt_Scythe_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
 ToolOrWeaponBlunt_Scythe_Metal_AlternateNames[0].Name,Blunt Copper Scythe,鈍った銅の大鎌
 ToolOrWeaponBlunt_Scythe_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Scythe,鈍ったゴーストブロンズの大鎌
@@ -19851,9 +19851,9 @@ ToolOrWeaponBlunt_Scythe_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Scythe_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Scythe_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Scythe_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_Shovel_MetalQWE_CardName,Blunt Metal Shovel,鈍った金属製シャベル
+ToolOrWeaponBlunt_Shovel_MetalQWE_CardName,Blunt Metal Shovel,鈍った金属製のシャベル
 ToolOrWeaponBlunt_Shovel_MetalQWE_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_Shovel_MetalQWE_AlternateNames[0].Name,Blunt Copper Shovel,鈍った銅製シャベル
+ToolOrWeaponBlunt_Shovel_MetalQWE_AlternateNames[0].Name,Blunt Copper Shovel,鈍った銅のシャベル
 ToolOrWeaponBlunt_Shovel_MetalQWR_AlternateNames[1].Name,Blunt Ghost Bronze Shovel,鈍ったゴーストブロンズのシャベル
 ToolOrWeaponBlunt_Shovel_MetalQWR_AlternateNames[2].Name,Blunt Tin Shovel,鈍ったスズのシャベル
 ToolOrWeaponBlunt_Shovel_MetalQWR_AlternateNames[3].Name,Blunt Tin Bronze Shovel,鈍ったスズ青銅のシャベル
@@ -19882,13 +19882,13 @@ ToolOrWeaponBlunt_Sickle_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Sickle_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Sickle_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Sickle_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_SkinningKnife_Metal_CardName,Blunt Metal Skinning Knife,刃こぼれした金属製皮剥ぎナイフ
+ToolOrWeaponBlunt_SkinningKnife_Metal_CardName,Blunt Metal Skinning Knife,鈍った金属製の皮剥ぎナイフ
 ToolOrWeaponBlunt_SkinningKnife_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[0].Name,Blunt Copper Skinning Knife,刃こぼれした銅の皮剥ぎナイフ
-ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Skinning Knife,刃こぼれしたゴーストブロンズの皮剥ぎナイフ
-ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[2].Name,Blunt Tin Skinning Knife,刃こぼれしたスズの皮剥ぎナイフ
-ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[3].Name,Blunt Tin Bronze Skinning Knife,刃こぼれしたスズ青銅の皮剥ぎナイフ
-ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[4].Name,Blunt White Bronze Skinning Knife,刃こぼれしたホワイトブロンズの皮剥ぎナイフ
+ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[0].Name,Blunt Copper Skinning Knife,鈍った銅の皮剥ぎナイフ
+ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Skinning Knife,鈍ったゴーストブロンズの皮剥ぎナイフ
+ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[2].Name,Blunt Tin Skinning Knife,鈍ったスズの皮剥ぎナイフ
+ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[3].Name,Blunt Tin Bronze Skinning Knife,鈍ったスズ青銅の皮剥ぎナイフ
+ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[4].Name,Blunt White Bronze Skinning Knife,鈍ったホワイトブロンズの皮剥ぎナイフ
 ToolOrWeaponBlunt_SkinningKnife_Metal_AlternateNames[5].Name,Blunt Iron Skinning Knife,
 ToolOrWeaponBlunt_SkinningKnife_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_SkinningKnife_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19915,7 +19915,7 @@ ToolOrWeaponBlunt_SpearHunting_MetalQQQ_CardInteractions[1].ActionName,Sharpen,�
 ToolOrWeaponBlunt_SpearHunting_MetalQQQ_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_SpearHunting_MetalQQQ_DismantleActions[0].ActionName,Train,練習する
 ToolOrWeaponBlunt_SpearHunting_MetalQQQ_DismantleActions[1].ActionName,Dismantle,解体する
-Spear_CopperBluntQWE_CardName,Blunt Metal Spear,鈍った金属の槍
+Spear_CopperBluntQWE_CardName,Blunt Metal Spear,鈍った金属製の槍
 Spear_CopperBluntQWE_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
 ToolOrWeaponBlunt_Spear_Metal_AlternateNames[0].Name,Blunt Copper Spear,鈍った銅の槍
 ToolOrWeaponBlunt_Spear_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Spear,鈍ったゴーストブロンズの槍
@@ -19931,13 +19931,13 @@ ToolOrWeaponBlunt_Spear_MetalQWE_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Spear_MetalQWE_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_Spear_MetalQWE_DismantleActions[0].ActionName,Train,練習する
 ToolOrWeaponBlunt_Spear_MetalQWE_DismantleActions[1].ActionName,Dismantle,解体する
-ToolOrWeaponBlunt_SpoonAuger_Metal_CardName,Blunt Metal Spoon Auger,刃こぼれした金属製繰り錐
+ToolOrWeaponBlunt_SpoonAuger_Metal_CardName,Blunt Metal Spoon Auger,鈍った金属製の繰り錐
 ToolOrWeaponBlunt_SpoonAuger_Metal_CardDescription,Should sharpen it with a stone before it can be used again.,再使用する前に石で研ぐ必要がある。
-ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[0].Name,Blunt Copper Spoon Auger,刃こぼれした銅の繰り錐
-ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Spoon Auger,刃こぼれしたゴーストブロンズの繰り錐
-ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[2].Name,Blunt Tin Spoon Auger,刃こぼれしたスズの繰り錐
-ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[3].Name,Blunt Tin Bronze Spoon Auger,刃こぼれしたスズ青銅の繰り錐
-ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[4].Name,Blunt White Bronze Spoon Auger,刃こぼれしたホワイトブロンズの繰り錐
+ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[0].Name,Blunt Copper Spoon Auger,鈍った銅の繰り錐
+ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[1].Name,Blunt Ghost Bronze Spoon Auger,鈍ったゴーストブロンズの繰り錐
+ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[2].Name,Blunt Tin Spoon Auger,鈍ったスズの繰り錐
+ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[3].Name,Blunt Tin Bronze Spoon Auger,鈍ったスズ青銅の繰り錐
+ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[4].Name,Blunt White Bronze Spoon Auger,鈍ったホワイトブロンズの繰り錐
 ToolOrWeaponBlunt_SpoonAuger_Metal_AlternateNames[5].Name,Blunt Iron Spoon Auger,
 ToolOrWeaponBlunt_SpoonAuger_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeaponBlunt_SpoonAuger_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
@@ -19947,7 +19947,7 @@ ToolOrWeaponBlunt_SpoonAuger_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_SpoonAuger_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_SpoonAuger_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeaponBlunt_SpoonAuger_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-AxeCopper_CardName,Metal Axe,金属の斧
+AxeCopper_CardName,Metal Axe,金属製の斧
 AxeCopper_CardDescription,A sharp axe ideal for working wood and cutting trees.,木材加工や伐採に適した鋭い斧。
 ToolOrWeapon_Axe_MetalQWR_AlternateNames[0].Name,Copper Axe,銅の斧
 ToolOrWeapon_Axe_MetalQWR_AlternateNames[1].Name,Ghost Bronze Axe,ゴーストブロンズの斧
@@ -20087,7 +20087,7 @@ ToolOrWeapon_Hook_MetalQWR_Progress.CardStatName,Beauty,美しさ
 ToolOrWeapon_Hook_MetalQWR_SpecialDurability2.CardStatName,Metal Quality,金属の質
 ToolOrWeapon_Hook_MetalQWR_SpecialDurability3.CardStatName,Quality,クオリティ
 ToolOrWeapon_Hook_MetalQWR_SpecialDurability4.CardStatName,Metal Type,金属の種類
-KnifeCopper_CardName,Metal Knife,金属ナイフ
+KnifeCopper_CardName,Metal Knife,金属製のナイフ
 KnifeCopper_CardDescription,"A small knife, can use it to cut or puncture things.\nCan sharpen it again when it becomes blunt.",小型のナイフ。切断や刺突に使用できる。\n鈍った場合は再び研ぐことができる。
 ToolOrWeapon_Knife_MetalQWR_AlternateNames[0].Name,Copper Knife,銅のナイフ
 ToolOrWeapon_Knife_MetalQWR_AlternateNames[1].Name,Ghost Bronze Knife,ゴーストブロンズのナイフ
@@ -20186,7 +20186,7 @@ ToolOrWeapon_Scythe_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeapon_Scythe_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeapon_Scythe_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeapon_Scythe_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ShovelCopper_CardName,Metal Shovel,金属製シャベル
+ShovelCopper_CardName,Metal Shovel,金属製のシャベル
 ShovelCopper_CardDescription,I can dig pretty well with this.,これならかなり掘りやすい。
 ToolOrWeapon_Shovel_MetalQWR_AlternateNames[0].Name,Copper Shovel,銅のシャベル
 ToolOrWeapon_Shovel_MetalQWR_AlternateNames[1].Name,Ghost Bronze Shovel,ゴーストブロンズのシャベル
@@ -20273,20 +20273,20 @@ ToolOrWeapon_SpoonAuger_Metal_CardInteractions[0].ActionName,Sharpen,研ぐ
 ToolOrWeapon_SpoonAuger_Metal_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeapon_SpoonAuger_Metal_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeapon_SpoonAuger_Metal_DismantleActions[0].ActionName,Dismantle,解体する
-ToolOrWeapon_ThreadedNeedle_Metal_CardName,Threaded Metal Needle,糸付き金属針
+ToolOrWeapon_ThreadedNeedle_Metal_CardName,Threaded Metal Needle,糸を通した金属製の針
 ToolOrWeapon_ThreadedNeedle_Metal_CardDescription,Needed to craft more complex cloth and leather items.,高度な布と革のアイテムを作るために必要。
-ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[0].Name,Threaded Copper Needle,糸付き銅針
-ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[1].Name,Threaded Ghost Bronze Needle,糸付きゴーストブロンズ針
-ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[2].Name,Threaded Tin Needle,糸付きスズ針
-ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[3].Name,Threaded Tin Bronze Needle,糸付きスズ青銅針
-ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[4].Name,Threaded White Bronze Needle,糸付きホワイトブロンズ針
+ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[0].Name,Threaded Copper Needle,糸を通した銅の針
+ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[1].Name,Threaded Ghost Bronze Needle,糸を通したゴーストブロンズの針
+ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[2].Name,Threaded Tin Needle,糸を通したスズの針
+ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[3].Name,Threaded Tin Bronze Needle,糸を通したスズ青銅の針
+ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[4].Name,Threaded White Bronze Needle,糸を通したホワイトブロンズの針
 ToolOrWeapon_ThreadedNeedle_Metal_AlternateNames[5].Name,Threaded Iron Needle,
 ToolOrWeapon_ThreadedNeedle_Metal_Progress.CardStatName,Beauty,美しさ
 ToolOrWeapon_ThreadedNeedle_Metal_SpecialDurability2.CardStatName,Metal Quality,金属の質
 ToolOrWeapon_ThreadedNeedle_Metal_SpecialDurability3.CardStatName,Quality,クオリティ
 ToolOrWeapon_ThreadedNeedle_Metal_SpecialDurability4.CardStatName,Metal Type,金属の種類
 ToolOrWeapon_ThreadedNeedle_Metal_DismantleActions[0].ActionName,Remove Cord,紐を外す
-ToolOrWeapon_Torc_Metal_CardName,Metal Torc,金属製トルク
+ToolOrWeapon_Torc_Metal_CardName,Metal Torc,金属製のトルク
 ToolOrWeapon_Torc_Metal_CardDescription,A neck ornament.\n\n\nIncreases wellbeing.,首飾り。\n\n\n幸福度を上昇させる。
 ToolOrWeapon_Torc_Metal_AlternateNames[0].Name,Copper Torc,銅のトルク
 ToolOrWeapon_Torc_Metal_AlternateNames[1].Name,Ghost Bronze Torc,ゴーストブロンズのトルク
@@ -20396,9 +20396,9 @@ ToolOrWeapon_ArrowBroadhead_MetalQQQ_CardName,Broadhead Arrow,幅広矢
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_CardDescription,Wide bladed arrows designed to tear deep wounds and draw heavy bleeding.\n\nSharp enough to pierce through the hides of larger animals.,深い裂傷と大量出血を引き起こすために作られた幅広の矢。\n\n大型動物の毛皮すら貫けるほど鋭い。
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[0].Name,Copper Broadhead Arrow,銅の幅広矢
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[1].Name,Ghost Bronze Broadhead Arrow,ゴーストブロンズの幅広矢
-ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[2].Name,Tin Broadhead Arrow,スズの幅広鏃矢
-ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[3].Name,Tin Bronze Broadhead Arrow,スズ青銅の幅広鏃矢
-ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[4].Name,White Bronze Broadhead Arrow,ホワイトブロンズの幅広鏃矢
+ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[2].Name,Tin Broadhead Arrow,スズの幅広矢
+ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[3].Name,Tin Bronze Broadhead Arrow,スズ青銅の幅広矢
+ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[4].Name,White Bronze Broadhead Arrow,ホワイトブロンズの幅広矢
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_AlternateNames[5].Name,Iron Broadhead Arrow,
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_SpoilageTime.CardStatName,Sharpness,鋭さ
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_SpoilageTime.OnZero.ActionDescription,Arrow is blunt!,矢の切れ味が落ちている！
@@ -20411,7 +20411,7 @@ ToolOrWeapon_ArrowBroadhead_MetalQQQ_CardInteractions[0].ActionName,Sharpen,研�
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeapon_ArrowBroadhead_MetalQQQ_DismantleActions[0].ActionName,Dismantle,解体する
-Arrow_CopperQWE_CardName,Metal Arrow,金属の矢
+Arrow_CopperQWE_CardName,Metal Arrow,金属製の矢
 Arrow_CopperQWE_CardDescription,Sharp enough to pierce through the hides of larger animal.,大型動物の皮膚を貫通できる鋭さを持つ。
 ToolOrWeapon_Arrow_Metal_AlternateNames[0].Name,Copper Arrow,銅の矢
 ToolOrWeapon_Arrow_Metal_AlternateNames[1].Name,Ghost Bronze Arrow,ゴーストブロンズの矢
@@ -20449,7 +20449,7 @@ ToolOrWeapon_SpearHunting_MetalQQQ_CardInteractions[1].ActionName,Sharpen,研ぐ
 ToolOrWeapon_SpearHunting_MetalQQQ_CardInteractions[2].ActionName,Sharpen,研ぐ
 ToolOrWeapon_SpearHunting_MetalQQQ_DismantleActions[0].ActionName,Train,練習する
 ToolOrWeapon_SpearHunting_MetalQQQ_DismantleActions[1].ActionName,Dismantle,解体する
-Spear_CopperQWE_CardName,Metal Spear,金属の槍
+Spear_CopperQWE_CardName,Metal Spear,金属製の槍
 Spear_CopperQWE_CardDescription,A close combat weapon with good reach. Good for hunting large game and defending yourself from predators.\n\nSharp enough to pierce through thick animal hides.,リーチに優れた近接武器。大型獣の狩猟や捕食者から身を守るのに適している。\n\n厚い獣皮を貫けるほど鋭い。
 ToolOrWeapon_Spear_Metal_AlternateNames[0].Name,Copper Spear,銅の槍
 ToolOrWeapon_Spear_Metal_AlternateNames[1].Name,Ghost Bronze Spear,ゴーストブロンズの槍
@@ -24183,16 +24183,16 @@ Huntsman2_TheSecretOfMetal_Obj3_CraftSomeBellows_ObjectiveDescription,Craft some
 Huntsman2_TheSecretOfMetal_Obj4_GrindGreenstoneIntoPowder_ObjectiveDescription,Grind Greenstone into Powder,グリーンストーンを砕いて粉にする
 Huntsman2_TheSecretOfMetal_Obj5_SmeltGreenstoneIntoCopper_ObjectiveDescription,Smelt Greenstone into Copper,グリーンストーンを精錬して銅を得る
 Huntsman2_TheSecretOfMetal_Obj6_MakeALumpOfCopper_ObjectiveDescription,Make a Lump of Copper,銅の塊を作る
-Huntsman2_TheSecretOfMetal_Obj7_MakeAMetalKnifeBlade_ObjectiveDescription,Make a Metal Knife Blade,金属ナイフの刃を作る
-Huntsman2_TheSecretOfMetal_Obj8_MakeAMetalKnife_ObjectiveDescription,Make a Metal Knife,金属ナイフを作る
+Huntsman2_TheSecretOfMetal_Obj7_MakeAMetalKnifeBlade_ObjectiveDescription,Make a Metal Knife Blade,金属製のナイフの刃を作る
+Huntsman2_TheSecretOfMetal_Obj8_MakeAMetalKnife_ObjectiveDescription,Make a Metal Knife,金属製のナイフを作る
 Huntsman2_TheSecretOfMetal_Sub1_FindSomeGreenStone_QuestTitle,Find some Greenstone,グリーンストーンを見つける
 Huntsman2_TheSecretOfMetal_Sub2_ResearchAndBuildAFurnace_QuestTitle,Research & Build a Furnace,溶鉱炉を研究して作る
 Huntsman2_TheSecretOfMetal_Sub3_CraftSomeBellows_QuestTitle,Craft some Bellows,ふいごを作る
 Huntsman2_TheSecretOfMetal_Sub4_GrindGreenstoneIntoPowder_QuestTitle,Grind Greenstone into Powder,グリーンストーンを砕いて粉にする
 Huntsman2_TheSecretOfMetal_Sub5_SmeltGreenstoneIntoCopper_QuestTitle,Smelt Greenstone into Copper,グリーンストーンを精錬して銅を得る
 Huntsman2_TheSecretOfMetal_Sub6_MakeALumpOfCopper_QuestTitle,Make a Lump of Copper,銅の塊を作る
-Huntsman2_TheSecretOfMetal_Sub7_MakeAMetalKnifeBlade_QuestTitle,Make a Metal Knife Blade,金属ナイフの刃を作る
-Huntsman2_TheSecretOfMetal_Sub8_MakeAMetalKnife_QuestTitle,Make a Metal Knife,金属ナイフを作る
+Huntsman2_TheSecretOfMetal_Sub7_MakeAMetalKnifeBlade_QuestTitle,Make a Metal Knife Blade,金属製のナイフの刃を作る
+Huntsman2_TheSecretOfMetal_Sub8_MakeAMetalKnife_QuestTitle,Make a Metal Knife,金属製のナイフを作る
 Huntsman2_WoodGathering_Completed_ObjectiveDescription,Wood Gathering,木材集め
 Huntsman2_WoodGathering_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Huntsman2_WoodGathering_Completed_Event_CardName,Wood Gathering,木材集め
@@ -24311,11 +24311,11 @@ Trapper_ButcheringTools_Completed_Event_DismantleActions[0].ActionName,Continue,
 Trapper_ButcheringTools_DisplayConditions_OnCompleteActions[0].ActionName,Completed,完了
 Trapper_ButcheringTools_Main_QuestTitle,Butchering Tools,屠殺道具
 Trapper_ButcheringTools_Obj1_ButcheringTools_ObjectiveDescription,Butchering Mat,解体用マット
-Trapper_ButcheringTools_Obj2_ButcheringKnife_ObjectiveDescription,Butchering Knife,解体用ナイフ
-Trapper_ButcheringTools_Obj3_MeatHook_ObjectiveDescription,Meat Hook,ミートフック
+Trapper_ButcheringTools_Obj2_ButcheringKnife_ObjectiveDescription,Butchering Knife,解体ナイフ
+Trapper_ButcheringTools_Obj3_MeatHook_ObjectiveDescription,Meat Hook,肉吊りフック
 Trapper_ButcheringTools_Sub1_ButcheringTools_QuestTitle,Butchering Mat,解体用マット
-Trapper_ButcheringTools_Sub2_ButcheringKnife_QuestTitle,Butchering Knife,解体用ナイフ
-Trapper_ButcheringTools_Sub3_MeatHook_QuestTitle,Meat Hook,ミートフック
+Trapper_ButcheringTools_Sub2_ButcheringKnife_QuestTitle,Butchering Knife,解体ナイフ
+Trapper_ButcheringTools_Sub3_MeatHook_QuestTitle,Meat Hook,肉吊りフック
 Trapper_SkinningTools_Completed_ObjectiveDescription,Skinning Tools,皮剥ぎ道具
 Trapper_SkinningTools_Completed_OnCompleteActions[0].ActionName,Completed,完了
 Trapper_SkinningTools_Completed_Event_CardName,Skinning Tools,皮剥ぎ道具
@@ -25000,7 +25000,7 @@ LandSickness_Statuses[1].GameName,Nausea,吐き気
 LandSickness_Statuses[2].GameName,Strong Nausea,ひどい吐き気
 LegProtection_GameName,Leg Protection,脚の保護
 LegProtection_Description,Protect your legs from different types of damage.,脚を様々なダメージから防ぐ。
-MeatHookButcheringBonus_Statuses[0].GameName,Meat Hook,ミートフック
+MeatHookButcheringBonus_Statuses[0].GameName,Meat Hook,肉吊りフック
 ModifierTravel_GameName,Travel Modifier,トラベル調整
 ModifierTravel_Statuses[0].GameName,Travel Modifier 1,トラベル調整１
 ModifierTravel_Statuses[1].GameName,Travel Modifier 2,トラベル調整２
@@ -27088,7 +27088,7 @@ Tab_1_Survival_Subtab_3_Medical_TabName,Medical,医療
 Tab_1_Survival_Subtab_4_Entertainment_TabName,Entertainment,娯楽
 Tab_1_Survival_Subtab_5_Cooking_TabName,Cooking,料理
 Tab_2_Construction_Subtab_1_WorkingTools_TabName,Basic Tools,基本的なツール
-Tab_2_Construction_Subtab_2_MetalTools_TabName,Metal Tools,金属製ツール
+Tab_2_Construction_Subtab_2_MetalTools_TabName,Metal Tools,金属製のツール
 Tab_2_Construction_Subtab_2_AdvancedTools_TabName,Advanced Tools,高度なツール
 Tab_2_Construction_Subtab_3_Materials_TabName,Materials,素材
 Tab_2_Construction_Subtab_4_Furniture_TabName,Furniture,家具
@@ -27173,7 +27173,7 @@ Spiritual_TabName,Spiritual,霊的
 Template_TabName,Template,テンプレート
 eTag_Backpack_InGameName,Back,リュック
 eTag_Belt_InGameName,Belt,ベルト
-eTag_Bracers_InGameName,Bracers,ブレイサー
+eTag_Bracers_InGameName,Bracers,腕当て
 eTag_Finger_InGameName,Finger,指
 eTag_Glasses_InGameName,Glasses,眼鏡
 eTag_Hands_InGameName,Gloves,手袋
@@ -27317,7 +27317,7 @@ GpTag_Log_TabName,Log,丸太
 GpTag_LogPiece_TabName,Log Piece,丸太の一部
 GpTag_Meat_TabName,Meat,肉
 GpTag_MetalNuggetQWE_TabName,Metal Nugget,金属の粒
-GpTag_MetalWire_TabName,Metal Wire,金属のワイヤー
+GpTag_MetalWire_TabName,Metal Wire,金属製のワイヤー
 GpTag_MiningTools_TabName,Mining Tool,
 GpTag_Myrtle_TabName,Myrtle,
 GpTag_Needle_TabName,Needle,針
@@ -27329,7 +27329,7 @@ GpTag_Seeds_TabName,Seeds,種子
 GpTag_SharpKnife_TabName,Sharp Cutting Tool,鋭利な切断工具
 GpTag_SharpAxe_TabName,Shaping Tool,
 GpTag_ShavingTool_TabName,Shaving Tool,削り加工道具
-GpTag_Shovel_TabName,Shovel,ショベル
+GpTag_Shovel_TabName,Shovel,シャベル
 GpTag_SinewCordage_TabName,Sinew Cordage,腱の紐
 GpTag_SmallHeatedIronBlank_TabName,Small Heated Iron Blank,
 GpTag_SmallLiquidContainer_TabName,Small Liquid Container,液体容器
@@ -27565,7 +27565,7 @@ tag_ContainerBowl_InGameName,Bowl Container,ボウルの容器
 tag_ContainerDirty_InGameName,Dirty Container,汚い容器
 tag_ContainerFermentation_InGameName,Bowl Container,ボウルの容器
 tag_ContainerLeaking_InGameName,Small Open Container,開いてる小さい容器
-tag_ContainerMetal_InGameName,Metal Container,金属の容器
+tag_ContainerMetal_InGameName,Metal Container,金属製の容器
 tag_ContainerOpenDeep_InGameName,Deep Open Container,深い容器
 tag_ContainerOpenLarge_InGameName,Large Open Container,大きい容器
 tag_ContainerOpenMedium_InGameName,Medium Open Container,中くらいの容器
@@ -27591,7 +27591,7 @@ tag_MiningTool_InGameName,Hammer,ハンマー
 tag_Backpack_InGameName,Backpack,バックパック
 tag_Bag_InGameName,Bag,カバン
 tag_Belt_InGameName,Belt,ベルト
-tag_Bracers_InGameName,Bracers,ブレイサー
+tag_Bracers_InGameName,Bracers,腕当て
 tag_Charm_InGameName,Charm,チャーム
 tag_Clothing_InGameName,Clothing,服
 tag_Dressing_InGameName,Dressing,包帯
@@ -27631,7 +27631,7 @@ tag_Satchel_InGameName,Satchel,ショルダーバッグ
 tag_Scraper_InGameName,Scraper,かき機
 tag_ShallowWater_InGameName,Shallow Water,浅い水
 tag_SharpShapingTool_InGameName,Sharp Shaping Tool,
-tag_Shovel_InGameName,Shovel,ショベル
+tag_Shovel_InGameName,Shovel,シャベル
 tag_SlowlyCharsOnMediumHeat_InGameName,Slowly Chars on Medium Heat,中火にかけるとゆっくりと焦がせる
 tag_Spear_InGameName,Spear,槍
 tag_Spillable_InGameName,Spillable,こぼれ注意

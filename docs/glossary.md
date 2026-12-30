@@ -72,6 +72,42 @@
 | 〜 Molten / Solidified / Prepared Crucible（るつぼ） | 〜溶融るつぼ / 凝固るつぼ / 準備済みるつぼ | |
 | Iron Striker / Fire Striker | 火打ち金 | 火打金、火打ち具 |
 
+## ツール・装備
+
+部品・道具の名前:
+
+| 英語 | 採用訳 | 使わない訳 |
+|---|---|---|
+| Spear Head / Spearhead | 槍の穂先（Hunting Spearhead は狩猟槍の穂先） | 槍先、槍穂先、槍頭 |
+| Arrow Head | 鏃 | |
+| Broadhead | 幅広鏃 | 幅広 |
+| Broadhead Arrow | 幅広矢 | 幅広鏃矢、幅広の矢 |
+| Axe Head | 斧頭 | 斧刃 |
+| Hoe Head | クワの刃 | |
+| Shovel | シャベル | ショベル |
+| Shovel Head | シャベルの刃 | シャベル頭、シャベル刃 |
+| 〜 Blade | 〜の刃（例: ナイフの刃、のみの刃） | 〜刃 |
+| Butchering Knife | 解体ナイフ | 解体用ナイフ、解体包丁 |
+| Meat Hook | 肉吊りフック | ミートフック、肉のフック、肉鉤 |
+| Bracers | 腕当て | ブレイサー |
+
+状態・素材を表す語:
+
+| 英語 | 採用訳 | 使わない訳 |
+|---|---|---|
+| Copper 〜 / Tin 〜 など金属の種類 | 銅の〜、スズの〜 | 銅製〜、銅製の〜 |
+| Metal 〜（道具・部品・製品） | 金属製の〜（例: 金属製の斧） | 金属の〜、金属〜、金属製〜 |
+| Blunt 〜 | 鈍った〜 | 刃こぼれした〜 |
+| Cast 〜 / Forged 〜 | 鋳造された〜 / 鍛造された〜 | 鋳造〜、鋳造の〜 / 鍛造〜、鍛造の〜 |
+| Heated 〜（金属） | 加熱された〜 | 加熱した〜 |
+| 〜 Blank | 〜：未完成 | 未成形品、素材 |
+| 〜 Blank Finished! | 〜が完成した！ | 〜：未完成が完成した！ |
+| 〜 Mold | 〜の鋳型（Brick Mold は「レンガの型」） | 〜型 |
+| Unfired 〜 | 未焼成の〜（Unfired Crucible は「未焼成るつぼ」） | 焼いてない〜 |
+| Threaded 〜 Needle | 糸を通した〜の針 | 糸付き〜針 |
+
+- Metal Nugget（金属の粒）、Metal Bar（金属の地金）、Metal Type（金属の種類）のように、金属そのものを指す語は「金属の〜」のままにする。
+
 ## 皮・革・毛皮
 
 | 英語 | 採用訳 | 使わない訳 |
