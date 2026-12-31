@@ -84,6 +84,9 @@
 | Broadhead Arrow | 幅広矢 | 幅広鏃矢、幅広の矢 |
 | Axe Head | 斧頭 | 斧刃 |
 | Hoe Head | クワの刃 | |
+| Pickaxe Head | ツルハシの刃 | |
+| Hammer Head | ハンマーの頭 | |
+| Handsaw | ノコギリ | |
 | Shovel | シャベル | ショベル |
 | Shovel Head | シャベルの刃 | シャベル頭、シャベル刃 |
 | 〜 Blade | 〜の刃（例: ナイフの刃、のみの刃） | 〜刃 |
@@ -101,12 +104,31 @@
 | Cast 〜 / Forged 〜 | 鋳造された〜 / 鍛造された〜 | 鋳造〜、鋳造の〜 / 鍛造〜、鍛造の〜 |
 | Heated 〜（金属） | 加熱された〜 | 加熱した〜 |
 | 〜 Blank | 〜：未完成 | 未成形品、素材 |
+| 〜 Blank（道具名だけのもの。例: Copper Knife Blank） | 完成する部品の名前で訳す（例: 銅のナイフの刃：未完成）。Hunting Spear Blank は「狩猟槍：未完成」 | 銅のナイフ：未完成 |
 | 〜 Blank Finished! | 〜が完成した！ | 〜：未完成が完成した！ |
 | 〜 Mold | 〜の鋳型（Brick Mold は「レンガの型」） | 〜型 |
 | Unfired 〜 | 未焼成の〜（Unfired Crucible は「未焼成るつぼ」） | 焼いてない〜 |
 | Threaded 〜 Needle | 糸を通した〜の針 | 糸付き〜針 |
 
 - Metal Nugget（金属の粒）、Metal Bar（金属の地金）、Metal Type（金属の種類）のように、金属そのものを指す語は「金属の〜」のままにする。
+
+## 設備
+
+| 英語 | 採用訳 | 補足 |
+|---|---|---|
+| Furnace | 炉 | |
+| Bloomery | 塊鉄炉 | |
+| Forge | 鍛冶炉 | |
+| Charcoal Mound | 炭焼き塚 | |
+| Click Mill | 水車臼 | |
+| Campfire | 焚き火 | |
+| Fire Pit | ファイヤーピット | |
+| Fiber Break | 麻打ち機 | 材料は麻に限らないが、日本語の用語として通りが良いため |
+| Pottery Wheel | ろくろ | |
+| Spinning Wheel | 糸車 | |
+| Weighted Loom | 織機 | |
+| Treadle Loom | 足踏み織機 | |
+| Wheelbarrow | 手押し車 | |
 
 ## 皮・革・毛皮
 
@@ -184,6 +206,31 @@
 | Fertile and humid soil. | 肥沃で湿った土壌。 |
 | Neutral, fertile and humid soil. | 中性で肥沃な湿った土壌。 |
 | Susceptible to Floods. | 洪水が起きやすい。 |
+
+### 作業名（パートナーの作業など）
+
+キーが `DutyName`（作業名）、`DutySummary`（作業の説明）の行。`{品名}` は対訳表に従う。
+
+| 英語 | 作業名（Cast 〜） | 説明（Casting 〜.） |
+|---|---|---|
+| Cast | {品名}を鋳造する | {品名}を鋳造している。 |
+| Smith | {品名}を鍛造する | {品名}を鍛造している。 |
+| Craft / Make / Construct / Build / Prepare | {品名}を作る | {品名}を作っている。 |
+| Sew | {品名}を縫う | {品名}を縫っている。 |
+| Sew 〜 Cloth（布そのもの） | {布}を織る | {布}を織っている。 |
+| Weave | {品名}を編む | {品名}を編んでいる。 |
+| Patch 〜 Leather | つぎはぎの革（{大きさ}）を作る | つぎはぎの革（{大きさ}）を作っている。 |
+| Cut | {品名}を切り出す | {品名}を切り出している。 |
+| Build Cabin / Mud Hut | 小屋 / 泥小屋を建てる | 〜を建てている。 |
+| Build Attic Room / Cabin Room / Mud Hut Room | 屋根裏 / 小屋部屋 / 泥小屋の部屋を増設する | 〜を増設している。 |
+| Build Mining Shaft | 坑道を掘る | 坑道を掘っている。 |
+| Connect Mining Shafts / Rooms | 坑道 / 部屋をつなぐ | 〜をつないでいる。 |
+| Plant / Seed 〜 Field | {作物}畑を作る（Meadowgrass は「牧草地」） | {作物}畑を作っている。 |
+| Till Field | 畑を耕す | 畑を耕している。 |
+| Process Iron Slag | 鉄スラグを処理する | 鉄スラグを処理している。 |
+| Pan Slag | スラグを選鉱する | スラグを選鉱している。 |
+
+- `Cast 〜` はレシピ名（`CardName`）と英語が同じだが、レシピ名は「鋳造された〜」、作業名は「〜を鋳造する」と訳し分ける。
 
 ### その他の定型文
 
