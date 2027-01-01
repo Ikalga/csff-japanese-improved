@@ -38,6 +38,7 @@ python tools/fill_missing_keys.py Jp-beta.csv Cn.csv
 
 - `Jp.csv` — 安定版ブランチ向けの成果物。`Jp-beta.csv` — βブランチ向け（動作保証なし）。この2つがリポジトリで管理される主データ。
 - `Jp-original.csv` / `Jp-new.csv` / `Jp-beta-original.csv` / `diff.csv` / `output/` — ゲームから取り出した公式ファイルや作業用中間ファイル。`.gitignore` 対象でコミットしない。
+- `docs/glossary.md` — 固有名・用語・定型文の対訳表。採用訳と使わない訳、統一しないと決めたものとその理由を記録している。
 - `tools/utils.py` の `read_csv` が全ツール共通の CSV 読み込み処理。`{key: (english, japanese)}` と出現順のキーリストを返す（BOM 除去・前後空白の strip・重複キーは後勝ち）。
 - 各ツールは `from utils import read_csv` で同階層 import しているため、`tools/` をパッケージ化せずスクリプトとして直接実行する前提。テストは `sys.path` に `tools/` を挿入して import し、`tests/helpers.py` の `make_csv_file` で一時 CSV を作る。
 
@@ -56,6 +57,8 @@ python tools/fill_missing_keys.py Jp-beta.csv Cn.csv
 2. 出力の `状態` 列を `conflict` → `official_changed` の優先順で確認し、`Jp.csv` に反映する。`英語変更` が `○` の行は原文が変わっているので訳も見直す。
 3. `unify_translations` で表記揺れ（同じ英語に異なる日本語訳）を統一する。
 4. `translation_stats` の結果で README の「翻訳進捗」欄と本体バージョン表記を更新する。
+
+翻訳や訳の見直しは `docs/glossary.md` の対訳表に従い、適用前に同ファイルの「適用時の注意」を確認する。新しく訳語や言い回しを決めたときは対訳表にも追記する。
 
 方針として、ゲーム内で未使用に見えるキーも「未使用だから訳さない」という判断はしない。未訳の穴埋めより明らかな誤訳の修正を優先している。
 
